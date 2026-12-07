@@ -1,9 +1,10 @@
-Exactus/                                                                                                             4.9GB  06 Nov 2026 07:35
+Exactus/                                                                                                             4.4GB  07 Dec 2026 16:27
 ├── AGENTS.md                                                                                                        1.1MB  31 Oct 2026 02:13
 ├── HANDOFF_lints_merge_stress.md                                                                                    9.3KB  05 Nov 2026 20:00
 ├── MANIFEST.in                                                                                                       160B  31 Oct 2026 02:13
-├── README.md                                                                                                         23KB  05 Nov 2026 02:13
-├── TREE.txt                                                                                                       836.9KB  06 Nov 2026 03:42
+├── README.md                                                                                                       23.1KB  11 Nov 2026 02:45
+├── RESUME.md                                                                                                       23.7KB  11 Nov 2026 02:45
+├── TREE.txt                                                                                                       837.6KB  06 Nov 2026 07:35
 ├── artifacts/                                                                                                       1.5GB  06 Nov 2026 04:09
 │   ├── README.md                                                                                                     590B  06 Nov 2026 04:09
 │   ├── new-plan/                                                                                                  178.4KB  04 Nov 2026 04:56
@@ -45,39 +46,39 @@ Exactus/                                                                        
 │       └── vendor_steps/                                                                                            6.6KB  15 Oct 2026 02:19
 │           ├── README.md                                                                                             705B  15 Oct 2026 02:19
 │           └── TREE.txt                                                                                             5.9KB  14 Oct 2026 13:08
-├── bin/                                                                                                            32.9KB  06 Nov 2026 07:35
+├── bin/                                                                                                            32.9KB  07 Dec 2026 16:27
 │   ├── README.md                                                                                                     881B  31 Oct 2026 02:13
 │   ├── __init__.py                                                                                                    73B  04 Nov 2026 12:33
 │   ├── _bootstrap.py                                                                                                1.1KB  04 Nov 2026 12:33
-│   ├── release/                                                                                                    24.1KB  06 Nov 2026 07:35
+│   ├── release/                                                                                                    24.1KB  07 Dec 2026 16:27
 │   │   ├── README.md                                                                                                1.5KB  31 Oct 2026 02:13
-│   │   ├── exactus_all/                                                                                             2.7KB  06 Nov 2026 07:35
-│   │   │   ├── MANIFEST.md                                                                                          2.3KB  06 Nov 2026 07:35
+│   │   ├── exactus_all/                                                                                             2.7KB  07 Dec 2026 16:27
+│   │   │   ├── MANIFEST.md                                                                                          2.3KB  07 Dec 2026 16:27
 │   │   │   └── README.md                                                                                             372B  31 Oct 2026 02:13
-│   │   ├── exactus_linux_amd64/                                                                                     2.5KB  06 Nov 2026 03:42
-│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 03:42
-│   │   │   └── README.md                                                                                             337B  06 Nov 2026 03:42
-│   │   ├── exactus_linux_arm64/                                                                                     2.5KB  06 Nov 2026 03:43
-│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 03:43
-│   │   │   └── README.md                                                                                             337B  06 Nov 2026 03:43
-│   │   ├── exactus_linux_musl_amd64/                                                                                2.5KB  06 Nov 2026 03:43
-│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 03:43
-│   │   │   └── README.md                                                                                             347B  06 Nov 2026 03:43
-│   │   ├── exactus_linux_musl_arm64/                                                                                2.5KB  06 Nov 2026 03:43
-│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 03:43
-│   │   │   └── README.md                                                                                             347B  06 Nov 2026 03:43
-│   │   ├── exactus_macos_amd64/                                                                                     2.5KB  06 Nov 2026 03:43
-│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 03:43
-│   │   │   └── README.md                                                                                             337B  06 Nov 2026 03:43
-│   │   ├── exactus_macos_arm64/                                                                                     2.5KB  06 Nov 2026 07:20
-│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 07:20
-│   │   │   └── README.md                                                                                             337B  06 Nov 2026 07:20
-│   │   ├── exactus_windows_amd64/                                                                                   2.5KB  06 Nov 2026 03:44
-│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 03:44
-│   │   │   └── README.md                                                                                             341B  06 Nov 2026 03:44
-│   │   └── exactus_windows_arm64/                                                                                   2.5KB  06 Nov 2026 03:44
-│   │       ├── MANIFEST.md                                                                                          2.1KB  06 Nov 2026 03:44
-│   │       └── README.md                                                                                             341B  06 Nov 2026 03:44
+│   │   ├── exactus_linux_amd64/                                                                                     2.5KB  06 Nov 2026 07:40
+│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 07:40
+│   │   │   └── README.md                                                                                             337B  06 Nov 2026 07:40
+│   │   ├── exactus_linux_arm64/                                                                                     2.5KB  06 Nov 2026 07:41
+│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 07:41
+│   │   │   └── README.md                                                                                             337B  06 Nov 2026 07:41
+│   │   ├── exactus_linux_musl_amd64/                                                                                2.5KB  06 Nov 2026 07:41
+│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 07:41
+│   │   │   └── README.md                                                                                             347B  06 Nov 2026 07:41
+│   │   ├── exactus_linux_musl_arm64/                                                                                2.5KB  06 Nov 2026 07:41
+│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 07:41
+│   │   │   └── README.md                                                                                             347B  06 Nov 2026 07:41
+│   │   ├── exactus_macos_amd64/                                                                                     2.5KB  06 Nov 2026 07:41
+│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 07:41
+│   │   │   └── README.md                                                                                             337B  06 Nov 2026 07:41
+│   │   ├── exactus_macos_arm64/                                                                                     2.5KB  06 Nov 2026 08:50
+│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 08:50
+│   │   │   └── README.md                                                                                             337B  06 Nov 2026 08:50
+│   │   ├── exactus_windows_amd64/                                                                                   2.5KB  06 Nov 2026 07:42
+│   │   │   ├── MANIFEST.md                                                                                          2.2KB  06 Nov 2026 07:42
+│   │   │   └── README.md                                                                                             341B  06 Nov 2026 07:42
+│   │   └── exactus_windows_arm64/                                                                                   2.5KB  06 Nov 2026 07:42
+│   │       ├── MANIFEST.md                                                                                          2.1KB  06 Nov 2026 07:42
+│   │       └── README.md                                                                                             341B  06 Nov 2026 07:42
 │   ├── studio.py                                                                                                    5.9KB  04 Nov 2026 12:33
 │   └── zstd_portable/                                                                                                855B  08 Oct 2026 16:38
 │       └── README.md                                                                                                 855B  08 Oct 2026 16:38
@@ -101,7 +102,7 @@ Exactus/                                                                        
 │       └── page/                                                                                                    1.6KB  31 Oct 2026 02:13
 │           ├── README.md                                                                                             403B  08 Oct 2026 16:38
 │           └── index.html                                                                                           1.2KB  31 Oct 2026 02:13
-├── dev/                                                                                                           325.2KB  05 Nov 2026 21:05
+├── dev/                                                                                                           326.1KB  27 Nov 2026 00:01
 │   ├── EXACTUS_CUMULATIVE_DELTA_AUDIT.md                                                                            3.2KB  01 Nov 2026 00:00
 │   ├── EXACTUS_LINTS_PATCH_MANIFEST.json                                                                            3.7KB  01 Nov 2026 00:00
 │   ├── EXACTUS_LINTS_PATCH_README.md                                                                                4.2KB  01 Nov 2026 00:00
@@ -111,6 +112,7 @@ Exactus/                                                                        
 │   ├── audit_bundle.py                                                                                             16.5KB  04 Nov 2026 12:33
 │   ├── build_linux_amd64.py                                                                                        14.6KB  04 Nov 2026 12:33
 │   ├── check_folder_docs.py                                                                                        13.4KB  04 Nov 2026 12:33
+│   ├── devin_settings_bkp.json                                                                                       921B  27 Nov 2026 00:01
 │   ├── generate_docs_reference.py                                                                                    33KB  04 Nov 2026 22:31
 │   ├── generate_wiki.py                                                                                              17KB  04 Nov 2026 22:31
 │   ├── linux_amd64_test/                                                                                             281B  19 Oct 2026 08:10
@@ -152,11 +154,14 @@ Exactus/                                                                        
 │   │       └── stress.py                                                                                            4.5KB  05 Nov 2026 21:00
 │   ├── string_transform.py                                                                                         67.9KB  04 Nov 2026 12:33
 │   └── test_string_transform.py                                                                                    45.7KB  04 Nov 2026 12:33
-├── dist/                                                                                                            9.3MB  06 Nov 2026 03:45
+├── dist/                                                                                                           15.7MB  07 Dec 2026 16:26
 │   ├── exactus-0.7.0.tar.gz                                                                                           3MB  02 Nov 2026 05:52
 │   ├── exactus-0.7.1.tar.gz                                                                                         3.1MB  04 Nov 2026 13:07
-│   └── exactus-0.8.0.tar.gz                                                                                         3.2MB  06 Nov 2026 03:45
-├── docs/                                                                                                            7.8MB  04 Nov 2026 06:39
+│   ├── exactus-0.8.0.tar.gz                                                                                         3.2MB  06 Nov 2026 03:45
+│   ├── exactus-0.8.1.tar.gz                                                                                         3.2MB  06 Nov 2026 07:40
+│   └── exactus-0.8.2.tar.gz                                                                                         3.2MB  07 Dec 2026 16:26
+├── docs/                                                                                                            7.8MB  27 Nov 2026 01:00
+│   ├── CSS_TokenSystem.md                                                                                          25.1KB  27 Nov 2026 01:00
 │   ├── README.md                                                                                                    1.3KB  04 Nov 2026 04:21
 │   ├── flow_studio_mocks/                                                                                           3.1MB  31 Oct 2026 02:31
 │   │   ├── 13-selector-authoring-detail.png                                                                         1.5MB  16 Oct 2026 23:40
@@ -197,38 +202,38 @@ Exactus/                                                                        
 │   └── tools/                                                                                                        410B  04 Nov 2026 04:21
 │       └── README.md                                                                                                 410B  04 Nov 2026 04:21
 ├── eslint.config.mjs                                                                                               14.8KB  06 Nov 2026 00:16
-├── exactus/                                                                                                         3.4GB  06 Nov 2026 03:40
+├── exactus/                                                                                                         2.9GB  07 Dec 2026 15:14
 │   ├── README.md                                                                                                    3.6KB  30 Oct 2026 16:37
 │   ├── __init__.py                                                                                                  6.6KB  04 Nov 2026 12:33
 │   ├── __main__.py                                                                                                251.5KB  05 Nov 2026 21:44
-│   ├── bundle/                                                                                                      3.4GB  06 Nov 2026 03:40
-│   │   ├── CONTENT.md                                                                                              17.2KB  06 Nov 2026 03:40
+│   ├── bundle/                                                                                                      2.9GB  06 Nov 2026 07:39
+│   │   ├── CONTENT.md                                                                                              17.2KB  06 Nov 2026 07:39
 │   │   ├── README.md                                                                                                1.3KB  11 Oct 2026 00:37
 │   │   ├── __init__.py                                                                                              4.3KB  03 Nov 2026 23:47
 │   │   ├── __main__.py                                                                                               896B  03 Nov 2026 23:47
 │   │   ├── content.py                                                                                               8.2KB  03 Nov 2026 23:47
 │   │   ├── freshness.py                                                                                             9.6KB  03 Nov 2026 23:47
-│   │   ├── linux/                                                                                                   2.1GB  06 Nov 2026 03:31
+│   │   ├── linux/                                                                                                   1.5GB  06 Nov 2026 07:37
 │   │   │   ├── README.md                                                                                             414B  05 Oct 2026 21:32
 │   │   │   ├── __init__.py                                                                                            51B  30 Oct 2026 17:33
-│   │   │   ├── glibc/                                                                                             655.9MB  06 Nov 2026 03:20
+│   │   │   ├── glibc/                                                                                             655.9MB  06 Nov 2026 07:36
 │   │   │   │   ├── README.md                                                                                         963B  06 Oct 2026 07:20
 │   │   │   │   ├── __init__.py                                                                                        51B  30 Oct 2026 17:33
-│   │   │   │   ├── amd64/                                                                                         316.2MB  06 Nov 2026 03:19
-│   │   │   │   │   ├── README.md                                                                                    1.1KB  06 Nov 2026 03:19
-│   │   │   │   │   ├── __init__.py                                                                                    62B  06 Nov 2026 03:19
-│   │   │   │   │   ├── __main__.py                                                                                   452B  06 Nov 2026 03:19
-│   │   │   │   │   ├── conflict_copies.py                                                                           6.5KB  06 Nov 2026 03:19
-│   │   │   │   │   ├── data/                                                                                      315.7MB  06 Nov 2026 03:19
+│   │   │   │   ├── amd64/                                                                                         316.2MB  06 Nov 2026 07:35
+│   │   │   │   │   ├── README.md                                                                                    1.1KB  06 Nov 2026 07:35
+│   │   │   │   │   ├── __init__.py                                                                                    62B  06 Nov 2026 07:35
+│   │   │   │   │   ├── __main__.py                                                                                   452B  06 Nov 2026 07:35
+│   │   │   │   │   ├── conflict_copies.py                                                                           6.5KB  06 Nov 2026 07:35
+│   │   │   │   │   ├── data/                                                                                      315.7MB  06 Nov 2026 07:35
 │   │   │   │   │   │   ├── README.md                                                                                 749B  11 Oct 2026 00:32
-│   │   │   │   │   │   ├── bundle.json                                                                              4.9MB  06 Nov 2026 03:19
-│   │   │   │   │   │   ├── metrics.json                                                                              866B  06 Nov 2026 03:19
-│   │   │   │   │   │   └── parts/                                                                                 310.8MB  06 Nov 2026 03:19
-│   │   │   │   │   │       ├── @activity.json                                                                         4KB  06 Nov 2026 03:19
-│   │   │   │   │   │       ├── README.md                                                                            1.4KB  06 Nov 2026 03:19
-│   │   │   │   │   │       └── fs/                                                                                310.8MB  06 Nov 2026 03:19
+│   │   │   │   │   │   ├── bundle.json                                                                              4.9MB  06 Nov 2026 07:35
+│   │   │   │   │   │   ├── metrics.json                                                                              866B  06 Nov 2026 07:35
+│   │   │   │   │   │   └── parts/                                                                                 310.8MB  06 Nov 2026 07:35
+│   │   │   │   │   │       ├── @activity.json                                                                         4KB  06 Nov 2026 07:35
+│   │   │   │   │   │       ├── README.md                                                                            1.4KB  06 Nov 2026 07:35
+│   │   │   │   │   │       └── fs/                                                                                310.8MB  06 Nov 2026 07:35
 │   │   │   │   │   │           ├── README.md                                                                         502B  06 Oct 2026 00:04
-│   │   │   │   │   │           ├── catalog.json                                                                     9.5MB  06 Nov 2026 03:19
+│   │   │   │   │   │           ├── catalog.json                                                                     9.5MB  06 Nov 2026 07:35
 │   │   │   │   │   │           ├── catalogs/                                                                        3.8KB  04 Nov 2026 13:15
 │   │   │   │   │   │           │   └── README.md                                                                    3.8KB  04 Nov 2026 13:15
 │   │   │   │   │   │           └── packs/                                                                         301.4MB  04 Nov 2026 13:15
@@ -658,34 +663,34 @@ Exactus/                                                                        
 │   │   │   │   │   │               │   └── README.md                                                                 569B  31 Oct 2026 02:13
 │   │   │   │   │   │               └── ff/                                                                          1.4KB  31 Oct 2026 02:13
 │   │   │   │   │   │                   └── README.md                                                                1.4KB  31 Oct 2026 02:13
-│   │   │   │   │   ├── partition_fs.py                                                                               73KB  06 Nov 2026 03:19
-│   │   │   │   │   ├── partition_launcher.py                                                                       29.8KB  06 Nov 2026 03:19
-│   │   │   │   │   └── zstd_portable/                                                                               397KB  06 Nov 2026 03:19
-│   │   │   │   │       ├── README.md                                                                                 948B  06 Nov 2026 03:19
-│   │   │   │   │       ├── __init__.py                                                                             25.7KB  06 Nov 2026 03:19
-│   │   │   │   │       ├── bin/                                                                                   364.5KB  06 Nov 2026 03:19
-│   │   │   │   │       │   ├── README.md                                                                             464B  06 Nov 2026 03:19
-│   │   │   │   │       │   └── linux-x86_64.zip                                                                     364KB  06 Nov 2026 03:19
-│   │   │   │   │       └── directory_inventory.py                                                                   5.9KB  06 Nov 2026 03:19
-│   │   │   │   ├── amd64.update/                                                                                    9.5MB  06 Nov 2026 03:19
-│   │   │   │   │   ├── README.md                                                                                     468B  06 Nov 2026 03:19
-│   │   │   │   │   ├── catalog.json                                                                                 9.5MB  06 Nov 2026 03:19
-│   │   │   │   │   └── update.json                                                                                   262B  06 Nov 2026 03:19
-│   │   │   │   ├── arm64/                                                                                         320.7MB  06 Nov 2026 03:20
-│   │   │   │   │   ├── README.md                                                                                    1.1KB  06 Nov 2026 03:20
-│   │   │   │   │   ├── __init__.py                                                                                    62B  06 Nov 2026 03:20
-│   │   │   │   │   ├── __main__.py                                                                                   452B  06 Nov 2026 03:20
-│   │   │   │   │   ├── conflict_copies.py                                                                           6.5KB  06 Nov 2026 03:20
-│   │   │   │   │   ├── data/                                                                                      320.1MB  06 Nov 2026 03:20
+│   │   │   │   │   ├── partition_fs.py                                                                               73KB  06 Nov 2026 07:35
+│   │   │   │   │   ├── partition_launcher.py                                                                       29.8KB  06 Nov 2026 07:35
+│   │   │   │   │   └── zstd_portable/                                                                               397KB  06 Nov 2026 07:35
+│   │   │   │   │       ├── README.md                                                                                 948B  06 Nov 2026 07:35
+│   │   │   │   │       ├── __init__.py                                                                             25.7KB  06 Nov 2026 07:35
+│   │   │   │   │       ├── bin/                                                                                   364.5KB  06 Nov 2026 07:35
+│   │   │   │   │       │   ├── README.md                                                                             464B  06 Nov 2026 07:35
+│   │   │   │   │       │   └── linux-x86_64.zip                                                                     364KB  06 Nov 2026 07:35
+│   │   │   │   │       └── directory_inventory.py                                                                   5.9KB  06 Nov 2026 07:35
+│   │   │   │   ├── amd64.update/                                                                                    9.5MB  06 Nov 2026 07:35
+│   │   │   │   │   ├── README.md                                                                                     468B  06 Nov 2026 07:35
+│   │   │   │   │   ├── catalog.json                                                                                 9.5MB  06 Nov 2026 07:35
+│   │   │   │   │   └── update.json                                                                                   262B  06 Nov 2026 07:35
+│   │   │   │   ├── arm64/                                                                                         320.7MB  06 Nov 2026 07:36
+│   │   │   │   │   ├── README.md                                                                                    1.1KB  06 Nov 2026 07:36
+│   │   │   │   │   ├── __init__.py                                                                                    62B  06 Nov 2026 07:35
+│   │   │   │   │   ├── __main__.py                                                                                   452B  06 Nov 2026 07:36
+│   │   │   │   │   ├── conflict_copies.py                                                                           6.5KB  06 Nov 2026 07:35
+│   │   │   │   │   ├── data/                                                                                      320.1MB  06 Nov 2026 07:36
 │   │   │   │   │   │   ├── README.md                                                                                 847B  06 Oct 2026 07:20
-│   │   │   │   │   │   ├── bundle.json                                                                                5MB  06 Nov 2026 03:20
-│   │   │   │   │   │   ├── metrics.json                                                                              867B  06 Nov 2026 03:20
-│   │   │   │   │   │   └── parts/                                                                                 315.2MB  06 Nov 2026 03:20
-│   │   │   │   │   │       ├── @activity.json                                                                         4KB  06 Nov 2026 03:20
-│   │   │   │   │   │       ├── README.md                                                                            1.4KB  06 Nov 2026 03:20
-│   │   │   │   │   │       └── fs/                                                                                315.1MB  06 Nov 2026 03:20
+│   │   │   │   │   │   ├── bundle.json                                                                                5MB  06 Nov 2026 07:36
+│   │   │   │   │   │   ├── metrics.json                                                                              866B  06 Nov 2026 07:36
+│   │   │   │   │   │   └── parts/                                                                                 315.2MB  06 Nov 2026 07:36
+│   │   │   │   │   │       ├── @activity.json                                                                         4KB  06 Nov 2026 07:36
+│   │   │   │   │   │       ├── README.md                                                                            1.4KB  06 Nov 2026 07:36
+│   │   │   │   │   │       └── fs/                                                                                315.1MB  06 Nov 2026 07:36
 │   │   │   │   │   │           ├── README.md                                                                         574B  05 Oct 2026 18:33
-│   │   │   │   │   │           ├── catalog.json                                                                     9.5MB  06 Nov 2026 03:20
+│   │   │   │   │   │           ├── catalog.json                                                                     9.5MB  06 Nov 2026 07:36
 │   │   │   │   │   │           ├── catalogs/                                                                        2.2KB  04 Nov 2026 13:23
 │   │   │   │   │   │           │   └── README.md                                                                    2.2KB  04 Nov 2026 13:23
 │   │   │   │   │   │           └── packs/                                                                         305.6MB  04 Nov 2026 13:23
@@ -1061,37 +1066,37 @@ Exactus/                                                                        
 │   │   │   │   │   │                   ├── README.md                                                                 804B  31 Oct 2026 02:13
 │   │   │   │   │   │                   ├── ff51a9632e5c380bc48bf7e443f6ed3754f874822a448acec2ff81501a31082d.zst    10.2MB  31 Oct 2026 02:13
 │   │   │   │   │   │                   └── ffb6308d269d35c8cd310bbc6e476363706fa3eed1aea4a05dc12b25bab2c1d2.zst     1.4MB  31 Oct 2026 02:13
-│   │   │   │   │   ├── partition_fs.py                                                                               73KB  06 Nov 2026 03:20
-│   │   │   │   │   ├── partition_launcher.py                                                                       29.8KB  06 Nov 2026 03:20
-│   │   │   │   │   └── zstd_portable/                                                                             506.7KB  06 Nov 2026 03:20
-│   │   │   │   │       ├── README.md                                                                                 947B  06 Nov 2026 03:20
-│   │   │   │   │       ├── __init__.py                                                                             25.7KB  06 Nov 2026 03:20
-│   │   │   │   │       ├── bin/                                                                                   474.2KB  06 Nov 2026 03:20
-│   │   │   │   │       │   ├── README.md                                                                             458B  06 Nov 2026 03:20
-│   │   │   │   │       │   └── linux-arm64.zip                                                                    473.7KB  06 Nov 2026 03:20
-│   │   │   │   │       └── directory_inventory.py                                                                   5.9KB  06 Nov 2026 03:20
-│   │   │   │   └── arm64.update/                                                                                    9.5MB  06 Nov 2026 03:20
-│   │   │   │       ├── README.md                                                                                     468B  06 Nov 2026 03:20
-│   │   │   │       ├── catalog.json                                                                                 9.5MB  06 Nov 2026 03:20
-│   │   │   │       └── update.json                                                                                   262B  06 Nov 2026 03:20
-│   │   │   └── musl/                                                                                                1.4GB  06 Nov 2026 03:31
+│   │   │   │   │   ├── partition_fs.py                                                                               73KB  06 Nov 2026 07:35
+│   │   │   │   │   ├── partition_launcher.py                                                                       29.8KB  06 Nov 2026 07:35
+│   │   │   │   │   └── zstd_portable/                                                                             506.7KB  06 Nov 2026 07:35
+│   │   │   │   │       ├── README.md                                                                                 947B  06 Nov 2026 07:35
+│   │   │   │   │       ├── __init__.py                                                                             25.7KB  06 Nov 2026 07:35
+│   │   │   │   │       ├── bin/                                                                                   474.2KB  06 Nov 2026 07:35
+│   │   │   │   │       │   ├── README.md                                                                             458B  06 Nov 2026 07:35
+│   │   │   │   │       │   └── linux-arm64.zip                                                                    473.7KB  06 Nov 2026 07:35
+│   │   │   │   │       └── directory_inventory.py                                                                   5.9KB  06 Nov 2026 07:35
+│   │   │   │   └── arm64.update/                                                                                    9.5MB  06 Nov 2026 07:35
+│   │   │   │       ├── README.md                                                                                     468B  06 Nov 2026 07:35
+│   │   │   │       ├── catalog.json                                                                                 9.5MB  06 Nov 2026 07:35
+│   │   │   │       └── update.json                                                                                   262B  06 Nov 2026 07:35
+│   │   │   └── musl/                                                                                              890.9MB  06 Nov 2026 07:37
 │   │   │       ├── README.md                                                                                        1.2KB  06 Oct 2026 07:20
 │   │   │       ├── __init__.py                                                                                        51B  30 Oct 2026 17:33
-│   │   │       ├── amd64/                                                                                         451.5MB  06 Nov 2026 03:26
-│   │   │       │   ├── README.md                                                                                    1.1KB  06 Nov 2026 03:26
-│   │   │       │   ├── __init__.py                                                                                    62B  06 Nov 2026 03:25
-│   │   │       │   ├── __main__.py                                                                                   452B  06 Nov 2026 03:26
-│   │   │       │   ├── conflict_copies.py                                                                           6.5KB  06 Nov 2026 03:25
-│   │   │       │   ├── data/                                                                                      450.9MB  06 Nov 2026 03:26
+│   │   │       ├── amd64/                                                                                         451.5MB  06 Nov 2026 07:36
+│   │   │       │   ├── README.md                                                                                    1.1KB  06 Nov 2026 07:36
+│   │   │       │   ├── __init__.py                                                                                    62B  06 Nov 2026 07:36
+│   │   │       │   ├── __main__.py                                                                                   452B  06 Nov 2026 07:36
+│   │   │       │   ├── conflict_copies.py                                                                           6.5KB  06 Nov 2026 07:36
+│   │   │       │   ├── data/                                                                                      450.9MB  06 Nov 2026 07:36
 │   │   │       │   │   ├── README.md                                                                                 845B  06 Oct 2026 07:20
-│   │   │       │   │   ├── bundle.json                                                                              5.4MB  06 Nov 2026 03:26
-│   │   │       │   │   ├── metrics.json                                                                              871B  06 Nov 2026 03:26
-│   │   │       │   │   └── parts/                                                                                 445.5MB  06 Nov 2026 03:26
-│   │   │       │   │       ├── @activity.json                                                                         4KB  06 Nov 2026 03:26
-│   │   │       │   │       ├── README.md                                                                            1.4KB  06 Nov 2026 03:26
-│   │   │       │   │       └── fs/                                                                                445.5MB  06 Nov 2026 03:26
+│   │   │       │   │   ├── bundle.json                                                                              5.4MB  06 Nov 2026 07:36
+│   │   │       │   │   ├── metrics.json                                                                              871B  06 Nov 2026 07:36
+│   │   │       │   │   └── parts/                                                                                 445.5MB  06 Nov 2026 07:36
+│   │   │       │   │       ├── @activity.json                                                                         4KB  06 Nov 2026 07:36
+│   │   │       │   │       ├── README.md                                                                            1.4KB  06 Nov 2026 07:36
+│   │   │       │   │       └── fs/                                                                                445.5MB  06 Nov 2026 07:36
 │   │   │       │   │           ├── README.md                                                                         574B  05 Oct 2026 18:57
-│   │   │       │   │           ├── catalog.json                                                                    10.7MB  06 Nov 2026 03:26
+│   │   │       │   │           ├── catalog.json                                                                    10.7MB  06 Nov 2026 07:36
 │   │   │       │   │           ├── catalogs/                                                                          3KB  06 Nov 2026 03:26
 │   │   │       │   │           │   └── README.md                                                                      3KB  06 Nov 2026 03:26
 │   │   │       │   │           └── packs/                                                                         434.8MB  06 Nov 2026 03:26
@@ -1588,99 +1593,34 @@ Exactus/                                                                        
 │   │   │       │   │               └── ff/                                                                          1.4MB  02 Nov 2026 09:36
 │   │   │       │   │                   ├── README.md                                                                 569B  02 Nov 2026 09:36
 │   │   │       │   │                   └── ff4522e8743aed46642d94804c825171e1e7ebe4a8d91517b63fb87484575aac.zst     1.4MB  02 Nov 2026 09:36
-│   │   │       │   ├── partition_fs.py                                                                               73KB  06 Nov 2026 03:25
-│   │   │       │   ├── partition_launcher.py                                                                       29.8KB  06 Nov 2026 03:25
-│   │   │       │   └── zstd_portable/                                                                               397KB  06 Nov 2026 03:25
-│   │   │       │       ├── README.md                                                                                 882B  06 Nov 2026 03:25
-│   │   │       │       ├── __init__.py                                                                             25.7KB  06 Nov 2026 03:25
-│   │   │       │       ├── bin/                                                                                   364.5KB  06 Nov 2026 03:25
-│   │   │       │       │   ├── README.md                                                                             464B  06 Nov 2026 03:25
-│   │   │       │       │   └── linux-x86_64.zip                                                                     364KB  06 Nov 2026 03:25
-│   │   │       │       └── directory_inventory.py                                                                   5.9KB  06 Nov 2026 03:25
-│   │   │       ├── amd64.update/                                                                                  249.3MB  06 Nov 2026 03:26
-│   │   │       │   ├── README.md                                                                                     542B  06 Nov 2026 03:26
-│   │   │       │   ├── catalog.json                                                                                10.7MB  06 Nov 2026 03:25
-│   │   │       │   ├── packs/                                                                                     238.6MB  06 Nov 2026 03:26
-│   │   │       │   │   ├── 00/                                                                                     20.3MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 00e84d35150b02d9b6683e5650aa2dc7239f53180cf8d663f50d6b3ae369d3dc.zst                20.3MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 05/                                                                                      1.5MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 05a7d5be59f39f57f663dd67926afebd9705d62d2b5aa1aa9e4611f6a761b182.zst                 1.5MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 16/                                                                                     15.6MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 1647fc96ab5b1303a2b2d7f85fbc37e1766e192c784d6b4da91d447a912be91e.zst                15.6MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 19/                                                                                      1.5MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 191b584a0570e2153fe019887e0b0df05a27efb3335eb37fcb25375e2b59083b.zst                 1.5MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 59/                                                                                     19.7MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 5965786289bc7f2529189dab1e005a3155e3df70e4504ff8590a7b52de514a85.zst                19.7MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 60/                                                                                     20.1MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 604c6b7d25a32f9fb26467f439d5adf2ea4df6efc5e9a3c72a5232f0c5a9b5b7.zst                20.1MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 65/                                                                                     20.7MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 656a1c03eefd4aec26628c057af15771abf30cd49302c29afa3d918bf5be83ab.zst                20.7MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 69/                                                                                      1.1MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 6920b6968ce79568844f722846e101d7565acb535bbcbcf4adf4bcdce4efe29f.zst                 1.1MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 76/                                                                                     20.8MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 762755e78a3fefcacf58abf829522bc1f4676f37e1ae3f979daf6cbe56584e47.zst                20.8MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 79/                                                                                      1.5MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 79f9fac5e7cdfda79cf3175e125e6c2a0cdc67b260d97fddf1f001cc5f4fcca4.zst                 1.5MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── 9f/                                                                                     17.2MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── 9f31623aaa4e42bbb0fe5bf27715acb8951a510d570098be59e1e8845fefa624.zst                17.2MB  06 Nov 2026 03:25
-│   │   │       │   │   │   └── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   ├── README.md                                                                                2.1KB  06 Nov 2026 03:26
-│   │   │       │   │   ├── b6/                                                                                     17.3MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── b621fbb2b0db29d130fb4007b0dc20582a6a3335c307b7f26085f1ec127f7938.zst                17.3MB  06 Nov 2026 03:25
-│   │   │       │   │   ├── c9/                                                                                     17.9MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── c99d671a6b2c19b2ba92e687fbd6c895e700605b98822fdc099ef8201de852b1.zst                17.9MB  06 Nov 2026 03:25
-│   │   │       │   │   ├── cb/                                                                                     20.4MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── cb31e844d9c6f6b55fe7381bfdcefde3365288cf1441e93d5ee0447748a2580c.zst                20.4MB  06 Nov 2026 03:25
-│   │   │       │   │   ├── d8/                                                                                    938.5KB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── d81dc93a065d96d62b766615c6fece944ae5e0fa84cb532a4634727c14715f66.zst                 938KB  06 Nov 2026 03:25
-│   │   │       │   │   ├── de/                                                                                     19.5MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── de1b63a4115a21046dbec9db7972a215ebdfdb97a71bad84ed700e7c150b4c1b.zst                19.5MB  06 Nov 2026 03:25
-│   │   │       │   │   ├── e7/                                                                                      1.1MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── e74fed8dad278b94237356e6593a827b9a624aa807a881876192ca51612027fa.zst                 1.1MB  06 Nov 2026 03:25
-│   │   │       │   │   ├── eb/                                                                                      2.2MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── eb57996e011c21fa9361b748ac4601429722b08f37dcd72a5f6d3bd57940efca.zst                 2.2MB  06 Nov 2026 03:25
-│   │   │       │   │   ├── f5/                                                                                      1.7MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── f5098ccaa7da6831788def2e7cf1d33dec1cf476245eab6bbab19b85c3a08fa5.zst                 1.7MB  06 Nov 2026 03:25
-│   │   │       │   │   ├── f8/                                                                                      1.4MB  06 Nov 2026 03:26
-│   │   │       │   │   │   ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │   │   └── f8a7b81be5174bba2e9bdc08de0a1bb09f569c5fb873271d781ec6700f82d664.zst                 1.4MB  06 Nov 2026 03:25
-│   │   │       │   │   └── fd/                                                                                     16.1MB  06 Nov 2026 03:26
-│   │   │       │   │       ├── README.md                                                                             569B  06 Nov 2026 03:26
-│   │   │       │   │       └── fdab2a7b4ec235ea8f2b612c426f7e16e1a4010840ff6e0b376bebff4d03b178.zst                16.1MB  06 Nov 2026 03:25
-│   │   │       │   └── update.json                                                                                  5.9KB  06 Nov 2026 03:25
-│   │   │       ├── arm64/                                                                                         418.4MB  06 Nov 2026 03:31
-│   │   │       │   ├── README.md                                                                                    1.1KB  06 Nov 2026 03:31
-│   │   │       │   ├── __init__.py                                                                                    62B  06 Nov 2026 03:31
-│   │   │       │   ├── __main__.py                                                                                   452B  06 Nov 2026 03:31
-│   │   │       │   ├── conflict_copies.py                                                                           6.5KB  06 Nov 2026 03:31
-│   │   │       │   ├── data/                                                                                      417.8MB  06 Nov 2026 03:31
+│   │   │       │   ├── partition_fs.py                                                                               73KB  06 Nov 2026 07:36
+│   │   │       │   ├── partition_launcher.py                                                                       29.8KB  06 Nov 2026 07:36
+│   │   │       │   └── zstd_portable/                                                                               397KB  06 Nov 2026 07:36
+│   │   │       │       ├── README.md                                                                                 882B  06 Nov 2026 07:36
+│   │   │       │       ├── __init__.py                                                                             25.7KB  06 Nov 2026 07:36
+│   │   │       │       ├── bin/                                                                                   364.5KB  06 Nov 2026 07:36
+│   │   │       │       │   ├── README.md                                                                             464B  06 Nov 2026 07:36
+│   │   │       │       │   └── linux-x86_64.zip                                                                     364KB  06 Nov 2026 07:36
+│   │   │       │       └── directory_inventory.py                                                                   5.9KB  06 Nov 2026 07:36
+│   │   │       ├── amd64.update/                                                                                   10.7MB  06 Nov 2026 07:36
+│   │   │       │   ├── README.md                                                                                     468B  06 Nov 2026 07:36
+│   │   │       │   ├── catalog.json                                                                                10.7MB  06 Nov 2026 07:36
+│   │   │       │   └── update.json                                                                                   263B  06 Nov 2026 07:36
+│   │   │       ├── arm64/                                                                                         418.4MB  06 Nov 2026 07:37
+│   │   │       │   ├── README.md                                                                                    1.1KB  06 Nov 2026 07:37
+│   │   │       │   ├── __init__.py                                                                                    62B  06 Nov 2026 07:37
+│   │   │       │   ├── __main__.py                                                                                   452B  06 Nov 2026 07:37
+│   │   │       │   ├── conflict_copies.py                                                                           6.5KB  06 Nov 2026 07:37
+│   │   │       │   ├── data/                                                                                      417.8MB  06 Nov 2026 07:37
 │   │   │       │   │   ├── README.md                                                                                 692B  06 Oct 2026 07:20
-│   │   │       │   │   ├── bundle.json                                                                              5.3MB  06 Nov 2026 03:31
-│   │   │       │   │   ├── metrics.json                                                                              821B  06 Nov 2026 03:31
-│   │   │       │   │   └── parts/                                                                                 412.5MB  06 Nov 2026 03:31
-│   │   │       │   │       ├── @activity.json                                                                         4KB  06 Nov 2026 03:31
-│   │   │       │   │       ├── README.md                                                                            1.4KB  06 Nov 2026 03:31
-│   │   │       │   │       └── fs/                                                                                412.4MB  06 Nov 2026 03:31
+│   │   │       │   │   ├── bundle.json                                                                              5.3MB  06 Nov 2026 07:37
+│   │   │       │   │   ├── metrics.json                                                                              820B  06 Nov 2026 07:37
+│   │   │       │   │   └── parts/                                                                                 412.5MB  06 Nov 2026 07:37
+│   │   │       │   │       ├── @activity.json                                                                       3.9KB  06 Nov 2026 07:37
+│   │   │       │   │       ├── README.md                                                                            1.4KB  06 Nov 2026 07:37
+│   │   │       │   │       └── fs/                                                                                412.4MB  06 Nov 2026 07:37
 │   │   │       │   │           ├── README.md                                                                         574B  05 Oct 2026 20:49
-│   │   │       │   │           ├── catalog.json                                                                    10.3MB  06 Nov 2026 03:31
+│   │   │       │   │           ├── catalog.json                                                                    10.3MB  06 Nov 2026 07:37
 │   │   │       │   │           ├── catalogs/                                                                        3.2KB  06 Nov 2026 03:31
 │   │   │       │   │           │   └── README.md                                                                    3.2KB  06 Nov 2026 03:31
 │   │   │       │   │           └── packs/                                                                         402.1MB  06 Nov 2026 03:31
@@ -2047,84 +1987,37 @@ Exactus/                                                                        
 │   │   │       │   │               │   └── README.md                                                                 569B  07 Oct 2026 23:50
 │   │   │       │   │               └── fe/                                                                           804B  04 Nov 2026 14:55
 │   │   │       │   │                   └── README.md                                                                 804B  04 Nov 2026 14:55
-│   │   │       │   ├── partition_fs.py                                                                               73KB  06 Nov 2026 03:31
-│   │   │       │   ├── partition_launcher.py                                                                       29.8KB  06 Nov 2026 03:31
-│   │   │       │   └── zstd_portable/                                                                             506.6KB  06 Nov 2026 03:31
-│   │   │       │       ├── README.md                                                                                 881B  06 Nov 2026 03:31
-│   │   │       │       ├── __init__.py                                                                             25.7KB  06 Nov 2026 03:31
-│   │   │       │       ├── bin/                                                                                   474.2KB  06 Nov 2026 03:31
-│   │   │       │       │   ├── README.md                                                                             458B  06 Nov 2026 03:31
-│   │   │       │       │   └── linux-arm64.zip                                                                    473.7KB  06 Nov 2026 03:31
-│   │   │       │       └── directory_inventory.py                                                                   5.9KB  06 Nov 2026 03:31
-│   │   │       └── arm64.update/                                                                                  290.8MB  06 Nov 2026 03:31
-│   │   │           ├── README.md                                                                                     542B  06 Nov 2026 03:31
-│   │   │           ├── catalog.json                                                                                10.3MB  06 Nov 2026 03:31
-│   │   │           ├── packs/                                                                                     280.5MB  06 Nov 2026 03:31
-│   │   │           │   ├── 09/                                                                                     20.8MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── 098a25bf6a5f246b5463aad163b7d6d2dbaa6b0212f2a6d5287d7248a831f037.zst                20.8MB  06 Nov 2026 03:31
-│   │   │           │   │   └── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   ├── 11/                                                                                     18.7MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── 11012b9c501067a43477087d3e233aa64f7ba49a26c8cfd9d31c4beeda281380.zst                18.7MB  06 Nov 2026 03:31
-│   │   │           │   │   └── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   ├── 2e/                                                                                     17.9MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── 2ee5e03a17358e3993972c4a8c3725cd33f15589eb7ab48e5f236490847ececa.zst                17.9MB  06 Nov 2026 03:31
-│   │   │           │   │   └── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   ├── 5d/                                                                                       19MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── 5dad1b00dbe3bcf5efe4bf03f4424ddfbd4cb6d584dcd33aaedbe85df0aa324b.zst                  19MB  06 Nov 2026 03:31
-│   │   │           │   │   └── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   ├── 64/                                                                                     18.7MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── 641f779e6a198fc8e9b9ab0c00b5411370ecce21432b049803722d88db5d4c95.zst                18.7MB  06 Nov 2026 03:31
-│   │   │           │   │   └── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   ├── 67/                                                                                     20.6MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── 67967f0ae3c32051f060be15d35509af1f8683d5b9b590fc0b0b95197404376e.zst                20.6MB  06 Nov 2026 03:31
-│   │   │           │   │   └── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   ├── 80/                                                                                     19.2MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── 80ac62cbef6d0114ee37aff61102c3e20998a5ce4ff9dda4f87fe6b46631d45c.zst                19.2MB  06 Nov 2026 03:31
-│   │   │           │   │   └── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   ├── README.md                                                                                1.6KB  06 Nov 2026 03:31
-│   │   │           │   ├── a3/                                                                                       18MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   │   └── a3cc5d8f00200b542bcb7d37cb8f69b3e7bd0e259345fab31c0af41ca0ab0ccf.zst                  18MB  06 Nov 2026 03:31
-│   │   │           │   ├── a5/                                                                                     16.5MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   │   └── a565f4eb28edc83aed51bd74d14b367bb00ef94c479699a6210795facc6eac3e.zst                16.5MB  06 Nov 2026 03:31
-│   │   │           │   ├── a8/                                                                                     18.8MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   │   └── a8e7e8cf0fa6ac2266589588a8a61b3c5a4e7595014c1888653fddaace8c3654.zst                18.8MB  06 Nov 2026 03:31
-│   │   │           │   ├── b3/                                                                                       21MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   │   └── b35712c542a1c915b00174b94bf587587dbd808aa05fbf9ac5a0164ce0811f6c.zst                  21MB  06 Nov 2026 03:31
-│   │   │           │   ├── cd/                                                                                     18.8MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   │   └── cd957e43b1d6a71c1ff92eeb6698a969c48fead0f9b01b3b9f75ab637ad6cebe.zst                18.8MB  06 Nov 2026 03:31
-│   │   │           │   ├── d5/                                                                                       17MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   │   └── d5270a3cc521950bd3680b3abfde054f2c4af971c8d966915cfe6cca66baadcf.zst                  17MB  06 Nov 2026 03:31
-│   │   │           │   ├── e2/                                                                                     17.7MB  06 Nov 2026 03:31
-│   │   │           │   │   ├── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │   │   └── e21086cfabb7dfd673a8bf31f891e85e5d34e760f17c9bed79049a1eb895850b.zst                17.6MB  06 Nov 2026 03:31
-│   │   │           │   └── e4/                                                                                     17.7MB  06 Nov 2026 03:31
-│   │   │           │       ├── README.md                                                                             569B  06 Nov 2026 03:31
-│   │   │           │       └── e444cc0a42a53c3b5f1404ebdc7a42127e421ff0b4bba5ccdb78a02da1ecdbaf.zst                17.7MB  06 Nov 2026 03:31
-│   │   │           └── update.json                                                                                  4.3KB  06 Nov 2026 03:31
-│   │   ├── macos/                                                                                                 621.1MB  06 Nov 2026 03:35
+│   │   │       │   ├── partition_fs.py                                                                               73KB  06 Nov 2026 07:37
+│   │   │       │   ├── partition_launcher.py                                                                       29.8KB  06 Nov 2026 07:37
+│   │   │       │   └── zstd_portable/                                                                             506.6KB  06 Nov 2026 07:37
+│   │   │       │       ├── README.md                                                                                 881B  06 Nov 2026 07:37
+│   │   │       │       ├── __init__.py                                                                             25.7KB  06 Nov 2026 07:37
+│   │   │       │       ├── bin/                                                                                   474.2KB  06 Nov 2026 07:37
+│   │   │       │       │   ├── README.md                                                                             458B  06 Nov 2026 07:37
+│   │   │       │       │   └── linux-arm64.zip                                                                    473.7KB  06 Nov 2026 07:37
+│   │   │       │       └── directory_inventory.py                                                                   5.9KB  06 Nov 2026 07:37
+│   │   │       └── arm64.update/                                                                                   10.3MB  06 Nov 2026 07:37
+│   │   │           ├── README.md                                                                                     468B  06 Nov 2026 07:37
+│   │   │           ├── catalog.json                                                                                10.3MB  06 Nov 2026 07:37
+│   │   │           └── update.json                                                                                   263B  06 Nov 2026 07:37
+│   │   ├── macos/                                                                                                 621.1MB  06 Nov 2026 07:38
 │   │   │   ├── README.md                                                                                            1.2KB  06 Oct 2026 07:20
 │   │   │   ├── __init__.py                                                                                            51B  30 Oct 2026 17:33
-│   │   │   ├── amd64/                                                                                             311.4MB  06 Nov 2026 03:35
-│   │   │   │   ├── README.md                                                                                        1.1KB  06 Nov 2026 03:35
-│   │   │   │   ├── __init__.py                                                                                        62B  06 Nov 2026 03:35
-│   │   │   │   ├── __main__.py                                                                                       452B  06 Nov 2026 03:35
-│   │   │   │   ├── conflict_copies.py                                                                               6.5KB  06 Nov 2026 03:35
-│   │   │   │   ├── data/                                                                                          310.6MB  06 Nov 2026 03:35
+│   │   │   ├── amd64/                                                                                             311.4MB  06 Nov 2026 07:38
+│   │   │   │   ├── README.md                                                                                        1.1KB  06 Nov 2026 07:38
+│   │   │   │   ├── __init__.py                                                                                        62B  06 Nov 2026 07:37
+│   │   │   │   ├── __main__.py                                                                                       452B  06 Nov 2026 07:38
+│   │   │   │   ├── conflict_copies.py                                                                               6.5KB  06 Nov 2026 07:37
+│   │   │   │   ├── data/                                                                                          310.6MB  06 Nov 2026 07:38
 │   │   │   │   │   ├── README.md                                                                                     682B  06 Oct 2026 07:20
-│   │   │   │   │   ├── bundle.json                                                                                  4.9MB  06 Nov 2026 03:35
-│   │   │   │   │   ├── metrics.json                                                                                  864B  06 Nov 2026 03:35
-│   │   │   │   │   └── parts/                                                                                     305.7MB  06 Nov 2026 03:35
-│   │   │   │   │       ├── @activity.json                                                                             4KB  06 Nov 2026 03:35
-│   │   │   │   │       ├── README.md                                                                                1.4KB  06 Nov 2026 03:35
-│   │   │   │   │       └── fs/                                                                                    305.7MB  06 Nov 2026 03:35
+│   │   │   │   │   ├── bundle.json                                                                                  4.9MB  06 Nov 2026 07:38
+│   │   │   │   │   ├── metrics.json                                                                                  864B  06 Nov 2026 07:38
+│   │   │   │   │   └── parts/                                                                                     305.7MB  06 Nov 2026 07:38
+│   │   │   │   │       ├── @activity.json                                                                             4KB  06 Nov 2026 07:38
+│   │   │   │   │       ├── README.md                                                                                1.4KB  06 Nov 2026 07:38
+│   │   │   │   │       └── fs/                                                                                    305.7MB  06 Nov 2026 07:38
 │   │   │   │   │           ├── README.md                                                                             574B  05 Oct 2026 19:24
-│   │   │   │   │           ├── catalog.json                                                                         9.4MB  06 Nov 2026 03:35
+│   │   │   │   │           ├── catalog.json                                                                         9.4MB  06 Nov 2026 07:38
 │   │   │   │   │           ├── catalogs/                                                                            2.2KB  04 Nov 2026 13:58
 │   │   │   │   │           │   └── README.md                                                                        2.2KB  04 Nov 2026 13:58
 │   │   │   │   │           └── packs/                                                                             296.3MB  04 Nov 2026 13:58
@@ -2461,34 +2354,34 @@ Exactus/                                                                        
 │   │   │   │   │               │   └── README.md                                                                     569B  31 Oct 2026 02:13
 │   │   │   │   │               └── ff/                                                                               804B  31 Oct 2026 02:13
 │   │   │   │   │                   └── README.md                                                                     804B  31 Oct 2026 02:13
-│   │   │   │   ├── partition_fs.py                                                                                   73KB  06 Nov 2026 03:35
-│   │   │   │   ├── partition_launcher.py                                                                           29.8KB  06 Nov 2026 03:35
-│   │   │   │   └── zstd_portable/                                                                                 695.9KB  06 Nov 2026 03:35
-│   │   │   │       ├── README.md                                                                                     949B  06 Nov 2026 03:35
-│   │   │   │       ├── __init__.py                                                                                 25.7KB  06 Nov 2026 03:35
-│   │   │   │       ├── bin/                                                                                       663.4KB  06 Nov 2026 03:35
-│   │   │   │       │   ├── README.md                                                                                 485B  06 Nov 2026 03:35
-│   │   │   │       │   └── macos-universal2.zip                                                                   662.9KB  06 Nov 2026 03:35
-│   │   │   │       └── directory_inventory.py                                                                       5.9KB  06 Nov 2026 03:35
-│   │   │   ├── amd64.update/                                                                                        9.4MB  06 Nov 2026 03:35
-│   │   │   │   ├── README.md                                                                                         468B  06 Nov 2026 03:35
-│   │   │   │   ├── catalog.json                                                                                     9.4MB  06 Nov 2026 03:35
-│   │   │   │   └── update.json                                                                                       262B  06 Nov 2026 03:35
-│   │   │   ├── arm64/                                                                                             290.9MB  06 Nov 2026 03:33
-│   │   │   │   ├── README.md                                                                                        1.1KB  06 Nov 2026 03:33
-│   │   │   │   ├── __init__.py                                                                                        62B  06 Nov 2026 03:33
-│   │   │   │   ├── __main__.py                                                                                       452B  06 Nov 2026 03:33
-│   │   │   │   ├── conflict_copies.py                                                                               6.5KB  06 Nov 2026 03:33
-│   │   │   │   ├── data/                                                                                          290.1MB  06 Nov 2026 03:33
+│   │   │   │   ├── partition_fs.py                                                                                   73KB  06 Nov 2026 07:37
+│   │   │   │   ├── partition_launcher.py                                                                           29.8KB  06 Nov 2026 07:37
+│   │   │   │   └── zstd_portable/                                                                                 695.9KB  06 Nov 2026 07:37
+│   │   │   │       ├── README.md                                                                                     949B  06 Nov 2026 07:37
+│   │   │   │       ├── __init__.py                                                                                 25.7KB  06 Nov 2026 07:37
+│   │   │   │       ├── bin/                                                                                       663.4KB  06 Nov 2026 07:37
+│   │   │   │       │   ├── README.md                                                                                 485B  06 Nov 2026 07:37
+│   │   │   │       │   └── macos-universal2.zip                                                                   662.9KB  06 Nov 2026 07:37
+│   │   │   │       └── directory_inventory.py                                                                       5.9KB  06 Nov 2026 07:37
+│   │   │   ├── amd64.update/                                                                                        9.4MB  06 Nov 2026 07:37
+│   │   │   │   ├── README.md                                                                                         468B  06 Nov 2026 07:37
+│   │   │   │   ├── catalog.json                                                                                     9.4MB  06 Nov 2026 07:37
+│   │   │   │   └── update.json                                                                                       262B  06 Nov 2026 07:37
+│   │   │   ├── arm64/                                                                                             290.9MB  06 Nov 2026 07:37
+│   │   │   │   ├── README.md                                                                                        1.1KB  06 Nov 2026 07:37
+│   │   │   │   ├── __init__.py                                                                                        62B  06 Nov 2026 07:37
+│   │   │   │   ├── __main__.py                                                                                       452B  06 Nov 2026 07:37
+│   │   │   │   ├── conflict_copies.py                                                                               6.5KB  06 Nov 2026 07:37
+│   │   │   │   ├── data/                                                                                          290.1MB  06 Nov 2026 07:37
 │   │   │   │   │   ├── README.md                                                                                     682B  06 Oct 2026 07:21
-│   │   │   │   │   ├── bundle.json                                                                                  4.9MB  06 Nov 2026 03:33
-│   │   │   │   │   ├── metrics.json                                                                                  864B  06 Nov 2026 03:33
-│   │   │   │   │   └── parts/                                                                                     285.2MB  06 Nov 2026 03:33
-│   │   │   │   │       ├── @activity.json                                                                             4KB  06 Nov 2026 03:33
-│   │   │   │   │       ├── README.md                                                                                1.4KB  06 Nov 2026 03:33
-│   │   │   │   │       └── fs/                                                                                    285.2MB  06 Nov 2026 03:33
+│   │   │   │   │   ├── bundle.json                                                                                  4.9MB  06 Nov 2026 07:37
+│   │   │   │   │   ├── metrics.json                                                                                  864B  06 Nov 2026 07:37
+│   │   │   │   │   └── parts/                                                                                     285.2MB  06 Nov 2026 07:37
+│   │   │   │   │       ├── @activity.json                                                                             4KB  06 Nov 2026 07:37
+│   │   │   │   │       ├── README.md                                                                                1.4KB  06 Nov 2026 07:37
+│   │   │   │   │       └── fs/                                                                                    285.2MB  06 Nov 2026 07:37
 │   │   │   │   │           ├── README.md                                                                             574B  05 Oct 2026 20:51
-│   │   │   │   │           ├── catalog.json                                                                         9.3MB  06 Nov 2026 03:33
+│   │   │   │   │           ├── catalog.json                                                                         9.3MB  06 Nov 2026 07:37
 │   │   │   │   │           ├── catalogs/                                                                              3KB  04 Nov 2026 14:02
 │   │   │   │   │           │   └── README.md                                                                          3KB  04 Nov 2026 14:02
 │   │   │   │   │           └── packs/                                                                             275.9MB  04 Nov 2026 14:02
@@ -2887,37 +2780,37 @@ Exactus/                                                                        
 │   │   │   │   │               │   └── README.md                                                                     569B  31 Oct 2026 02:13
 │   │   │   │   │               └── ff/                                                                               569B  31 Oct 2026 02:13
 │   │   │   │   │                   └── README.md                                                                     569B  31 Oct 2026 02:13
-│   │   │   │   ├── partition_fs.py                                                                                   73KB  06 Nov 2026 03:33
-│   │   │   │   ├── partition_launcher.py                                                                           29.8KB  06 Nov 2026 03:33
-│   │   │   │   └── zstd_portable/                                                                                 695.9KB  06 Nov 2026 03:33
-│   │   │   │       ├── README.md                                                                                     948B  06 Nov 2026 03:33
-│   │   │   │       ├── __init__.py                                                                                 25.7KB  06 Nov 2026 03:33
-│   │   │   │       ├── bin/                                                                                       663.4KB  06 Nov 2026 03:33
-│   │   │   │       │   ├── README.md                                                                                 484B  06 Nov 2026 03:33
-│   │   │   │       │   └── macos-universal2.zip                                                                   662.9KB  06 Nov 2026 03:33
-│   │   │   │       └── directory_inventory.py                                                                       5.9KB  06 Nov 2026 03:33
-│   │   │   └── arm64.update/                                                                                        9.3MB  06 Nov 2026 03:33
-│   │   │       ├── README.md                                                                                         468B  06 Nov 2026 03:33
-│   │   │       ├── catalog.json                                                                                     9.3MB  06 Nov 2026 03:33
-│   │   │       └── update.json                                                                                       262B  06 Nov 2026 03:33
-│   │   └── windows/                                                                                               696.9MB  06 Nov 2026 03:40
+│   │   │   │   ├── partition_fs.py                                                                                   73KB  06 Nov 2026 07:37
+│   │   │   │   ├── partition_launcher.py                                                                           29.8KB  06 Nov 2026 07:37
+│   │   │   │   └── zstd_portable/                                                                                 695.9KB  06 Nov 2026 07:37
+│   │   │   │       ├── README.md                                                                                     948B  06 Nov 2026 07:37
+│   │   │   │       ├── __init__.py                                                                                 25.7KB  06 Nov 2026 07:37
+│   │   │   │       ├── bin/                                                                                       663.4KB  06 Nov 2026 07:37
+│   │   │   │       │   ├── README.md                                                                                 484B  06 Nov 2026 07:37
+│   │   │   │       │   └── macos-universal2.zip                                                                   662.9KB  06 Nov 2026 07:37
+│   │   │   │       └── directory_inventory.py                                                                       5.9KB  06 Nov 2026 07:37
+│   │   │   └── arm64.update/                                                                                        9.3MB  06 Nov 2026 07:37
+│   │   │       ├── README.md                                                                                         468B  06 Nov 2026 07:37
+│   │   │       ├── catalog.json                                                                                     9.3MB  06 Nov 2026 07:37
+│   │   │       └── update.json                                                                                       262B  06 Nov 2026 07:37
+│   │   └── windows/                                                                                               696.9MB  06 Nov 2026 07:38
 │   │       ├── README.md                                                                                            1.3KB  06 Oct 2026 07:21
 │   │       ├── __init__.py                                                                                            51B  30 Oct 2026 17:33
-│   │       ├── amd64/                                                                                             345.9MB  06 Nov 2026 03:37
-│   │       │   ├── README.md                                                                                        1.1KB  06 Nov 2026 03:37
-│   │       │   ├── __init__.py                                                                                        62B  06 Nov 2026 03:37
-│   │       │   ├── __main__.py                                                                                       452B  06 Nov 2026 03:37
-│   │       │   ├── conflict_copies.py                                                                               6.5KB  06 Nov 2026 03:37
-│   │       │   ├── data/                                                                                          345.1MB  06 Nov 2026 03:37
+│   │       ├── amd64/                                                                                             345.9MB  06 Nov 2026 07:38
+│   │       │   ├── README.md                                                                                        1.1KB  06 Nov 2026 07:38
+│   │       │   ├── __init__.py                                                                                        62B  06 Nov 2026 07:38
+│   │       │   ├── __main__.py                                                                                       452B  06 Nov 2026 07:38
+│   │       │   ├── conflict_copies.py                                                                               6.5KB  06 Nov 2026 07:38
+│   │       │   ├── data/                                                                                          345.1MB  06 Nov 2026 07:38
 │   │       │   │   ├── README.md                                                                                     839B  06 Oct 2026 07:21
-│   │       │   │   ├── bundle.json                                                                                  4.9MB  06 Nov 2026 03:37
-│   │       │   │   ├── metrics.json                                                                                  866B  06 Nov 2026 03:37
-│   │       │   │   └── parts/                                                                                     340.2MB  06 Nov 2026 03:37
-│   │       │   │       ├── @activity.json                                                                             4KB  06 Nov 2026 03:37
-│   │       │   │       ├── README.md                                                                                1.4KB  06 Nov 2026 03:37
-│   │       │   │       └── fs/                                                                                    340.2MB  06 Nov 2026 03:37
+│   │       │   │   ├── bundle.json                                                                                  4.9MB  06 Nov 2026 07:38
+│   │       │   │   ├── metrics.json                                                                                  865B  06 Nov 2026 07:38
+│   │       │   │   └── parts/                                                                                     340.2MB  06 Nov 2026 07:38
+│   │       │   │       ├── @activity.json                                                                             4KB  06 Nov 2026 07:38
+│   │       │   │       ├── README.md                                                                                1.4KB  06 Nov 2026 07:38
+│   │       │   │       └── fs/                                                                                    340.2MB  06 Nov 2026 07:38
 │   │       │   │           ├── README.md                                                                             574B  05 Oct 2026 21:02
-│   │       │   │           ├── catalog.json                                                                         9.5MB  06 Nov 2026 03:37
+│   │       │   │           ├── catalog.json                                                                         9.5MB  06 Nov 2026 07:38
 │   │       │   │           ├── catalogs/                                                                            2.2KB  04 Nov 2026 14:07
 │   │       │   │           │   └── README.md                                                                        2.2KB  04 Nov 2026 14:07
 │   │       │   │           └── packs/                                                                             330.7MB  04 Nov 2026 14:07
@@ -3259,34 +3152,34 @@ Exactus/                                                                        
 │   │       │   │               └── fe/                                                                              1.8MB  31 Oct 2026 02:13
 │   │       │   │                   ├── README.md                                                                     569B  31 Oct 2026 02:13
 │   │       │   │                   └── fe93ddd88a9e351a9d1d9d9d83e7b4065fd171bf19b8cccc2825930926740bde.zst         1.8MB  31 Oct 2026 02:13
-│   │       │   ├── partition_fs.py                                                                                   73KB  06 Nov 2026 03:37
-│   │       │   ├── partition_launcher.py                                                                           29.8KB  06 Nov 2026 03:37
-│   │       │   └── zstd_portable/                                                                                   700KB  06 Nov 2026 03:37
-│   │       │       ├── README.md                                                                                     950B  06 Nov 2026 03:37
-│   │       │       ├── __init__.py                                                                                 25.7KB  06 Nov 2026 03:37
-│   │       │       ├── bin/                                                                                       667.5KB  06 Nov 2026 03:37
-│   │       │       │   ├── README.md                                                                                 480B  06 Nov 2026 03:37
-│   │       │       │   └── windows-x86_64.zip                                                                       667KB  06 Nov 2026 03:37
-│   │       │       └── directory_inventory.py                                                                       5.9KB  06 Nov 2026 03:37
-│   │       ├── amd64.update/                                                                                        9.5MB  06 Nov 2026 03:37
-│   │       │   ├── README.md                                                                                         468B  06 Nov 2026 03:37
-│   │       │   ├── catalog.json                                                                                     9.5MB  06 Nov 2026 03:37
-│   │       │   └── update.json                                                                                       262B  06 Nov 2026 03:37
-│   │       ├── arm64/                                                                                             332.6MB  06 Nov 2026 03:40
-│   │       │   ├── README.md                                                                                        1.1KB  06 Nov 2026 03:40
-│   │       │   ├── __init__.py                                                                                        62B  06 Nov 2026 03:40
-│   │       │   ├── __main__.py                                                                                       452B  06 Nov 2026 03:40
-│   │       │   ├── conflict_copies.py                                                                               6.5KB  06 Nov 2026 03:40
-│   │       │   ├── data/                                                                                          332.2MB  06 Nov 2026 03:40
+│   │       │   ├── partition_fs.py                                                                                   73KB  06 Nov 2026 07:38
+│   │       │   ├── partition_launcher.py                                                                           29.8KB  06 Nov 2026 07:38
+│   │       │   └── zstd_portable/                                                                                   700KB  06 Nov 2026 07:38
+│   │       │       ├── README.md                                                                                     950B  06 Nov 2026 07:38
+│   │       │       ├── __init__.py                                                                                 25.7KB  06 Nov 2026 07:38
+│   │       │       ├── bin/                                                                                       667.5KB  06 Nov 2026 07:38
+│   │       │       │   ├── README.md                                                                                 480B  06 Nov 2026 07:38
+│   │       │       │   └── windows-x86_64.zip                                                                       667KB  06 Nov 2026 07:38
+│   │       │       └── directory_inventory.py                                                                       5.9KB  06 Nov 2026 07:38
+│   │       ├── amd64.update/                                                                                        9.5MB  06 Nov 2026 07:38
+│   │       │   ├── README.md                                                                                         468B  06 Nov 2026 07:38
+│   │       │   ├── catalog.json                                                                                     9.5MB  06 Nov 2026 07:38
+│   │       │   └── update.json                                                                                       262B  06 Nov 2026 07:38
+│   │       ├── arm64/                                                                                             332.6MB  06 Nov 2026 07:38
+│   │       │   ├── README.md                                                                                        1.1KB  06 Nov 2026 07:38
+│   │       │   ├── __init__.py                                                                                        62B  06 Nov 2026 07:38
+│   │       │   ├── __main__.py                                                                                       452B  06 Nov 2026 07:38
+│   │       │   ├── conflict_copies.py                                                                               6.5KB  06 Nov 2026 07:38
+│   │       │   ├── data/                                                                                          332.2MB  06 Nov 2026 07:38
 │   │       │   │   ├── README.md                                                                                     839B  06 Oct 2026 07:21
-│   │       │   │   ├── bundle.json                                                                                  4.5MB  06 Nov 2026 03:40
-│   │       │   │   ├── metrics.json                                                                                  835B  06 Nov 2026 03:40
-│   │       │   │   └── parts/                                                                                     327.7MB  06 Nov 2026 03:40
-│   │       │   │       ├── @activity.json                                                                             4KB  06 Nov 2026 03:40
-│   │       │   │       ├── README.md                                                                                1.4KB  06 Nov 2026 03:40
-│   │       │   │       └── fs/                                                                                    327.7MB  06 Nov 2026 03:40
+│   │       │   │   ├── bundle.json                                                                                  4.5MB  06 Nov 2026 07:38
+│   │       │   │   ├── metrics.json                                                                                  836B  06 Nov 2026 07:38
+│   │       │   │   └── parts/                                                                                     327.7MB  06 Nov 2026 07:38
+│   │       │   │       ├── @activity.json                                                                           3.9KB  06 Nov 2026 07:38
+│   │       │   │       ├── README.md                                                                                1.4KB  06 Nov 2026 07:38
+│   │       │   │       └── fs/                                                                                    327.7MB  06 Nov 2026 07:38
 │   │       │   │           ├── README.md                                                                             574B  05 Oct 2026 21:04
-│   │       │   │           ├── catalog.json                                                                         8.8MB  06 Nov 2026 03:40
+│   │       │   │           ├── catalog.json                                                                         8.8MB  06 Nov 2026 07:38
 │   │       │   │           ├── catalogs/                                                                            2.7KB  04 Nov 2026 14:12
 │   │       │   │           │   └── README.md                                                                        2.7KB  04 Nov 2026 14:12
 │   │       │   │           └── packs/                                                                             318.8MB  04 Nov 2026 14:12
@@ -3622,19 +3515,19 @@ Exactus/                                                                        
 │   │       │   │               │   └── README.md                                                                     569B  05 Oct 2026 21:04
 │   │       │   │               └── fa/                                                                               569B  31 Oct 2026 02:13
 │   │       │   │                   └── README.md                                                                     569B  31 Oct 2026 02:13
-│   │       │   ├── partition_fs.py                                                                                   73KB  06 Nov 2026 03:40
-│   │       │   ├── partition_launcher.py                                                                           29.8KB  06 Nov 2026 03:40
-│   │       │   └── zstd_portable/                                                                                 304.6KB  06 Nov 2026 03:40
-│   │       │       ├── README.md                                                                                     949B  06 Nov 2026 03:40
-│   │       │       ├── __init__.py                                                                                 25.7KB  06 Nov 2026 03:40
-│   │       │       ├── bin/                                                                                       272.1KB  06 Nov 2026 03:40
-│   │       │       │   ├── README.md                                                                                 474B  06 Nov 2026 03:40
-│   │       │       │   └── windows-arm64.zip                                                                      271.6KB  06 Nov 2026 03:40
-│   │       │       └── directory_inventory.py                                                                       5.9KB  06 Nov 2026 03:40
-│   │       └── arm64.update/                                                                                        8.8MB  06 Nov 2026 03:40
-│   │           ├── README.md                                                                                         468B  06 Nov 2026 03:40
-│   │           ├── catalog.json                                                                                     8.8MB  06 Nov 2026 03:40
-│   │           └── update.json                                                                                       262B  06 Nov 2026 03:40
+│   │       │   ├── partition_fs.py                                                                                   73KB  06 Nov 2026 07:38
+│   │       │   ├── partition_launcher.py                                                                           29.8KB  06 Nov 2026 07:38
+│   │       │   └── zstd_portable/                                                                                 304.6KB  06 Nov 2026 07:38
+│   │       │       ├── README.md                                                                                     949B  06 Nov 2026 07:38
+│   │       │       ├── __init__.py                                                                                 25.7KB  06 Nov 2026 07:38
+│   │       │       ├── bin/                                                                                       272.1KB  06 Nov 2026 07:38
+│   │       │       │   ├── README.md                                                                                 474B  06 Nov 2026 07:38
+│   │       │       │   └── windows-arm64.zip                                                                      271.6KB  06 Nov 2026 07:38
+│   │       │       └── directory_inventory.py                                                                       5.9KB  06 Nov 2026 07:38
+│   │       └── arm64.update/                                                                                        8.8MB  06 Nov 2026 07:38
+│   │           ├── README.md                                                                                         468B  06 Nov 2026 07:38
+│   │           ├── catalog.json                                                                                     8.8MB  06 Nov 2026 07:38
+│   │           └── update.json                                                                                       262B  06 Nov 2026 07:38
 │   ├── docs/                                                                                                        1.2MB  04 Nov 2026 06:36
 │   │   ├── README.md                                                                                                1.9KB  31 Oct 2026 02:31
 │   │   ├── bundle/                                                                                                108.4KB  31 Oct 2026 06:39
@@ -3687,7 +3580,7 @@ Exactus/                                                                        
 │   │       └── visual_cause/                                                                                       18.9KB  31 Oct 2026 06:20
 │   │           ├── DOCS.md                                                                                         18.2KB  31 Oct 2026 06:20
 │   │           └── README.md                                                                                         688B  14 Oct 2026 23:50
-│   ├── tests/                                                                                                       2.8MB  05 Nov 2026 23:50
+│   ├── tests/                                                                                                       2.8MB  06 Nov 2026 09:40
 │   │   ├── README.md                                                                                                2.6KB  31 Oct 2026 02:13
 │   │   ├── __init__.py                                                                                                22B  04 Nov 2026 12:33
 │   │   ├── bundle/                                                                                                 21.6KB  04 Nov 2026 12:33
@@ -3754,7 +3647,7 @@ Exactus/                                                                        
 │   │   │   │       ├── index.html                                                                                    427B  31 Oct 2026 02:13
 │   │   │   │       └── style.css                                                                                     582B  31 Oct 2026 02:13
 │   │   │   └── test_standalone.py                                                                                   3.8KB  04 Nov 2026 12:33
-│   │   └── tools/                                                                                                   2.7MB  05 Nov 2026 23:50
+│   │   └── tools/                                                                                                   2.7MB  06 Nov 2026 09:40
 │   │       ├── README.md                                                                                            3.1KB  31 Oct 2026 02:13
 │   │       ├── __init__.py                                                                                            68B  04 Nov 2026 12:33
 │   │       ├── actions/                                                                                            17.1KB  04 Nov 2026 12:33
@@ -3762,7 +3655,7 @@ Exactus/                                                                        
 │   │       │   ├── __init__.py                                                                                        88B  04 Nov 2026 12:33
 │   │       │   ├── test_actions.py                                                                                 15.5KB  04 Nov 2026 12:33
 │   │       │   └── test_examples.py                                                                                   1KB  04 Nov 2026 12:33
-│   │       ├── common/                                                                                            559.7KB  05 Nov 2026 02:09
+│   │       ├── common/                                                                                            569.6KB  06 Nov 2026 09:40
 │   │       │   ├── README.md                                                                                          7KB  05 Nov 2026 02:03
 │   │       │   ├── __init__.py                                                                                        97B  04 Nov 2026 12:33
 │   │       │   ├── js/                                                                                             17.7KB  01 Nov 2026 13:06
@@ -3788,7 +3681,7 @@ Exactus/                                                                        
 │   │       │   ├── test_directory_inventory.py                                                                        5KB  04 Nov 2026 12:33
 │   │       │   ├── test_envelope.py                                                                                11.3KB  04 Nov 2026 12:33
 │   │       │   ├── test_examples_run.py                                                                               7KB  04 Nov 2026 12:33
-│   │       │   ├── test_execution.py                                                                               40.4KB  04 Nov 2026 12:33
+│   │       │   ├── test_execution.py                                                                               50.3KB  06 Nov 2026 09:40
 │   │       │   ├── test_models_api.py                                                                              17.1KB  04 Nov 2026 12:33
 │   │       │   ├── test_nesting_guard.py                                                                            2.8KB  05 Nov 2026 02:02
 │   │       │   ├── test_output_tree.py                                                                              9.7KB  04 Nov 2026 22:16
@@ -4043,7 +3936,7 @@ Exactus/                                                                        
 │   │           ├── test_report.py                                                                                     5KB  04 Nov 2026 12:33
 │   │           ├── test_service.py                                                                                  7.3KB  04 Nov 2026 12:33
 │   │           └── test_targets.py                                                                                 10.9KB  04 Nov 2026 12:33
-│   └── tools/                                                                                                       6.5MB  05 Nov 2026 23:57
+│   └── tools/                                                                                                       6.5MB  07 Dec 2026 15:14
 │       ├── README.md                                                                                                9.7KB  31 Oct 2026 02:13
 │       ├── __init__.py                                                                                                92B  04 Nov 2026 12:33
 │       ├── __main__.py                                                                                               11KB  04 Nov 2026 12:33
@@ -4067,7 +3960,7 @@ Exactus/                                                                        
 │       │   ├── json_types.py                                                                                         660B  04 Nov 2026 12:33
 │       │   ├── process_control.py                                                                                   7.1KB  04 Nov 2026 12:33
 │       │   └── runner.py                                                                                           38.6KB  04 Nov 2026 22:16
-│       ├── common/                                                                                                952.1KB  05 Nov 2026 23:57
+│       ├── common/                                                                                                955.3KB  07 Dec 2026 15:14
 │       │   ├── README.md                                                                                           12.6KB  05 Nov 2026 01:51
 │       │   ├── __init__.py                                                                                           109B  04 Nov 2026 12:33
 │       │   ├── activity.py                                                                                         19.8KB  04 Nov 2026 12:33
@@ -4079,20 +3972,20 @@ Exactus/                                                                        
 │       │   ├── conflict_copies.py                                                                                   6.5KB  04 Nov 2026 12:33
 │       │   ├── digest.py                                                                                           15.7KB  04 Nov 2026 12:33
 │       │   ├── directory_docs.py                                                                                     862B  04 Nov 2026 12:33
-│       │   ├── directory_inventory.py                                                                               5.9KB  04 Nov 2026 12:33
+│       │   ├── directory_inventory.py                                                                                 6KB  07 Dec 2026 15:14
 │       │   ├── envelope.py                                                                                         17.4KB  04 Nov 2026 22:16
 │       │   ├── examples/                                                                                           15.9KB  04 Nov 2026 22:16
 │       │   │   ├── README.md                                                                                        3.3KB  13 Oct 2026 12:18
 │       │   │   ├── __init__.py                                                                                        75B  04 Nov 2026 12:33
 │       │   │   ├── __main__.py                                                                                       298B  04 Nov 2026 12:33
 │       │   │   └── run.py                                                                                          12.3KB  04 Nov 2026 22:16
-│       │   ├── execution.py                                                                                        88.7KB  04 Nov 2026 22:16
+│       │   ├── execution.py                                                                                        88.9KB  06 Nov 2026 09:10
 │       │   ├── json_types.py                                                                                        1.3KB  04 Nov 2026 12:33
 │       │   ├── models.py                                                                                           15.6KB  04 Nov 2026 22:16
 │       │   ├── nesting_guard.py                                                                                     3.1KB  05 Nov 2026 20:15
 │       │   ├── path_filters.py                                                                                      5.7KB  04 Nov 2026 12:33
 │       │   ├── pipeline_supervisor.py                                                                              27.5KB  04 Nov 2026 12:33
-│       │   ├── process_control.py                                                                                   8.7KB  04 Nov 2026 12:33
+│       │   ├── process_control.py                                                                                  11.7KB  27 Nov 2026 01:03
 │       │   ├── process_layer/                                                                                      44.7KB  04 Nov 2026 12:33
 │       │   │   ├── README.md                                                                                         689B  31 Oct 2026 02:13
 │       │   │   ├── __init__.py                                                                                       125B  04 Nov 2026 12:33
@@ -4152,12 +4045,12 @@ Exactus/                                                                        
 │       │   ├── defaults.py                                                                                          6.8KB  04 Nov 2026 22:16
 │       │   ├── main.py                                                                                              6.1KB  04 Nov 2026 12:33
 │       │   └── startup.py                                                                                           2.7KB  04 Nov 2026 12:33
-│       ├── coverage_tests/                                                                                        397.4KB  04 Nov 2026 22:16
+│       ├── coverage_tests/                                                                                        397.5KB  06 Nov 2026 08:11
 │       │   ├── README.md                                                                                           10.1KB  04 Nov 2026 03:15
 │       │   ├── __init__.py                                                                                            96B  04 Nov 2026 12:33
 │       │   ├── arguments.py                                                                                         9.3KB  04 Nov 2026 12:33
 │       │   ├── backend.py                                                                                           2.4KB  04 Nov 2026 12:33
-│       │   ├── core.py                                                                                              220KB  04 Nov 2026 22:16
+│       │   ├── core.py                                                                                            220.1KB  06 Nov 2026 08:11
 │       │   ├── event_progress.py                                                                                    7.3KB  04 Nov 2026 12:33
 │       │   ├── event_stream.py                                                                                      5.1KB  04 Nov 2026 12:33
 │       │   ├── incremental.py                                                                                       9.5KB  04 Nov 2026 12:33
@@ -4174,11 +4067,11 @@ Exactus/                                                                        
 │       │   │       ├── mapping.json                                                                                 2.5KB  14 Oct 2026 10:07
 │       │   │       └── template.md                                                                                  6.3KB  31 Oct 2026 02:13
 │       │   └── tracebacks.py                                                                                       15.2KB  04 Nov 2026 12:33
-│       ├── docs/                                                                                                  134.5KB  04 Nov 2026 22:16
+│       ├── docs/                                                                                                  134.8KB  10 Nov 2026 18:04
 │       │   ├── README.md                                                                                            2.2KB  14 Oct 2026 00:02
 │       │   ├── __init__.py                                                                                            82B  04 Nov 2026 12:33
 │       │   ├── arguments.py                                                                                         1.2KB  04 Nov 2026 12:33
-│       │   ├── core.py                                                                                              123KB  04 Nov 2026 22:16
+│       │   ├── core.py                                                                                            123.3KB  10 Nov 2026 18:04
 │       │   ├── main.py                                                                                                4KB  04 Nov 2026 12:33
 │       │   └── templates/                                                                                           3.9KB  14 Oct 2026 00:02
 │       │       ├── README.md                                                                                         688B  14 Oct 2026 00:02
@@ -5253,7 +5146,7 @@ Exactus/                                                                        
 │       └── websocket.d.ts                                                                                           4.7KB  05 Oct 2026 00:36
 ├── package-lock.json                                                                                                4.2KB  05 Nov 2026 01:19
 ├── package.json                                                                                                      255B  05 Nov 2026 01:19
-├── pyproject.toml                                                                                                    36KB  06 Nov 2026 07:33
+├── pyproject.toml                                                                                                    36KB  07 Dec 2026 16:24
 ├── stylelint.config.mjs                                                                                             2.7KB  06 Nov 2026 00:16
 ├── uv.lock                                                                                                          314KB  04 Nov 2026 01:53
 └── wiki/                                                                                                          387.9KB  01 Nov 2026 12:36
