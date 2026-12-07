@@ -30,12 +30,14 @@ class Constants:
         term_wait_seconds: Grouped module constant.
         poll_seconds: Grouped module constant.
         notice_lifetime_seconds: Grouped module constant.
+        paused_lifetime_seconds: Grouped module constant.
 
     """
 
     term_wait_seconds: Final[float] = 3.0
     poll_seconds: Final[float] = 0.05
     notice_lifetime_seconds: Final[float] = 30.0
+    paused_lifetime_seconds: Final[float] = 86400.0
 
 
 def new_run_id() -> str:
@@ -205,7 +207,7 @@ def terminate_tree(
             marker.unlink(missing_ok=True)
 
 
-def pause_tree(*, pid: int, exclude: Iterable[int] = ()) -> None:
+def pause_tree(*, pid: int, exclude: Iterable[int] = ()) -> tuple[int, ...]:
     """Suspend a process tree until ``resume_tree`` releases it.
 
     Unlike ``terminate_tree`` the tree stays registered and alive —
@@ -221,16 +223,105 @@ def pause_tree(*, pid: int, exclude: Iterable[int] = ()) -> None:
             handler pending, so the next ``SIGCONT`` wakes the process
             only for the stale handler to stop it again — permanently.
 
+    Returns:
+        Processes that were signaled, deepest descendants first and the
+        root last.
+
     """
     signum: Signals | None = getattr(Signals, "SIGSTOP", None)
     if signum is None or pid <= 0 or pid == getpid():
-        return
+        return ()
     skipped: frozenset[int] = frozenset(exclude)
+    stopped: list[int] = []
     for target in (*descendants(pid=pid), pid):
         if target in skipped:
             continue
         with suppress(OSError):
             kill(target, signum)
+            stopped.append(target)
+    return tuple(stopped)
+
+
+def _paused_marker(*, run_id: str) -> Path:
+    """Return the marker path recording one run's tree-suspended pids.
+
+    Args:
+        run_id: Suspended run identifier.
+
+    Returns:
+        Marker path inside the shared temporary directory.
+
+    """
+    return Path(gettempdir()) / f"exactus-paused-{run_id}.json"
+
+
+def record_paused_tree(*, run_id: str, pids: tuple[int, ...]) -> None:
+    """Persist the processes ``pause_tree`` suspended for one run.
+
+    The release path may select an IPC resume for the run's worker; the
+    marker lets it also continue the remaining stopped descendants.
+    Overlapping pauses merge their pid sets so every recorded process is
+    released exactly once.
+
+    Args:
+        run_id: Suspended run identifier.
+        pids: Processes the pause signaled.
+
+    """
+    if not pids:
+        return
+    marker: Path = _paused_marker(run_id=run_id)
+    merged: list[int] = []
+    previous: dict[str, JsonValue] | None = read_json(path=marker)
+    if previous is not None:
+        created: JsonValue | None = previous.get("created_at")
+        if (
+            isinstance(created, int | float)
+            and 0 <= time() - created < Constants.paused_lifetime_seconds
+        ):
+            stored: JsonValue | None = previous.get("pids")
+            if isinstance(stored, list):
+                merged.extend(item for item in stored if isinstance(item, int))
+    for target in pids:
+        if target not in merged:
+            merged.append(target)
+    write_json(
+        path=marker,
+        payload={
+            "created_at": time(),
+            "pids": cast(typ="JsonValue", val=merged),
+        },
+    )
+
+
+def resume_paused_tree(*, run_id: str) -> None:
+    """Continue every process ``pause_tree`` recorded for one run.
+
+    ``SIGCONT`` is a no-op on processes that are already running, so
+    releasing a recorded set is safe even when a worker later adopted an
+    IPC pause lease. The marker is consumed on first use so each stored
+    process is continued exactly once.
+
+    Args:
+        run_id: Suspended run identifier.
+
+    """
+    marker: Path = _paused_marker(run_id=run_id)
+    payload: dict[str, JsonValue] | None = read_json(path=marker)
+    if payload is None:
+        return
+    with suppress(OSError):
+        marker.unlink()
+    signum: Signals | None = getattr(Signals, "SIGCONT", None)
+    if signum is None:
+        return
+    pids: JsonValue | None = payload.get("pids")
+    if not isinstance(pids, list):
+        return
+    for item in reversed(pids):
+        if isinstance(item, int) and not isinstance(item, bool):
+            with suppress(OSError):
+                kill(item, signum)
 
 
 def resume_tree(*, pid: int) -> None:

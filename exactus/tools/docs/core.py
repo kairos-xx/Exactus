@@ -1109,14 +1109,19 @@ class PythonAnalyzer:
         return tuple(found)
 
     @staticmethod
-    def _class_attributes(node: ClassDef) -> tuple[str, ...]:
-        """Return directly declared public class attributes.
+    def _class_attributes(
+        node: ClassDef,
+        *,
+        public_only: bool = True,
+    ) -> tuple[str, ...]:
+        """Return directly declared class attributes.
 
         Args:
             node: Class definition.
+            public_only: Whether to exclude underscore-prefixed names.
 
         Returns:
-            Public annotated/assigned class attribute names.
+            Annotated/assigned class attribute names.
 
         """
         names: list[str] = []
@@ -1133,7 +1138,7 @@ class PythonAnalyzer:
                 name = target.id if isinstance(target, Name) else None
             if (
                 name is not None
-                and not name.startswith("_")
+                and (not public_only or not name.startswith("_"))
                 and name not in names
             ):
                 names.append(name)
@@ -1538,6 +1543,9 @@ class PythonAnalyzer:
                 self._report.statistics["python"].documented += 1
                 parsed: ParsedGoogleDoc = self._parse_doc(doc=doc)
                 expected: set[str] = set(self._class_attributes(node=node))
+                declared: set[str] = set(
+                    self._class_attributes(node=node, public_only=False),
+                )
                 documented: set[str] = set(
                     parsed.sections.get("Attributes", ()),
                 )
@@ -1566,7 +1574,7 @@ class PythonAnalyzer:
                     and child.target.value.id == "self"
                 }
                 for name in sorted(
-                    documented - expected - instance_attributes,
+                    documented - declared - instance_attributes,
                 ):
                     self._finding(
                         code=Code.STALE_ATTRIBUTE,

@@ -1,48 +1,53 @@
 {
   "activity": {
-    "count": 4,
+    "count": 5,
     "dropped": 0,
     "events": [
       {
-        "at": "2026-11-06T04:08:32.779997+00:00",
+        "at": "2026-11-06T08:50:47.878079+00:00",
         "level": "info",
         "message": "started: Kwargs_Typehints"
       },
       {
-        "at": "2026-11-06T04:08:32.780324+00:00",
+        "at": "2026-11-06T08:50:47.879366+00:00",
         "level": "info",
         "message": "step: starting (Kwargs_Typehints)"
       },
       {
-        "at": "2026-11-06T04:08:33.790174+00:00",
+        "at": "2026-11-06T08:50:48.893066+00:00",
+        "level": "info",
+        "message": "step: resolving calls (/Users/joaolopes/Exactus/exactus/tests/standalone/project/tests/test_calc.py)"
+      },
+      {
+        "at": "2026-11-06T08:50:49.955054+00:00",
         "level": "info",
         "message": "step: fuzzing builtins"
       },
       {
-        "at": "2026-11-06T04:08:35.433569+00:00",
+        "at": "2026-11-06T08:50:50.475364+00:00",
         "level": "info",
-        "message": "finished: DONE (exit status 0) in 2.654s"
+        "message": "finished: DONE (exit status 0) in 2.598s"
       }
     ],
     "limit": 50
   },
-  "elapsed_seconds": 2.654,
+  "elapsed_seconds": 2.598,
   "extra": {
     "exit_code": 0,
-    "previous_duration_seconds": 5.104
+    "previous_duration_seconds": 1.555
   },
-  "finished_at": "2026-11-06T04:08:35.433603+00:00",
+  "finished_at": "2026-11-06T08:50:50.475408+00:00",
   "heartbeat": {
     "alive": false,
     "interval_seconds": 1.0,
-    "last_beat": "2026-11-06T04:08:35.433607+00:00",
+    "last_beat": "2026-11-06T08:50:50.475414+00:00",
     "phase": "finished",
-    "pid": 58634
+    "pid": 71488
   },
   "items": [],
   "kind": "tool",
   "name": "kwargs_typehints",
-  "pipeline_run_id": "b06ce16423b2422b821ba7adb10976f3",
+  "pipeline_run_id": "134e4b12af3142bdafa2d7c4ea980074",
   "progress": {
     "completed": 1,
     "current": "Kwargs_Typehints",
@@ -76,9 +81,9 @@
     "step": "complete",
     "total": 1
   },
-  "run_id": "b06ce16423b2422b821ba7adb10976f3:kwargs_typehints",
+  "run_id": "134e4b12af3142bdafa2d7c4ea980074:kwargs_typehints",
   "schema": "exactus/activity/v1",
-  "started_at": "2026-11-06T04:08:32.779733+00:00",
+  "started_at": "2026-11-06T08:50:47.877705+00:00",
   "status": "DONE",
-  "updated_at": "2026-11-06T04:08:35.433607+00:00"
+  "updated_at": "2026-11-06T08:50:50.475414+00:00"
 }

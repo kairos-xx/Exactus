@@ -1,50 +1,50 @@
-coverage_tests: 7.090s, 67 events, 9.45 events/s, gap 1.078s
-  silent 6.572s (93% of runtime)
-  actor progress: 2.715s (38%), 10 events
-  actor exec: 1.335s (19%), 6 events
-  actor report bundle: 1.208s (17%), 4 events
-  slow 3.711s measured: exec: python3 — exit 0 in 3.711s
-  slow 1.078s inferred: shard 0: exit 0 — 2 tests, 0 failures, 0 skipped, 0 warnings
-  slow 1.001s inferred: progress: pytest shard — 0 tests finished; per-test progress (0/1)
-  workers: 3 threads, busiest main 7.087s
-docs: 0.994s, 18 events, 18.11 events/s, gap 0.907s
-  silent 0.907s (91% of runtime)
-  actor stage: 0.908s (91%), 3 events
-  actor progress: 0.071s (7%), 8 events
-  actor docs: 0.014s (1%), 6 events
-  slow 0.907s inferred: stage: report
-  slow 0.043s inferred: progress: analyzing docstrings — test_calc.py (6/8)
-  slow 0.014s inferred: docs: 8 files discovered
-kwargs_typehints: 2.269s, 31 events, 13.66 events/s, gap 1.368s
-  silent 2.055s (91% of runtime)
-  actor progress: 1.564s (69%), 20 events
-  actor stage: 0.688s (30%), 3 events
-  actor discover: 0.023s (1%), 1 events
-  slow 1.368s inferred: progress: fuzzing builtins (0/1)
-  slow 0.687s inferred: stage: report
-  slow 0.148s inferred: progress: resolving calls — /Users/joaolopes/Exactus/exactus/tests/standalone/pr
-  workers: 5 threads, busiest main 2.268s
-lints: 12.106s, 584 events, 48.24 events/s, gap 1.224s
-  silent 7.723s (64% of runtime)
-  actor basedpyright: 9.361s (23%), 30 events
-  actor eslint: 7.873s (20%), 24 events
-  actor typescript: 4.703s (12%), 16 events
-  slow 2.435s inferred: typescript: exec eslint.config.mjs — 6 argv
-  slow 2.408s measured: typescript: eslint.config.mjs — exit 0, 0 diagnostics, 2.408282s
-  slow 2.208s measured: typescript: eslint.config.mjs — exit 0, 0 diagnostics, 2.207636s
-  workers: 37 threads, busiest main 12.105s
-performance: 0.003s, 2 events, 666.67 events/s, gap 0.000s
+coverage_tests: 6.846s, 66 events, 9.64 events/s, gap 1.500s
+  silent 6.121s (89% of runtime)
+  actor report bundle: 1.531s (22%), 4 events
+  actor shard 0: 1.500s (22%), 1 events
+  actor exec: 1.408s (21%), 6 events
+  slow 2.385s measured: exec: python — exit 0 in 2.385s
+  slow 1.500s inferred: shard 0: exit 0 — 2 tests, 0 failures, 0 skipped, 0 warnings
+  slow 1.002s inferred: progress: pytest shard — 0 tests finished; per-test progress (0/1)
+  workers: 3 threads, busiest main 6.845s
+docs: 0.961s, 18 events, 18.73 events/s, gap 0.887s
+  silent 0.887s (92% of runtime)
+  actor stage: 0.888s (93%), 3 events
+  actor progress: 0.066s (7%), 8 events
+  actor docs: 0.005s (1%), 6 events
+  slow 0.887s inferred: stage: report
+  slow 0.029s inferred: progress: analyzing docstrings — test_calc.py (6/8)
+  slow 0.015s inferred: progress: analyzing docstrings — calc.py (4/8)
+kwargs_typehints: 2.389s, 31 events, 12.98 events/s, gap 1.179s
+  silent 2.216s (93% of runtime)
+  actor progress: 1.340s (56%), 20 events
+  actor stage: 1.038s (43%), 3 events
+  actor discover: 0.016s (1%), 1 events
+  slow 1.179s inferred: progress: fuzzing builtins (0/1)
+  slow 1.037s inferred: stage: report
+  slow 0.125s inferred: progress: resolving calls — /Users/joaolopes/Exactus/exactus/tests/standalone/pr
+  workers: 4 threads, busiest main 2.388s
+lints: 12.063s, 582 events, 48.25 events/s, gap 1.063s
+  silent 6.723s (56% of runtime)
+  actor basedpyright: 8.783s (22%), 30 events
+  actor eslint: 7.756s (19%), 24 events
+  actor typescript: 4.166s (10%), 16 events
+  slow 2.235s inferred: typescript: exec eslint.config.mjs — 6 argv
+  slow 2.234s measured: typescript: eslint.config.mjs — exit 0, 0 diagnostics, 2.234077s
+  slow 1.873s measured: typescript: eslint.config.mjs — exit 0, 0 diagnostics, 1.873401s
+  workers: 40 threads, busiest main 12.062s
+performance: 0.001s, 2 events, 2000.00 events/s, gap 0.000s
   silent 0.000s (0% of runtime)
   actor performance: 0.000s (0%), 2 events
   slow 0.000s inferred: performance: arguments — root /Users/joaolopes/Exactus/exactus/tests/standalone/
   slow 0.000s inferred: performance: run start
-readme: 0.569s, 19 events, 33.39 events/s, gap 0.554s
-  silent 0.554s (97% of runtime)
-  actor stage: 0.558s (98%), 4 events
-  actor readme: 0.005s (1%), 5 events
-  actor repair: 0.003s (1%), 4 events
-  slow 0.554s inferred: stage: report
-  slow 0.005s inferred: readme: 0 findings across 4 inventories
-  slow 0.003s inferred: stage: scan directories
+readme: 1.025s, 19 events, 18.54 events/s, gap 1.003s
+  silent 1.003s (98% of runtime)
+  actor stage: 1.006s (98%), 4 events
+  actor repair: 0.008s (1%), 4 events
+  actor readme: 0.007s (1%), 5 events
+  slow 1.003s inferred: stage: report
+  slow 0.007s inferred: readme: 0 findings across 4 inventories
+  slow 0.004s inferred: repair: python
 Report: /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/PERFORMANCE/report.json
 Dashboard: /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/PERFORMANCE/index.html

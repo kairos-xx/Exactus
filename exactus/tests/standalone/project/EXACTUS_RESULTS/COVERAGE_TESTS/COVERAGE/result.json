@@ -3,7 +3,7 @@
   "analyzer": "coverage",
   "comparison": {
     "available": true,
-    "previous_generated_at": "2026-11-06T02:41:31.698386+00:00",
+    "previous_generated_at": "2026-11-06T08:34:20.899833+00:00",
     "previous_run_id": null,
     "previous_status": null,
     "previous_duration_seconds": null,
@@ -23,7 +23,7 @@
     "meta": {
       "format": 3,
       "version": "7.17.1",
-      "timestamp": "2026-11-06T04:08:39.812133",
+      "timestamp": "2026-11-06T08:50:50.417351",
       "branch_coverage": true,
       "show_contexts": false
     },
@@ -416,8 +416,8 @@
   },
   "findings": [],
   "fingerprint": {
-    "commit": "82aa4af14783847df8265c9db323faeeed706c23",
-    "tree": "1f2c5c1744667c3058a380081f7265d38c25721b",
+    "commit": "0b13f897cdb89da78ad46e38c0a467b72e64d841",
+    "tree": "8e287dc8aacca6315d4e676c8edc4b7246a7233c",
     "dirty": true,
     "python": "3.13.9",
     "ruff": "ruff 0.12.0",
@@ -428,8 +428,8 @@
     "per_file_minimum": 80.0,
     "files_below": []
   },
-  "generated_at": "2026-11-06T04:08:39.848797+00:00",
-  "generated_at_human": "06 November 2026, 04:08:39 UTC",
+  "generated_at": "2026-11-06T08:50:50.457419+00:00",
+  "generated_at_human": "06 November 2026, 08:50:50 UTC",
   "import_graph": {
     "excused_sources": [],
     "ignored_non_local_imports": [
@@ -470,11 +470,11 @@
           "evidence": [],
           "level": "TEST-0",
           "metadata": {
-            "duration_seconds": 0.000939125005970709,
-            "finished_at": "2026-11-06T04:08:39.615090+00:00",
+            "duration_seconds": 0.001229333007358946,
+            "finished_at": "2026-11-06T08:50:50.187694+00:00",
             "size_bytes": 295,
             "source_lines": 10,
-            "started_at": "2026-11-06T04:08:39.614158+00:00",
+            "started_at": "2026-11-06T08:50:50.186477+00:00",
             "worker_name": "meaningful_0"
           },
           "metrics": {
@@ -544,8 +544,8 @@
     "web": "result_web"
   },
   "root": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
-  "run_at": "2026-11-06T04:08:39.848797+00:00",
-  "run_at_human": "06 November 2026, 04:08:39 UTC",
+  "run_at": "2026-11-06T08:50:50.457419+00:00",
+  "run_at_human": "06 November 2026, 08:50:50 UTC",
   "schema": "project-exactus-report/v1",
   "sections": [
     {

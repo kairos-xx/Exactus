@@ -4,7 +4,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
   "analyzer": "tests-tests",
   "comparison": {
     "available": true,
-    "previous_generated_at": "2026-11-06T02:41:30.027843+00:00",
+    "previous_generated_at": "2026-11-06T08:34:19.991259+00:00",
     "previous_run_id": null,
     "previous_status": "PASS",
     "previous_duration_seconds": null,
@@ -22,15 +22,15 @@ window.__REPORT_DATA__ = JSON.parse(`{
   },
   "findings": [],
   "fingerprint": {
-    "commit": "82aa4af14783847df8265c9db323faeeed706c23",
-    "tree": "1f2c5c1744667c3058a380081f7265d38c25721b",
+    "commit": "0b13f897cdb89da78ad46e38c0a467b72e64d841",
+    "tree": "8e287dc8aacca6315d4e676c8edc4b7246a7233c",
     "dirty": true,
     "python": "3.13.9",
     "ruff": "ruff 0.12.0",
     "basedpyright": "basedpyright 1.40.2"
   },
-  "generated_at": "2026-11-06T04:08:38.901176+00:00",
-  "generated_at_human": "06 November 2026, 04:08:38 UTC",
+  "generated_at": "2026-11-06T08:50:49.235017+00:00",
+  "generated_at_human": "06 November 2026, 08:50:49 UTC",
   "local_links": {
     "tests/test_calc.py": "../../../../tests/test_calc.py",
     "/Users/joaolopes/Exactus/exactus/tests/standalone/project": "../../../..",
@@ -38,7 +38,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
     "result.md": "result.md",
     "result.json": "result.json"
   },
-  "markdown": "# tests Test Analyzer\\n\\n**Run time:** 06 November 2026, 04:08:38 UTC\\n\\n## Change since previous report\\n\\n| Findings | Current | Previous | Delta | Added | Resolved | Unchanged |\\n|---|---:|---:|---:|---:|---:|---:|\\n| Overall | 0 | 0 | 0 | 0 | 0 | 0 |\\n\\n\\n\\n- Status: **PASS**\\n- Execution: shared with COVERAGE (no duplicate pytest run)\\n- Matching test files: **1**\\n- Tests run: **2**\\n\\n## Test files\\n\\n### [\`tests/test_calc.py\`](../../../../tests/test_calc.py) — 2 tests\\n\\n| Test | Outcome |\\n| --- | --- |\\n| \`test_add_sums_operands\` | PASSED |\\n| \`test_is_even_flags_parity\` | PASSED |\\n",
+  "markdown": "# tests Test Analyzer\\n\\n**Run time:** 06 November 2026, 08:50:49 UTC\\n\\n## Change since previous report\\n\\n| Findings | Current | Previous | Delta | Added | Resolved | Unchanged |\\n|---|---:|---:|---:|---:|---:|---:|\\n| Overall | 0 | 0 | 0 | 0 | 0 | 0 |\\n\\n\\n\\n- Status: **PASS**\\n- Execution: shared with COVERAGE (no duplicate pytest run)\\n- Matching test files: **1**\\n- Tests run: **2**\\n\\n## Test files\\n\\n### [\`tests/test_calc.py\`](../../../../tests/test_calc.py) — 2 tests\\n\\n| Test | Outcome |\\n| --- | --- |\\n| \`test_add_sums_operands\` | PASSED |\\n| \`test_is_even_flags_parity\` | PASSED |\\n",
   "passed": true,
   "project_href": "../../../../..",
   "project_root": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
@@ -47,8 +47,8 @@ window.__REPORT_DATA__ = JSON.parse(`{
     "json": "result.json",
     "web": "result_web"
   },
-  "run_at": "2026-11-06T04:08:38.901176+00:00",
-  "run_at_human": "06 November 2026, 04:08:38 UTC",
+  "run_at": "2026-11-06T08:50:49.235017+00:00",
+  "run_at_human": "06 November 2026, 08:50:49 UTC",
   "schema": "project-exactus-report/v1",
   "sections": [
     {
@@ -72,7 +72,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
   "shared_execution_status": 0,
   "test_execution": {
     "status": 0,
-    "duration_seconds": 3.783,
+    "duration_seconds": 2.56,
     "tests": [
       {
         "shard": 0,

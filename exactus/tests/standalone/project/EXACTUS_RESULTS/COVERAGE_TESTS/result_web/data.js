@@ -4,7 +4,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
   "tool": {
     "name": "coverage_tests",
     "display_name": "Coverage",
-    "version": null
+    "version": "0.7.1"
   },
   "summary": {
     "targets_eligible": 4,
@@ -33,17 +33,17 @@ window.__REPORT_DATA__ = JSON.parse(`{
     {
       "name": "@activity.json",
       "path": "ARTIFACTS/@activity.json",
-      "bytes": 2160
+      "bytes": 2022
     },
     {
       "name": "README.md",
       "path": "ARTIFACTS/COVERAGE/README.md",
-      "bytes": 670
+      "bytes": 667
     },
     {
       "name": "completion.json",
       "path": "ARTIFACTS/COVERAGE/completion.json",
-      "bytes": 1526
+      "bytes": 1525
     },
     {
       "name": "coverage_raw_py.json",
@@ -58,7 +58,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
     {
       "name": "meaningful.json",
       "path": "ARTIFACTS/COVERAGE/meaningful.json",
-      "bytes": 7271
+      "bytes": 7274
     },
     {
       "name": "test-costs.json",
@@ -73,7 +73,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
     {
       "name": "README.md",
       "path": "ARTIFACTS/README.md",
-      "bytes": 591
+      "bytes": 602
     },
     {
       "name": "README.md",
@@ -88,7 +88,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
     {
       "name": "shard-000.log",
       "path": "ARTIFACTS/TESTS/pytest-shards/shard-000.log",
-      "bytes": 712
+      "bytes": 657
     },
     {
       "name": "stderr.log",
@@ -103,15 +103,15 @@ window.__REPORT_DATA__ = JSON.parse(`{
     {
       "name": "steps.txt",
       "path": "ARTIFACTS/steps.txt",
-      "bytes": 6779
+      "bytes": 6656
     }
   ],
   "comparison": {
     "available": true,
-    "previous_generated_at": "2026-11-06T02:41:33.841928+00:00",
-    "previous_run_id": "0aff3ce389f246459ce96ab2e4d75298:coverage_tests",
+    "previous_generated_at": "2026-11-06T08:34:21.996274+00:00",
+    "previous_run_id": "72a51833d28f490ebca8d4fbd15ef665:coverage_tests",
     "previous_status": "PASS",
-    "previous_duration_seconds": 11.725,
+    "previous_duration_seconds": 5.589,
     "current_total": 0,
     "previous_total": 0,
     "delta": 0,
@@ -199,7 +199,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
     "meta": {
       "format": 3,
       "version": "7.17.1",
-      "timestamp": "2026-11-06T04:08:39.812133",
+      "timestamp": "2026-11-06T08:50:50.417351",
       "branch_coverage": true,
       "show_contexts": false
     },
@@ -590,7 +590,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       "percent_branches_covered_display": "100"
     }
   },
-  "duration_seconds": 7.1,
+  "duration_seconds": 6.863,
   "environment": {
     "os": "Darwin 25.3.0",
     "python": "3.13.9",
@@ -603,7 +603,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       },
       {
         "name": "EXACTUS_PIPELINE_RUN_ID",
-        "value": "b06ce16423b2422b821ba7adb10976f3"
+        "value": "134e4b12af3142bdafa2d7c4ea980074"
       },
       {
         "name": "EXACTUS_REGISTRY",
@@ -615,7 +615,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       },
       {
         "name": "EXACTUS_RUN_ID",
-        "value": "b06ce16423b2422b821ba7adb10976f3:coverage_tests"
+        "value": "134e4b12af3142bdafa2d7c4ea980074:coverage_tests"
       },
       {
         "name": "EXACTUS_TOOL",
@@ -623,11 +623,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       },
       {
         "name": "LANG",
-        "value": "en_US.UTF-8"
-      },
-      {
-        "name": "TERM",
-        "value": "xterm-256color"
+        "value": "C.UTF-8"
       }
     ]
   },
@@ -642,7 +638,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       "xfailed": 0,
       "xpassed": 0,
       "total": 2,
-      "duration_seconds": 3.783,
+      "duration_seconds": 2.56,
       "test_files": 1,
       "shards": 1,
       "javascript_test_files": 0,
@@ -775,8 +771,8 @@ window.__REPORT_DATA__ = JSON.parse(`{
   },
   "findings": [],
   "fingerprint": {
-    "commit": "82aa4af14783847df8265c9db323faeeed706c23",
-    "tree": "1f2c5c1744667c3058a380081f7265d38c25721b",
+    "commit": "0b13f897cdb89da78ad46e38c0a467b72e64d841",
+    "tree": "8e287dc8aacca6315d4e676c8edc4b7246a7233c",
     "dirty": true,
     "python": "3.13.9",
     "ruff": "ruff 0.12.0",
@@ -805,8 +801,8 @@ window.__REPORT_DATA__ = JSON.parse(`{
     "per_file_minimum": 80.0,
     "files_below": []
   },
-  "generated_at": "2026-11-06T04:08:41.059176+00:00",
-  "generated_at_human": "06 November 2026, 04:08:41 UTC",
+  "generated_at": "2026-11-06T08:50:51.992769+00:00",
+  "generated_at_human": "06 November 2026, 08:50:51 UTC",
   "import_graph": {
     "excused_sources": [],
     "ignored_non_local_imports": [
@@ -847,11 +843,11 @@ window.__REPORT_DATA__ = JSON.parse(`{
           "evidence": [],
           "level": "TEST-0",
           "metadata": {
-            "duration_seconds": 0.000939125005970709,
-            "finished_at": "2026-11-06T04:08:39.615090+00:00",
+            "duration_seconds": 0.001229333007358946,
+            "finished_at": "2026-11-06T08:50:50.187694+00:00",
             "size_bytes": 295,
             "source_lines": 10,
-            "started_at": "2026-11-06T04:08:39.614158+00:00",
+            "started_at": "2026-11-06T08:50:50.186477+00:00",
             "worker_name": "meaningful_0"
           },
           "metrics": {
@@ -913,16 +909,16 @@ window.__REPORT_DATA__ = JSON.parse(`{
     ]
   },
   "invocation": {
-    "command": "/usr/local/bin/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=59709 --orchestrator-control-token=[redacted] --orchestrator-worker-port=59694 --orchestrator-worker-token=[redacted] '--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"b06ce16423b2422b821ba7adb10976f3:coverage_tests\\",\\"pipeline_run_id\\":\\"b06ce16423b2422b821ba7adb10976f3\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}'",
+    "command": "/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=60229 --orchestrator-control-token=[redacted] --orchestrator-worker-port=60220 --orchestrator-worker-token=[redacted] '--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074:coverage_tests\\",\\"pipeline_run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}'",
     "cwd": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
     "arguments": [
       "exactus.tools.common.tool_worker",
       "ExactusTool",
-      "--orchestrator-control-port=59709",
+      "--orchestrator-control-port=60229",
       "--orchestrator-control-token=[redacted]",
-      "--orchestrator-worker-port=59694",
+      "--orchestrator-worker-port=60220",
       "--orchestrator-worker-token=[redacted]",
-      "--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"b06ce16423b2422b821ba7adb10976f3:coverage_tests\\",\\"pipeline_run_id\\":\\"b06ce16423b2422b821ba7adb10976f3\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}"
+      "--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074:coverage_tests\\",\\"pipeline_run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}"
     ]
   },
   "javascript": null,
@@ -953,10 +949,10 @@ window.__REPORT_DATA__ = JSON.parse(`{
     "ARTIFACTS/stdout.log": "ARTIFACTS/stdout.log",
     "ARTIFACTS/steps.txt": "ARTIFACTS/steps.txt"
   },
-  "markdown": "# Coverage\\n\\n**Run time:** 06 November 2026, 04:08:34 UTC\\n\\n## Identity\\n\\n| Field | Value |\\n|---|---|\\n| Tool | coverage_tests |\\n| Run ID | b06ce16423b2422b821ba7adb10976f3:coverage_tests |\\n| Pipeline run | b06ce16423b2422b821ba7adb10976f3 |\\n| Status | PASS |\\n| Exit code | 0 |\\n| Started | 06 November 2026, 04:08:34 UTC |\\n| Finished | 06 November 2026, 04:08:41 UTC |\\n| Duration | 7.1 s |\\n| Previous duration | 11.725s |\\n\\n## What was checked\\n\\n**Result: PASS** — 2 tests from 1 test file across 4 measured source files; Python coverage 100.0% (minimum 90.0%); 0 findings.\\n\\n| Severity | Count |\\n|---|---:|\\n| ERROR | 0 |\\n| WARNING | 0 |\\n| INFO | 0 |\\n\\n### Tests\\n\\n| Metric | Value |\\n| --- | --- |\\n| Tests run | 2 |\\n| Passed | 2 |\\n| Failed | 0 |\\n| Errors | 0 |\\n| Skipped | 0 |\\n| Expected failures (xfail) | 0 |\\n| Unexpected passes (xpass) | 0 |\\n| Duration (s) | 3.783 |\\n| Python test files | 1 |\\n| JavaScript test files | 0 |\\n| JavaScript failed tests | 0 |\\n\\n### Coverage\\n\\n| Language | Coverage | Measurement | Files |\\n|---|---:|---|---:|\\n| Python | 100.0% | Lines | 4 |\\n\\nThe Python gate includes branches when branch measurement is enabled. JavaScript measures executable lines.\\n\\n### Change since previous report\\n\\n| Metric | Current | Previous | Delta |\\n|---|---:|---:|---:|\\n| Findings | 0 | 0 | 0 |\\n| Previous duration | 11.725s | | |\\n\\n| Finding change | Count |\\n|---|---:|\\n| Added | 0 |\\n| Resolved | 0 |\\n| Unchanged | 0 |\\n\\n#### Category findings\\n\\n| Category | Title | Findings | Previous | Delta |\\n| --- | --- | --- | --- | --- |\\n| coverage-average | Average file coverage | 0 | 0 | 0 |\\n| coverage-evidence | Coverage evidence validation | 0 | 0 | 0 |\\n| coverage-javascript-total | Overall JavaScript coverage | 0 | 0 | 0 |\\n| coverage-meaningful | Untested meaningful sources | 0 | 0 | 0 |\\n| coverage-meaningful-analysis | Meaningful analysis failures | 0 | 0 | 0 |\\n| coverage-per-file | Per-file coverage minimum | 0 | 0 | 0 |\\n| coverage-shortfall-excused | Excused sub-gate sources | 0 | 0 | 0 |\\n| coverage-total | Overall Python coverage | 0 | 0 | 0 |\\n| test-error | Errored tests | 0 | 0 | 0 |\\n| test-failure | Failed tests | 0 | 0 | 0 |\\n\\n\\n## Setup\\n\\n### Invocation\\n\\n~~~~shell\\n/usr/local/bin/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=59709 --orchestrator-control-token=[redacted] --orchestrator-worker-port=59694 --orchestrator-worker-token=[redacted] '--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"b06ce16423b2422b821ba7adb10976f3:coverage_tests\\",\\"pipeline_run_id\\":\\"b06ce16423b2422b821ba7adb10976f3\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}'\\n~~~~\\n\\n| Property | Value |\\n|---|---|\\n| Working directory | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |\\n| Arguments | \`exactus.tools.common.tool_worker\` \`ExactusTool\` \`--orchestrator-control-port=59709\` \`--orchestrator-control-token=[redacted]\` \`--orchestrator-worker-port=59694\` \`--orchestrator-worker-token=[redacted]\` \`--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"b06ce16423b2422b821ba7adb10976f3:coverage_tests\\",\\"pipeline_run_id\\":\\"b06ce16423b2422b821ba7adb10976f3\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}\` |\\n\\n### Environment\\n\\n| Property | Value |\\n|---|---|\\n| OS | Darwin 25.3.0 |\\n| Python | 3.13.9 |\\n| Node | v22.21.1 |\\n| CPU count | 18 |\\n\\n| Variable | Value |\\n| --- | --- |\\n| EXACTUS_ORCHESTRATED | 1 |\\n| EXACTUS_PIPELINE_RUN_ID | b06ce16423b2422b821ba7adb10976f3 |\\n| EXACTUS_REGISTRY | [/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/.runtime/runs.db](../.runtime/runs.db) |\\n| EXACTUS_ROOT | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |\\n| EXACTUS_RUN_ID | b06ce16423b2422b821ba7adb10976f3:coverage_tests |\\n| EXACTUS_TOOL | coverage_tests |\\n| LANG | en_US.UTF-8 |\\n| TERM | xterm-256color |\\n\\n## Gate\\n\\n> **Gate: PASS** — 2 of 2 tests passed; Total 100.0% meets the 90.0% minimum; every file meets 80.0%\\n\\n| Part | Status | Reason |\\n|---|---|---|\\n| Tests | PASS | 2 of 2 tests passed |\\n| Coverage | PASS | Total 100.0% meets the 90.0% minimum; every file meets 80.0% |\\n\\n### Coverage requirements\\n\\n| Requirement | Minimum | Measured | Result |\\n| --- | --- | --- | --- |\\n| Total coverage | 90.0% | 100.0% | PASS |\\n| Per-file minimum | 80.0% | 0 of 4 files below | PASS |\\n| Untested meaningful sources | >= TEST-2 | 0 actionable, 0 analysis errors | PASS |\\n| Evidence check | complete, unchanged evidence | valid | PASS |\\n\\n## Findings\\n\\n### Failed tests — 0\\n\\nNo failed or errored tests.\\n\\n### Coverage violations — 0\\n\\nEvery coverage gate is met.\\n\\n## Evidence\\n\\n| Artifact | Path | Bytes |\\n|---|---|---:|\\n| @activity.json | [ARTIFACTS/@activity.json](ARTIFACTS/%40activity.json) | 2160 |\\n| completion.json | [ARTIFACTS/COVERAGE/completion.json](ARTIFACTS/COVERAGE/completion.json) | 1526 |\\n| coverage_raw_py.json | [ARTIFACTS/COVERAGE/coverage_raw_py.json](ARTIFACTS/COVERAGE/coverage_raw_py.json) | 8328 |\\n| import_graph.json | [ARTIFACTS/COVERAGE/import_graph.json](ARTIFACTS/COVERAGE/import_graph.json) | 2788 |\\n| meaningful.json | [ARTIFACTS/COVERAGE/meaningful.json](ARTIFACTS/COVERAGE/meaningful.json) | 7271 |\\n| test-costs.json | [ARTIFACTS/COVERAGE/test-costs.json](ARTIFACTS/COVERAGE/test-costs.json) | 171 |\\n| validation.json | [ARTIFACTS/COVERAGE/validation.json](ARTIFACTS/COVERAGE/validation.json) | 234 |\\n| stderr.log | [ARTIFACTS/stderr.log](ARTIFACTS/stderr.log) | 0 |\\n| stdout.log | [ARTIFACTS/stdout.log](ARTIFACTS/stdout.log) | 0 |\\n| steps.txt | [ARTIFACTS/steps.txt](ARTIFACTS/steps.txt) | 6779 |\\n\\n## Test groups\\n\\nOne report per group of Python test files.\\n\\n| Group | Files | Tests | Passed | Failed | Skipped | Report |\\n|---|---:|---:|---:|---:|---:|---|\\n| tests | 1 | 2 | 2 | 0 | 0 | [TESTS/tests/result.md](TESTS/tests/result.md) |\\n\\n## Sub-reports\\n\\n| Report | Path | Contents |\\n|---|---|---|\\n| Tests | [TESTS/result.md](TESTS/result.md) | Every test result, failed tests with reasons, shards and warnings |\\n| Coverage | [COVERAGE/result.md](COVERAGE/result.md) | Coverage per file with uncovered lines, the import graph and the JavaScript lane |\\n\\n---\\n\\nExactus · coverage_tests · Run b06ce16423b2422b821ba7adb10976f3:coverage_tests · Result PASS · Duration 7.1 s\\n",
+  "markdown": "# Coverage\\n\\n**Run time:** 06 November 2026, 08:50:45 UTC\\n\\n## Identity\\n\\n| Field | Value |\\n|---|---|\\n| Tool | coverage_tests 0.7.1 |\\n| Run ID | 134e4b12af3142bdafa2d7c4ea980074:coverage_tests |\\n| Pipeline run | 134e4b12af3142bdafa2d7c4ea980074 |\\n| Status | PASS |\\n| Exit code | 0 |\\n| Started | 06 November 2026, 08:50:45 UTC |\\n| Finished | 06 November 2026, 08:50:52 UTC |\\n| Duration | 6.9 s |\\n| Previous duration | 5.589s |\\n\\n## What was checked\\n\\n**Result: PASS** — 2 tests from 1 test file across 4 measured source files; Python coverage 100.0% (minimum 90.0%); 0 findings.\\n\\n| Severity | Count |\\n|---|---:|\\n| ERROR | 0 |\\n| WARNING | 0 |\\n| INFO | 0 |\\n\\n### Tests\\n\\n| Metric | Value |\\n| --- | --- |\\n| Tests run | 2 |\\n| Passed | 2 |\\n| Failed | 0 |\\n| Errors | 0 |\\n| Skipped | 0 |\\n| Expected failures (xfail) | 0 |\\n| Unexpected passes (xpass) | 0 |\\n| Duration (s) | 2.56 |\\n| Python test files | 1 |\\n| JavaScript test files | 0 |\\n| JavaScript failed tests | 0 |\\n\\n### Coverage\\n\\n| Language | Coverage | Measurement | Files |\\n|---|---:|---|---:|\\n| Python | 100.0% | Lines | 4 |\\n\\nThe Python gate includes branches when branch measurement is enabled. JavaScript measures executable lines.\\n\\n### Change since previous report\\n\\n| Metric | Current | Previous | Delta |\\n|---|---:|---:|---:|\\n| Findings | 0 | 0 | 0 |\\n| Previous duration | 5.589s | | |\\n\\n| Finding change | Count |\\n|---|---:|\\n| Added | 0 |\\n| Resolved | 0 |\\n| Unchanged | 0 |\\n\\n#### Category findings\\n\\n| Category | Title | Findings | Previous | Delta |\\n| --- | --- | --- | --- | --- |\\n| coverage-average | Average file coverage | 0 | 0 | 0 |\\n| coverage-evidence | Coverage evidence validation | 0 | 0 | 0 |\\n| coverage-javascript-total | Overall JavaScript coverage | 0 | 0 | 0 |\\n| coverage-meaningful | Untested meaningful sources | 0 | 0 | 0 |\\n| coverage-meaningful-analysis | Meaningful analysis failures | 0 | 0 | 0 |\\n| coverage-per-file | Per-file coverage minimum | 0 | 0 | 0 |\\n| coverage-shortfall-excused | Excused sub-gate sources | 0 | 0 | 0 |\\n| coverage-total | Overall Python coverage | 0 | 0 | 0 |\\n| test-error | Errored tests | 0 | 0 | 0 |\\n| test-failure | Failed tests | 0 | 0 | 0 |\\n\\n\\n## Setup\\n\\n### Invocation\\n\\n~~~~shell\\n/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=60229 --orchestrator-control-token=[redacted] --orchestrator-worker-port=60220 --orchestrator-worker-token=[redacted] '--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074:coverage_tests\\",\\"pipeline_run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}'\\n~~~~\\n\\n| Property | Value |\\n|---|---|\\n| Working directory | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |\\n| Arguments | \`exactus.tools.common.tool_worker\` \`ExactusTool\` \`--orchestrator-control-port=60229\` \`--orchestrator-control-token=[redacted]\` \`--orchestrator-worker-port=60220\` \`--orchestrator-worker-token=[redacted]\` \`--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074:coverage_tests\\",\\"pipeline_run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}\` |\\n\\n### Environment\\n\\n| Property | Value |\\n|---|---|\\n| OS | Darwin 25.3.0 |\\n| Python | 3.13.9 |\\n| Node | v22.21.1 |\\n| CPU count | 18 |\\n\\n| Variable | Value |\\n| --- | --- |\\n| EXACTUS_ORCHESTRATED | 1 |\\n| EXACTUS_PIPELINE_RUN_ID | 134e4b12af3142bdafa2d7c4ea980074 |\\n| EXACTUS_REGISTRY | [/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/.runtime/runs.db](../.runtime/runs.db) |\\n| EXACTUS_ROOT | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |\\n| EXACTUS_RUN_ID | 134e4b12af3142bdafa2d7c4ea980074:coverage_tests |\\n| EXACTUS_TOOL | coverage_tests |\\n| LANG | C.UTF-8 |\\n\\n## Gate\\n\\n> **Gate: PASS** — 2 of 2 tests passed; Total 100.0% meets the 90.0% minimum; every file meets 80.0%\\n\\n| Part | Status | Reason |\\n|---|---|---|\\n| Tests | PASS | 2 of 2 tests passed |\\n| Coverage | PASS | Total 100.0% meets the 90.0% minimum; every file meets 80.0% |\\n\\n### Coverage requirements\\n\\n| Requirement | Minimum | Measured | Result |\\n| --- | --- | --- | --- |\\n| Total coverage | 90.0% | 100.0% | PASS |\\n| Per-file minimum | 80.0% | 0 of 4 files below | PASS |\\n| Untested meaningful sources | >= TEST-2 | 0 actionable, 0 analysis errors | PASS |\\n| Evidence check | complete, unchanged evidence | valid | PASS |\\n\\n## Findings\\n\\n### Failed tests — 0\\n\\nNo failed or errored tests.\\n\\n### Coverage violations — 0\\n\\nEvery coverage gate is met.\\n\\n## Evidence\\n\\n| Artifact | Path | Bytes |\\n|---|---|---:|\\n| @activity.json | [ARTIFACTS/@activity.json](ARTIFACTS/%40activity.json) | 2022 |\\n| completion.json | [ARTIFACTS/COVERAGE/completion.json](ARTIFACTS/COVERAGE/completion.json) | 1525 |\\n| coverage_raw_py.json | [ARTIFACTS/COVERAGE/coverage_raw_py.json](ARTIFACTS/COVERAGE/coverage_raw_py.json) | 8328 |\\n| import_graph.json | [ARTIFACTS/COVERAGE/import_graph.json](ARTIFACTS/COVERAGE/import_graph.json) | 2788 |\\n| meaningful.json | [ARTIFACTS/COVERAGE/meaningful.json](ARTIFACTS/COVERAGE/meaningful.json) | 7274 |\\n| test-costs.json | [ARTIFACTS/COVERAGE/test-costs.json](ARTIFACTS/COVERAGE/test-costs.json) | 171 |\\n| validation.json | [ARTIFACTS/COVERAGE/validation.json](ARTIFACTS/COVERAGE/validation.json) | 234 |\\n| stderr.log | [ARTIFACTS/stderr.log](ARTIFACTS/stderr.log) | 0 |\\n| stdout.log | [ARTIFACTS/stdout.log](ARTIFACTS/stdout.log) | 0 |\\n| steps.txt | [ARTIFACTS/steps.txt](ARTIFACTS/steps.txt) | 6656 |\\n\\n## Test groups\\n\\nOne report per group of Python test files.\\n\\n| Group | Files | Tests | Passed | Failed | Skipped | Report |\\n|---|---:|---:|---:|---:|---:|---|\\n| tests | 1 | 2 | 2 | 0 | 0 | [TESTS/tests/result.md](TESTS/tests/result.md) |\\n\\n## Sub-reports\\n\\n| Report | Path | Contents |\\n|---|---|---|\\n| Tests | [TESTS/result.md](TESTS/result.md) | Every test result, failed tests with reasons, shards and warnings |\\n| Coverage | [COVERAGE/result.md](COVERAGE/result.md) | Coverage per file with uncovered lines, the import graph and the JavaScript lane |\\n\\n---\\n\\nExactus · coverage_tests 0.7.1 · Run 134e4b12af3142bdafa2d7c4ea980074:coverage_tests · Result PASS · Duration 6.9 s\\n",
   "passed": true,
-  "pipeline_run_id": "b06ce16423b2422b821ba7adb10976f3",
-  "previous_duration_seconds": 11.725,
+  "pipeline_run_id": "134e4b12af3142bdafa2d7c4ea980074",
+  "previous_duration_seconds": 5.589,
   "project_href": "../../..",
   "project_root": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
   "report_bundle": {
@@ -967,22 +963,22 @@ window.__REPORT_DATA__ = JSON.parse(`{
   "resume": "PASS: 2 of 2 tests passed; Total 100.0% meets the 90.0% minimum; every file meets 80.0%",
   "root": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
   "run": {
-    "id": "b06ce16423b2422b821ba7adb10976f3:coverage_tests",
-    "pipeline_id": "b06ce16423b2422b821ba7adb10976f3",
+    "id": "134e4b12af3142bdafa2d7c4ea980074:coverage_tests",
+    "pipeline_id": "134e4b12af3142bdafa2d7c4ea980074",
     "status": "PASS",
     "exit_code": 0,
-    "started_at": "2026-11-06T04:08:34.534634+00:00",
-    "finished_at": "2026-11-06T04:08:41.635262+00:00",
-    "at_human": "06 November 2026, 04:08:34 UTC",
-    "started_at_human": "06 November 2026, 04:08:34 UTC",
-    "finished_at_human": "06 November 2026, 04:08:41 UTC",
-    "duration_seconds": 7.1,
-    "duration_human": "7.1 s",
+    "started_at": "2026-11-06T08:50:45.834235+00:00",
+    "finished_at": "2026-11-06T08:50:52.701461+00:00",
+    "at_human": "06 November 2026, 08:50:45 UTC",
+    "started_at_human": "06 November 2026, 08:50:45 UTC",
+    "finished_at_human": "06 November 2026, 08:50:52 UTC",
+    "duration_seconds": 6.863,
+    "duration_human": "6.9 s",
     "error": null
   },
-  "run_at": "2026-11-06T04:08:34.534634+00:00",
-  "run_at_human": "06 November 2026, 04:08:34 UTC",
-  "run_id": "b06ce16423b2422b821ba7adb10976f3:coverage_tests",
+  "run_at": "2026-11-06T08:50:45.834235+00:00",
+  "run_at_human": "06 November 2026, 08:50:45 UTC",
+  "run_id": "134e4b12af3142bdafa2d7c4ea980074:coverage_tests",
   "schema": "project-exactus-report/v1",
   "scope": {
     "include": [],
@@ -1007,11 +1003,11 @@ window.__REPORT_DATA__ = JSON.parse(`{
         "evidence": [],
         "level": "TEST-0",
         "metadata": {
-          "duration_seconds": 0.000939125005970709,
-          "finished_at": "2026-11-06T04:08:39.615090+00:00",
+          "duration_seconds": 0.001229333007358946,
+          "finished_at": "2026-11-06T08:50:50.187694+00:00",
           "size_bytes": 295,
           "source_lines": 10,
-          "started_at": "2026-11-06T04:08:39.614158+00:00",
+          "started_at": "2026-11-06T08:50:50.186477+00:00",
           "worker_name": "meaningful_0"
         },
         "metrics": {
@@ -1132,23 +1128,23 @@ window.__REPORT_DATA__ = JSON.parse(`{
     "tool": {
       "name": "coverage_tests",
       "display_name": "Coverage",
-      "version": null
+      "version": "0.7.1"
     },
     "run": {
-      "id": "b06ce16423b2422b821ba7adb10976f3:coverage_tests",
-      "pipeline_id": "b06ce16423b2422b821ba7adb10976f3",
+      "id": "134e4b12af3142bdafa2d7c4ea980074:coverage_tests",
+      "pipeline_id": "134e4b12af3142bdafa2d7c4ea980074",
       "status": "PASS",
       "exit_code": 0,
-      "started_at": "2026-11-06T04:08:34.534634+00:00",
-      "finished_at": "2026-11-06T04:08:41.635262+00:00",
-      "at_human": "06 November 2026, 04:08:34 UTC",
-      "started_at_human": "06 November 2026, 04:08:34 UTC",
-      "finished_at_human": "06 November 2026, 04:08:41 UTC",
-      "duration_seconds": 7.1,
-      "duration_human": "7.1 s",
+      "started_at": "2026-11-06T08:50:45.834235+00:00",
+      "finished_at": "2026-11-06T08:50:52.701461+00:00",
+      "at_human": "06 November 2026, 08:50:45 UTC",
+      "started_at_human": "06 November 2026, 08:50:45 UTC",
+      "finished_at_human": "06 November 2026, 08:50:52 UTC",
+      "duration_seconds": 6.863,
+      "duration_human": "6.9 s",
       "error": null
     },
-    "previous_duration_seconds": 11.725,
+    "previous_duration_seconds": 5.589,
     "summary": {
       "targets_eligible": 4,
       "targets_analyzed": 4,
@@ -1173,10 +1169,10 @@ window.__REPORT_DATA__ = JSON.parse(`{
     },
     "comparison": {
       "available": true,
-      "previous_generated_at": "2026-11-06T02:41:33.841928+00:00",
-      "previous_run_id": "0aff3ce389f246459ce96ab2e4d75298:coverage_tests",
+      "previous_generated_at": "2026-11-06T08:34:21.996274+00:00",
+      "previous_run_id": "72a51833d28f490ebca8d4fbd15ef665:coverage_tests",
       "previous_status": "PASS",
-      "previous_duration_seconds": 11.725,
+      "previous_duration_seconds": 5.589,
       "current_total": 0,
       "previous_total": 0,
       "delta": 0,
@@ -1301,11 +1297,11 @@ window.__REPORT_DATA__ = JSON.parse(`{
           "evidence": [],
           "level": "TEST-0",
           "metadata": {
-            "duration_seconds": 0.000939125005970709,
-            "finished_at": "2026-11-06T04:08:39.615090+00:00",
+            "duration_seconds": 0.001229333007358946,
+            "finished_at": "2026-11-06T08:50:50.187694+00:00",
             "size_bytes": 295,
             "source_lines": 10,
-            "started_at": "2026-11-06T04:08:39.614158+00:00",
+            "started_at": "2026-11-06T08:50:50.186477+00:00",
             "worker_name": "meaningful_0"
           },
           "metrics": {
@@ -1349,16 +1345,16 @@ window.__REPORT_DATA__ = JSON.parse(`{
       ]
     },
     "invocation": {
-      "command": "/usr/local/bin/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=59709 --orchestrator-control-token=[redacted] --orchestrator-worker-port=59694 --orchestrator-worker-token=[redacted] '--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"b06ce16423b2422b821ba7adb10976f3:coverage_tests\\",\\"pipeline_run_id\\":\\"b06ce16423b2422b821ba7adb10976f3\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}'",
+      "command": "/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=60229 --orchestrator-control-token=[redacted] --orchestrator-worker-port=60220 --orchestrator-worker-token=[redacted] '--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074:coverage_tests\\",\\"pipeline_run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}'",
       "cwd": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
       "arguments": [
         "exactus.tools.common.tool_worker",
         "ExactusTool",
-        "--orchestrator-control-port=59709",
+        "--orchestrator-control-port=60229",
         "--orchestrator-control-token=[redacted]",
-        "--orchestrator-worker-port=59694",
+        "--orchestrator-worker-port=60220",
         "--orchestrator-worker-token=[redacted]",
-        "--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"b06ce16423b2422b821ba7adb10976f3:coverage_tests\\",\\"pipeline_run_id\\":\\"b06ce16423b2422b821ba7adb10976f3\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}"
+        "--orchestrator-call={\\"args\\":[],\\"kwargs\\":{\\"request\\":{\\"identifier\\":\\"coverage_tests\\",\\"module\\":\\"exactus.tools.coverage_tests.main\\",\\"output\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS\\",\\"arguments\\":[],\\"explicit_arguments\\":[],\\"run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074:coverage_tests\\",\\"pipeline_run_id\\":\\"134e4b12af3142bdafa2d7c4ea980074\\",\\"project_root\\":\\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\\"}}}"
       ]
     },
     "environment": {
@@ -1373,7 +1369,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
         },
         {
           "name": "EXACTUS_PIPELINE_RUN_ID",
-          "value": "b06ce16423b2422b821ba7adb10976f3"
+          "value": "134e4b12af3142bdafa2d7c4ea980074"
         },
         {
           "name": "EXACTUS_REGISTRY",
@@ -1385,7 +1381,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
         },
         {
           "name": "EXACTUS_RUN_ID",
-          "value": "b06ce16423b2422b821ba7adb10976f3:coverage_tests"
+          "value": "134e4b12af3142bdafa2d7c4ea980074:coverage_tests"
         },
         {
           "name": "EXACTUS_TOOL",
@@ -1393,11 +1389,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
         },
         {
           "name": "LANG",
-          "value": "en_US.UTF-8"
-        },
-        {
-          "name": "TERM",
-          "value": "xterm-256color"
+          "value": "C.UTF-8"
         }
       ]
     },
@@ -1407,17 +1399,17 @@ window.__REPORT_DATA__ = JSON.parse(`{
       {
         "name": "@activity.json",
         "path": "ARTIFACTS/@activity.json",
-        "bytes": 2160
+        "bytes": 2022
       },
       {
         "name": "README.md",
         "path": "ARTIFACTS/COVERAGE/README.md",
-        "bytes": 670
+        "bytes": 667
       },
       {
         "name": "completion.json",
         "path": "ARTIFACTS/COVERAGE/completion.json",
-        "bytes": 1526
+        "bytes": 1525
       },
       {
         "name": "coverage_raw_py.json",
@@ -1432,7 +1424,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       {
         "name": "meaningful.json",
         "path": "ARTIFACTS/COVERAGE/meaningful.json",
-        "bytes": 7271
+        "bytes": 7274
       },
       {
         "name": "test-costs.json",
@@ -1447,7 +1439,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       {
         "name": "README.md",
         "path": "ARTIFACTS/README.md",
-        "bytes": 591
+        "bytes": 602
       },
       {
         "name": "README.md",
@@ -1462,7 +1454,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       {
         "name": "shard-000.log",
         "path": "ARTIFACTS/TESTS/pytest-shards/shard-000.log",
-        "bytes": 712
+        "bytes": 657
       },
       {
         "name": "stderr.log",
@@ -1477,7 +1469,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       {
         "name": "steps.txt",
         "path": "ARTIFACTS/steps.txt",
-        "bytes": 6779
+        "bytes": 6656
       }
     ],
     "extension": {
@@ -1491,7 +1483,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
         "xfailed": 0,
         "xpassed": 0,
         "total": 2,
-        "duration_seconds": 3.783,
+        "duration_seconds": 2.56,
         "test_files": 1,
         "shards": 1,
         "javascript_test_files": 0,
@@ -1659,7 +1651,7 @@ window.__REPORT_DATA__ = JSON.parse(`{
       },
       {
         "metric": "Duration (s)",
-        "value": 3.783
+        "value": 2.56
       },
       {
         "metric": "Python test files",

@@ -1,20 +1,20 @@
 # Coverage
 
-**Run time:** 06 November 2026, 04:08:34 UTC
+**Run time:** 06 November 2026, 08:50:45 UTC
 
 ## Identity
 
 | Field | Value |
 |---|---|
-| Tool | coverage_tests |
-| Run ID | b06ce16423b2422b821ba7adb10976f3:coverage_tests |
-| Pipeline run | b06ce16423b2422b821ba7adb10976f3 |
+| Tool | coverage_tests 0.7.1 |
+| Run ID | 134e4b12af3142bdafa2d7c4ea980074:coverage_tests |
+| Pipeline run | 134e4b12af3142bdafa2d7c4ea980074 |
 | Status | PASS |
 | Exit code | 0 |
-| Started | 06 November 2026, 04:08:34 UTC |
-| Finished | 06 November 2026, 04:08:41 UTC |
-| Duration | 7.1 s |
-| Previous duration | 11.725s |
+| Started | 06 November 2026, 08:50:45 UTC |
+| Finished | 06 November 2026, 08:50:52 UTC |
+| Duration | 6.9 s |
+| Previous duration | 5.589s |
 
 ## What was checked
 
@@ -37,7 +37,7 @@
 | Skipped | 0 |
 | Expected failures (xfail) | 0 |
 | Unexpected passes (xpass) | 0 |
-| Duration (s) | 3.783 |
+| Duration (s) | 2.56 |
 | Python test files | 1 |
 | JavaScript test files | 0 |
 | JavaScript failed tests | 0 |
@@ -55,7 +55,7 @@ The Python gate includes branches when branch measurement is enabled. JavaScript
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
 | Findings | 0 | 0 | 0 |
-| Previous duration | 11.725s | | |
+| Previous duration | 5.589s | | |
 
 | Finding change | Count |
 |---|---:|
@@ -84,13 +84,13 @@ The Python gate includes branches when branch measurement is enabled. JavaScript
 ### Invocation
 
 ~~~~shell
-/usr/local/bin/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=59709 --orchestrator-control-token=[redacted] --orchestrator-worker-port=59694 --orchestrator-worker-token=[redacted] '--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"coverage_tests","module":"exactus.tools.coverage_tests.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS","arguments":[],"explicit_arguments":[],"run_id":"b06ce16423b2422b821ba7adb10976f3:coverage_tests","pipeline_run_id":"b06ce16423b2422b821ba7adb10976f3","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}'
+/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=60229 --orchestrator-control-token=[redacted] --orchestrator-worker-port=60220 --orchestrator-worker-token=[redacted] '--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"coverage_tests","module":"exactus.tools.coverage_tests.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS","arguments":[],"explicit_arguments":[],"run_id":"134e4b12af3142bdafa2d7c4ea980074:coverage_tests","pipeline_run_id":"134e4b12af3142bdafa2d7c4ea980074","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}'
 ~~~~
 
 | Property | Value |
 |---|---|
 | Working directory | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |
-| Arguments | `exactus.tools.common.tool_worker` `ExactusTool` `--orchestrator-control-port=59709` `--orchestrator-control-token=[redacted]` `--orchestrator-worker-port=59694` `--orchestrator-worker-token=[redacted]` `--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"coverage_tests","module":"exactus.tools.coverage_tests.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS","arguments":[],"explicit_arguments":[],"run_id":"b06ce16423b2422b821ba7adb10976f3:coverage_tests","pipeline_run_id":"b06ce16423b2422b821ba7adb10976f3","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}` |
+| Arguments | `exactus.tools.common.tool_worker` `ExactusTool` `--orchestrator-control-port=60229` `--orchestrator-control-token=[redacted]` `--orchestrator-worker-port=60220` `--orchestrator-worker-token=[redacted]` `--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"coverage_tests","module":"exactus.tools.coverage_tests.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/COVERAGE_TESTS","arguments":[],"explicit_arguments":[],"run_id":"134e4b12af3142bdafa2d7c4ea980074:coverage_tests","pipeline_run_id":"134e4b12af3142bdafa2d7c4ea980074","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}` |
 
 ### Environment
 
@@ -104,13 +104,12 @@ The Python gate includes branches when branch measurement is enabled. JavaScript
 | Variable | Value |
 | --- | --- |
 | EXACTUS_ORCHESTRATED | 1 |
-| EXACTUS_PIPELINE_RUN_ID | b06ce16423b2422b821ba7adb10976f3 |
+| EXACTUS_PIPELINE_RUN_ID | 134e4b12af3142bdafa2d7c4ea980074 |
 | EXACTUS_REGISTRY | [/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/.runtime/runs.db](../.runtime/runs.db) |
 | EXACTUS_ROOT | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |
-| EXACTUS_RUN_ID | b06ce16423b2422b821ba7adb10976f3:coverage_tests |
+| EXACTUS_RUN_ID | 134e4b12af3142bdafa2d7c4ea980074:coverage_tests |
 | EXACTUS_TOOL | coverage_tests |
-| LANG | en_US.UTF-8 |
-| TERM | xterm-256color |
+| LANG | C.UTF-8 |
 
 ## Gate
 
@@ -144,16 +143,16 @@ Every coverage gate is met.
 
 | Artifact | Path | Bytes |
 |---|---|---:|
-| @activity.json | [ARTIFACTS/@activity.json](ARTIFACTS/%40activity.json) | 2160 |
-| completion.json | [ARTIFACTS/COVERAGE/completion.json](ARTIFACTS/COVERAGE/completion.json) | 1526 |
+| @activity.json | [ARTIFACTS/@activity.json](ARTIFACTS/%40activity.json) | 2022 |
+| completion.json | [ARTIFACTS/COVERAGE/completion.json](ARTIFACTS/COVERAGE/completion.json) | 1525 |
 | coverage_raw_py.json | [ARTIFACTS/COVERAGE/coverage_raw_py.json](ARTIFACTS/COVERAGE/coverage_raw_py.json) | 8328 |
 | import_graph.json | [ARTIFACTS/COVERAGE/import_graph.json](ARTIFACTS/COVERAGE/import_graph.json) | 2788 |
-| meaningful.json | [ARTIFACTS/COVERAGE/meaningful.json](ARTIFACTS/COVERAGE/meaningful.json) | 7271 |
+| meaningful.json | [ARTIFACTS/COVERAGE/meaningful.json](ARTIFACTS/COVERAGE/meaningful.json) | 7274 |
 | test-costs.json | [ARTIFACTS/COVERAGE/test-costs.json](ARTIFACTS/COVERAGE/test-costs.json) | 171 |
 | validation.json | [ARTIFACTS/COVERAGE/validation.json](ARTIFACTS/COVERAGE/validation.json) | 234 |
 | stderr.log | [ARTIFACTS/stderr.log](ARTIFACTS/stderr.log) | 0 |
 | stdout.log | [ARTIFACTS/stdout.log](ARTIFACTS/stdout.log) | 0 |
-| steps.txt | [ARTIFACTS/steps.txt](ARTIFACTS/steps.txt) | 6779 |
+| steps.txt | [ARTIFACTS/steps.txt](ARTIFACTS/steps.txt) | 6656 |
 
 ## Test groups
 
@@ -172,4 +171,4 @@ One report per group of Python test files.
 
 ---
 
-Exactus · coverage_tests · Run b06ce16423b2422b821ba7adb10976f3:coverage_tests · Result PASS · Duration 7.1 s
+Exactus · coverage_tests 0.7.1 · Run 134e4b12af3142bdafa2d7c4ea980074:coverage_tests · Result PASS · Duration 6.9 s

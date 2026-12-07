@@ -13,7 +13,7 @@
   "pytest_shards": 1,
   "test_execution": {
     "status": 0,
-    "duration_seconds": 3.783,
+    "duration_seconds": 2.56,
     "tests": [
       {
         "shard": 0,
@@ -56,5 +56,5 @@
     "warnings": []
   },
   "coverage_file": "coverage_raw_py.json",
-  "coverage_sha256": "afa55c815e32b853a8b4f7697fcdf8b9228d7b8dd067b94e1cd6d3de0fa83fde"
+  "coverage_sha256": "2a225c8d024b896c86f69be2b191c236150c4b8b186388532724bc2eb187bc72"
 }

@@ -388,6 +388,7 @@ capture records — see `exactus/tools/common/sprint.py` for the directive synta
 - [`package-lock.json`](package-lock.json) — Provide package lock json content.
 - [`package.json`](package.json) — Provide package json content.
 - [`pyproject.toml`](pyproject.toml) — Provide pyproject toml content.
+- [`RESUME.md`](RESUME.md) — Resume of every Exactus transformation, automatic fix and check.
 - [`source_merger_incremental.zip`](source_merger_incremental.zip) — Provide source merger incremental zip content.
 - [`stylelint.config.mjs`](stylelint.config.mjs) — ", "*
 - [`uv.lock`](uv.lock) — Provide uv lock content.

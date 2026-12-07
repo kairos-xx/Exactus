@@ -4063,6 +4063,7 @@ class CombinedCoverageRunner:
             "-p",
             "exactus_progress_plugin",
             f"--exactus-events={events_path}",
+            f"--basetemp={config_path.parent / f'basetemp-{uuid4().hex}'}",
             *(
                 (f"--exactus-events-total={len(items)}",)
                 if self._config.shard_by == "node"

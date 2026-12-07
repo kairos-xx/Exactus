@@ -1,21 +1,21 @@
-2026-11-06T04:17:29.621+00:00 +    0.088s demo: run start
-2026-11-06T04:17:29.625+00:00 +    0.088s   stage: collect
-2026-11-06T04:17:29.625+00:00 +    0.088s     collect: 2 files queued
-2026-11-06T04:17:29.626+00:00 +    0.088s       collect: scanning src/app.py @thread=ThreadPoolExecutor-0_0
-2026-11-06T04:17:29.626+00:00 +    0.088s         collect: src/app.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-0_0
-2026-11-06T04:17:29.629+00:00 +    0.092s       collect: scanning src/lib.py @thread=ThreadPoolExecutor-0_0
-2026-11-06T04:17:29.629+00:00 +    0.092s         collect: src/lib.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-0_0
-2026-11-06T04:17:29.633+00:00 +    0.096s   stage: check
-2026-11-06T04:17:29.633+00:00 +    0.096s     check: 3 files queued
-2026-11-06T04:17:29.633+00:00 +    0.096s       check: scanning src/app.py @thread=ThreadPoolExecutor-1_0
-2026-11-06T04:17:29.633+00:00 +    0.096s         check: src/app.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-1_0
-2026-11-06T04:17:29.634+00:00 +    0.097s       check: scanning src/lib.py @thread=ThreadPoolExecutor-1_0
-2026-11-06T04:17:29.634+00:00 +    0.097s         check: src/lib.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-1_0
-2026-11-06T04:17:29.634+00:00 +    0.097s       check: scanning src/extra.py @thread=ThreadPoolExecutor-1_0
-2026-11-06T04:17:29.634+00:00 +    0.097s         check: src/extra.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-1_0
-2026-11-06T04:17:29.635+00:00 +    0.098s   stage: report
-2026-11-06T04:17:29.635+00:00 +    0.098s     report: 1 files queued
-2026-11-06T04:17:29.635+00:00 +    0.098s       report: scanning ARTIFACTS/report.md @thread=ThreadPoolExecutor-2_0
-2026-11-06T04:17:29.635+00:00 +    0.098s         report: ARTIFACTS/report.md — passed, 0 diagnostics @thread=ThreadPoolExecutor-2_0
-2026-11-06T04:17:29.636+00:00 +    0.098s     demo: nested step_log reused the active log
-2026-11-06T04:17:29.636+00:00 +    0.099s demo: run finished
+2026-11-06T09:20:28.980+00:00 +    0.153s demo: run start
+2026-11-06T09:20:28.980+00:00 +    0.153s   stage: collect
+2026-11-06T09:20:28.980+00:00 +    0.153s     collect: 2 files queued
+2026-11-06T09:20:28.984+00:00 +    0.156s       collect: scanning src/app.py @thread=ThreadPoolExecutor-0_0
+2026-11-06T09:20:28.984+00:00 +    0.158s         collect: src/app.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-0_0
+2026-11-06T09:20:28.989+00:00 +    0.162s       collect: scanning src/lib.py @thread=ThreadPoolExecutor-0_1
+2026-11-06T09:20:29.000+00:00 +    0.173s         collect: src/lib.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-0_1
+2026-11-06T09:20:29.004+00:00 +    0.177s   stage: check
+2026-11-06T09:20:29.004+00:00 +    0.177s     check: 3 files queued
+2026-11-06T09:20:29.005+00:00 +    0.178s       check: scanning src/app.py @thread=ThreadPoolExecutor-1_0
+2026-11-06T09:20:29.005+00:00 +    0.178s         check: src/app.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-1_0
+2026-11-06T09:20:29.007+00:00 +    0.180s       check: scanning src/lib.py @thread=ThreadPoolExecutor-1_0
+2026-11-06T09:20:29.007+00:00 +    0.180s         check: src/lib.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-1_0
+2026-11-06T09:20:29.007+00:00 +    0.180s       check: scanning src/extra.py @thread=ThreadPoolExecutor-1_0
+2026-11-06T09:20:29.007+00:00 +    0.180s         check: src/extra.py — passed, 0 diagnostics @thread=ThreadPoolExecutor-1_0
+2026-11-06T09:20:29.029+00:00 +    0.202s   stage: report
+2026-11-06T09:20:29.029+00:00 +    0.202s     report: 1 files queued
+2026-11-06T09:20:29.029+00:00 +    0.202s       report: scanning ARTIFACTS/report.md @thread=ThreadPoolExecutor-2_0
+2026-11-06T09:20:29.029+00:00 +    0.202s         report: ARTIFACTS/report.md — passed, 0 diagnostics @thread=ThreadPoolExecutor-2_0
+2026-11-06T09:20:29.031+00:00 +    0.203s     demo: nested step_log reused the active log
+2026-11-06T09:20:29.031+00:00 +    0.204s demo: run finished

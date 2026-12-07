@@ -1,6 +1,6 @@
-2026-11-06T04:08:59.157+00:00 +    0.003s performance: arguments — root /Users/joaolopes/Exactus/exactus/tests/standalone/project, output /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/PERFORMANCE
-2026-11-06T04:08:59.158+00:00 +    0.003s performance: run start
-2026-11-06T04:08:59.277+00:00 +    0.122s   performance: analyzed 6 runs
-2026-11-06T04:08:59.562+00:00 +    0.408s   stage: report
-2026-11-06T04:09:00.539+00:00 +    1.384s     report: bundle written — /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/PERFORMANCE/result.md
-2026-11-06T04:09:00.539+00:00 +    1.384s performance: run finished — status 0
+2026-11-06T08:51:04.972+00:00 +    0.001s performance: arguments — root /Users/joaolopes/Exactus/exactus/tests/standalone/project, output /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/PERFORMANCE
+2026-11-06T08:51:04.972+00:00 +    0.001s performance: run start
+2026-11-06T08:51:04.993+00:00 +    0.022s   performance: analyzed 6 runs
+2026-11-06T08:51:05.295+00:00 +    0.324s   stage: report
+2026-11-06T08:51:06.734+00:00 +    1.763s     report: bundle written — /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/PERFORMANCE/result.md
+2026-11-06T08:51:06.734+00:00 +    1.763s performance: run finished — status 0

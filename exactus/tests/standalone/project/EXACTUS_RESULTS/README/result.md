@@ -1,20 +1,20 @@
 # README Exactus
 
-**Run time:** 06 November 2026, 04:08:45 UTC
+**Run time:** 06 November 2026, 08:50:58 UTC
 
 ## Identity
 
 | Field | Value |
 |---|---|
-| Tool | readme |
-| Run ID | b06ce16423b2422b821ba7adb10976f3:readme |
-| Pipeline run | b06ce16423b2422b821ba7adb10976f3 |
+| Tool | readme 0.7.1 |
+| Run ID | 134e4b12af3142bdafa2d7c4ea980074:readme |
+| Pipeline run | 134e4b12af3142bdafa2d7c4ea980074 |
 | Status | PASS |
 | Exit code | 0 |
-| Started | 06 November 2026, 04:08:45 UTC |
-| Finished | 06 November 2026, 04:08:46 UTC |
-| Duration | 0.6 s |
-| Previous duration | 1.132s |
+| Started | 06 November 2026, 08:50:58 UTC |
+| Finished | 06 November 2026, 08:50:59 UTC |
+| Duration | 1.0 s |
+| Previous duration | 0.625s |
 
 ## What was checked
 
@@ -29,7 +29,7 @@
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
 | Findings | 0 | 0 | 0 |
-| Previous duration | 1.132s | | |
+| Previous duration | 0.625s | | |
 
 | Finding change | Count |
 |---|---:|
@@ -85,13 +85,13 @@ No skipped targets.
 ### Invocation
 
 ~~~~shell
-/usr/local/bin/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=61697 --orchestrator-control-token=[redacted] --orchestrator-worker-port=61688 --orchestrator-worker-token=[redacted] '--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"readme","module":"exactus.tools.readme.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/README","arguments":[],"explicit_arguments":[],"run_id":"b06ce16423b2422b821ba7adb10976f3:readme","pipeline_run_id":"b06ce16423b2422b821ba7adb10976f3","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}'
+/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=61280 --orchestrator-control-token=[redacted] --orchestrator-worker-port=61276 --orchestrator-worker-token=[redacted] '--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"readme","module":"exactus.tools.readme.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/README","arguments":[],"explicit_arguments":[],"run_id":"134e4b12af3142bdafa2d7c4ea980074:readme","pipeline_run_id":"134e4b12af3142bdafa2d7c4ea980074","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}'
 ~~~~
 
 | Property | Value |
 |---|---|
 | Working directory | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |
-| Arguments | `exactus.tools.common.tool_worker` `ExactusTool` `--orchestrator-control-port=61697` `--orchestrator-control-token=[redacted]` `--orchestrator-worker-port=61688` `--orchestrator-worker-token=[redacted]` `--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"readme","module":"exactus.tools.readme.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/README","arguments":[],"explicit_arguments":[],"run_id":"b06ce16423b2422b821ba7adb10976f3:readme","pipeline_run_id":"b06ce16423b2422b821ba7adb10976f3","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}` |
+| Arguments | `exactus.tools.common.tool_worker` `ExactusTool` `--orchestrator-control-port=61280` `--orchestrator-control-token=[redacted]` `--orchestrator-worker-port=61276` `--orchestrator-worker-token=[redacted]` `--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"readme","module":"exactus.tools.readme.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/README","arguments":[],"explicit_arguments":[],"run_id":"134e4b12af3142bdafa2d7c4ea980074:readme","pipeline_run_id":"134e4b12af3142bdafa2d7c4ea980074","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}` |
 
 ### Environment
 
@@ -105,13 +105,12 @@ No skipped targets.
 | Variable | Value |
 | --- | --- |
 | EXACTUS_ORCHESTRATED | 1 |
-| EXACTUS_PIPELINE_RUN_ID | b06ce16423b2422b821ba7adb10976f3 |
+| EXACTUS_PIPELINE_RUN_ID | 134e4b12af3142bdafa2d7c4ea980074 |
 | EXACTUS_REGISTRY | [/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/.runtime/runs.db](../.runtime/runs.db) |
 | EXACTUS_ROOT | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |
-| EXACTUS_RUN_ID | b06ce16423b2422b821ba7adb10976f3:readme |
+| EXACTUS_RUN_ID | 134e4b12af3142bdafa2d7c4ea980074:readme |
 | EXACTUS_TOOL | readme |
-| LANG | en_US.UTF-8 |
-| TERM | xterm-256color |
+| LANG | C.UTF-8 |
 
 ## Gate
 
@@ -127,7 +126,7 @@ No findings.
 
 | Artifact | Path | Bytes |
 | --- | --- | --- |
-| @activity.json | [ARTIFACTS/@activity.json](ARTIFACTS/%40activity.json) | 1664 |
+| @activity.json | [ARTIFACTS/@activity.json](ARTIFACTS/%40activity.json) | 1796 |
 | README.md | [ARTIFACTS/README.md](ARTIFACTS/README.md) | 451 |
 | stderr.log | [ARTIFACTS/stderr.log](ARTIFACTS/stderr.log) | 0 |
 | stdout.log | [ARTIFACTS/stdout.log](ARTIFACTS/stdout.log) | 0 |
@@ -172,4 +171,4 @@ N/A — every directory with analyzed source files has a README.
 
 ---
 
-Exactus · readme · Run b06ce16423b2422b821ba7adb10976f3:readme · Result PASS · Duration 0.6 s
+Exactus · readme 0.7.1 · Run 134e4b12af3142bdafa2d7c4ea980074:readme · Result PASS · Duration 1.0 s

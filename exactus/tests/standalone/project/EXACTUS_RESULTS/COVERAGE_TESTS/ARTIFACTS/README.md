@@ -1,6 +1,6 @@
 # `COVERAGE_TESTS/`
 
-Provide result json content.
+Provide @activity json content.
 
 <!-- exactus:inventory:start -->
 ## Directory contents
@@ -14,7 +14,7 @@ Provide result json content.
 
 ### Subdirectories
 
-- [`COVERAGE/`](COVERAGE/README.md) — Provide coverage raw py json content.
+- [`COVERAGE/`](COVERAGE/README.md) — Provide import graph json content.
 - [`TESTS/`](TESTS/README.md) — Provide shard 000 log content.
 
 <!-- exactus:inventory:end -->

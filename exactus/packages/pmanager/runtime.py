@@ -48,6 +48,7 @@ class Constants:
         ipc_max_bytes: Ipc max bytes.
         protocol_version: Protocol version.
         kill_grace: Kill grace.
+        request_timeout: Request timeout.
 
     """
 
@@ -61,6 +62,7 @@ class Constants:
     ipc_max_bytes: Final[int] = 1048576
     protocol_version: Final[int] = 2
     kill_grace: Final[float] = 5.0
+    request_timeout: Final[float] = 5.0
 
 
 type JsonValue = (
@@ -773,17 +775,12 @@ class Worker:
                 connection, _ = server.accept()
             except TimeoutError:
                 continue
-            with connection:
-                request: JsonValue = self._read_request(connection=connection)
-                response: dict[str, JsonValue] = self._respond(request=request)
-                connection.sendall(
-                    (
-                        dumps(separators=(",", ":"), obj=response)
-                        + """\
-
-"""
-                    ).encode(),
-                )
+            connection.settimeout(Constants.request_timeout)
+            Thread(
+                target=self._serve_connection,
+                args=(connection,),
+                daemon=True,
+            ).start()
         server.close()
 
     @staticmethod
@@ -840,6 +837,28 @@ class Worker:
             sleep(Constants.poll)
         if process.poll() is None:
             process.kill()
+
+    def _serve_connection(self, connection: socket) -> None:
+        """Handle one accepted connection on a daemon thread.
+
+        Args:
+            connection: Accepted connection.
+
+        """
+        with connection:
+            try:
+                request: JsonValue = self._read_request(connection=connection)
+                response: dict[str, JsonValue] = self._respond(request=request)
+                connection.sendall(
+                    (
+                        dumps(separators=(",", ":"), obj=response)
+                        + """\
+
+"""
+                    ).encode(),
+                )
+            except OSError:
+                return
 
     def _class_status(self) -> JsonValue:
         """Class status.

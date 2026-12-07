@@ -4,7 +4,7 @@
   "tool": {
     "name": "readme",
     "display_name": "README Exactus",
-    "version": null
+    "version": "0.7.1"
   },
   "summary": {
     "targets_eligible": 4,
@@ -20,7 +20,7 @@
     {
       "name": "@activity.json",
       "path": "ARTIFACTS/@activity.json",
-      "bytes": 1664
+      "bytes": 1796
     },
     {
       "name": "README.md",
@@ -45,10 +45,10 @@
   ],
   "comparison": {
     "available": true,
-    "previous_generated_at": "2026-11-06T02:41:48.062567+00:00",
-    "previous_run_id": "0aff3ce389f246459ce96ab2e4d75298:readme",
+    "previous_generated_at": "2026-11-06T08:34:26.004887+00:00",
+    "previous_run_id": "72a51833d28f490ebca8d4fbd15ef665:readme",
     "previous_status": "PASS",
-    "previous_duration_seconds": 1.132,
+    "previous_duration_seconds": 0.625,
     "current_total": 0,
     "previous_total": 0,
     "delta": 0,
@@ -89,7 +89,7 @@
     "tests",
     "web"
   ],
-  "duration_seconds": 0.589,
+  "duration_seconds": 1.04,
   "environment": {
     "os": "Darwin 25.3.0",
     "python": "3.13.9",
@@ -102,7 +102,7 @@
       },
       {
         "name": "EXACTUS_PIPELINE_RUN_ID",
-        "value": "b06ce16423b2422b821ba7adb10976f3"
+        "value": "134e4b12af3142bdafa2d7c4ea980074"
       },
       {
         "name": "EXACTUS_REGISTRY",
@@ -114,7 +114,7 @@
       },
       {
         "name": "EXACTUS_RUN_ID",
-        "value": "b06ce16423b2422b821ba7adb10976f3:readme"
+        "value": "134e4b12af3142bdafa2d7c4ea980074:readme"
       },
       {
         "name": "EXACTUS_TOOL",
@@ -122,11 +122,7 @@
       },
       {
         "name": "LANG",
-        "value": "en_US.UTF-8"
-      },
-      {
-        "name": "TERM",
-        "value": "xterm-256color"
+        "value": "C.UTF-8"
       }
     ]
   },
@@ -202,8 +198,8 @@
   },
   "findings": [],
   "fingerprint": {
-    "commit": "82aa4af14783847df8265c9db323faeeed706c23",
-    "tree": "1f2c5c1744667c3058a380081f7265d38c25721b",
+    "commit": "0b13f897cdb89da78ad46e38c0a467b72e64d841",
+    "tree": "8e287dc8aacca6315d4e676c8edc4b7246a7233c",
     "dirty": true,
     "python": "3.13.9",
     "ruff": "ruff 0.12.0",
@@ -213,24 +209,24 @@
     "status": "PASS",
     "reason": "No blocking findings"
   },
-  "generated_at": "2026-11-06T04:08:45.887589+00:00",
-  "generated_at_human": "06 November 2026, 04:08:45 UTC",
+  "generated_at": "2026-11-06T08:50:58.758976+00:00",
+  "generated_at_human": "06 November 2026, 08:50:58 UTC",
   "invocation": {
-    "command": "/usr/local/bin/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=61697 --orchestrator-control-token=[redacted] --orchestrator-worker-port=61688 --orchestrator-worker-token=[redacted] '--orchestrator-call={\"args\":[],\"kwargs\":{\"request\":{\"identifier\":\"readme\",\"module\":\"exactus.tools.readme.main\",\"output\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/README\",\"arguments\":[],\"explicit_arguments\":[],\"run_id\":\"b06ce16423b2422b821ba7adb10976f3:readme\",\"pipeline_run_id\":\"b06ce16423b2422b821ba7adb10976f3\",\"project_root\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\"}}}'",
+    "command": "/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=61280 --orchestrator-control-token=[redacted] --orchestrator-worker-port=61276 --orchestrator-worker-token=[redacted] '--orchestrator-call={\"args\":[],\"kwargs\":{\"request\":{\"identifier\":\"readme\",\"module\":\"exactus.tools.readme.main\",\"output\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/README\",\"arguments\":[],\"explicit_arguments\":[],\"run_id\":\"134e4b12af3142bdafa2d7c4ea980074:readme\",\"pipeline_run_id\":\"134e4b12af3142bdafa2d7c4ea980074\",\"project_root\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\"}}}'",
     "cwd": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
     "arguments": [
       "exactus.tools.common.tool_worker",
       "ExactusTool",
-      "--orchestrator-control-port=61697",
+      "--orchestrator-control-port=61280",
       "--orchestrator-control-token=[redacted]",
-      "--orchestrator-worker-port=61688",
+      "--orchestrator-worker-port=61276",
       "--orchestrator-worker-token=[redacted]",
-      "--orchestrator-call={\"args\":[],\"kwargs\":{\"request\":{\"identifier\":\"readme\",\"module\":\"exactus.tools.readme.main\",\"output\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/README\",\"arguments\":[],\"explicit_arguments\":[],\"run_id\":\"b06ce16423b2422b821ba7adb10976f3:readme\",\"pipeline_run_id\":\"b06ce16423b2422b821ba7adb10976f3\",\"project_root\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\"}}}"
+      "--orchestrator-call={\"args\":[],\"kwargs\":{\"request\":{\"identifier\":\"readme\",\"module\":\"exactus.tools.readme.main\",\"output\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/README\",\"arguments\":[],\"explicit_arguments\":[],\"run_id\":\"134e4b12af3142bdafa2d7c4ea980074:readme\",\"pipeline_run_id\":\"134e4b12af3142bdafa2d7c4ea980074\",\"project_root\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\"}}}"
     ]
   },
   "passed": true,
-  "pipeline_run_id": "b06ce16423b2422b821ba7adb10976f3",
-  "previous_duration_seconds": 1.132,
+  "pipeline_run_id": "134e4b12af3142bdafa2d7c4ea980074",
+  "previous_duration_seconds": 0.625,
   "project_href": "../../..",
   "project_root": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
   "report_bundle": {
@@ -240,22 +236,22 @@
   },
   "resume": "PASS: analyzer completed with exit status 0.",
   "run": {
-    "id": "b06ce16423b2422b821ba7adb10976f3:readme",
-    "pipeline_id": "b06ce16423b2422b821ba7adb10976f3",
+    "id": "134e4b12af3142bdafa2d7c4ea980074:readme",
+    "pipeline_id": "134e4b12af3142bdafa2d7c4ea980074",
     "status": "PASS",
     "exit_code": 0,
-    "started_at": "2026-11-06T04:08:45.856333+00:00",
-    "finished_at": "2026-11-06T04:08:46.446972+00:00",
-    "at_human": "06 November 2026, 04:08:45 UTC",
-    "started_at_human": "06 November 2026, 04:08:45 UTC",
-    "finished_at_human": "06 November 2026, 04:08:46 UTC",
-    "duration_seconds": 0.589,
-    "duration_human": "0.6 s",
+    "started_at": "2026-11-06T08:50:58.725385+00:00",
+    "finished_at": "2026-11-06T08:50:59.767667+00:00",
+    "at_human": "06 November 2026, 08:50:58 UTC",
+    "started_at_human": "06 November 2026, 08:50:58 UTC",
+    "finished_at_human": "06 November 2026, 08:50:59 UTC",
+    "duration_seconds": 1.04,
+    "duration_human": "1.0 s",
     "error": null
   },
-  "run_at": "2026-11-06T04:08:45.856333+00:00",
-  "run_at_human": "06 November 2026, 04:08:45 UTC",
-  "run_id": "b06ce16423b2422b821ba7adb10976f3:readme",
+  "run_at": "2026-11-06T08:50:58.725385+00:00",
+  "run_at_human": "06 November 2026, 08:50:58 UTC",
+  "run_id": "134e4b12af3142bdafa2d7c4ea980074:readme",
   "schema": "project-exactus-report/v1",
   "scope": {
     "include": [

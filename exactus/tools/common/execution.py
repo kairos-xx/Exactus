@@ -68,6 +68,8 @@ from exactus.tools.common.process_control import (
     new_run_id,
     pause_tree,
     process_exists,
+    record_paused_tree,
+    resume_paused_tree,
     resume_tree,
     terminate_tree,
 )
@@ -1953,7 +1955,8 @@ def _pause_live_dependents(*, context: _RunContext) -> None:
     ):
         descriptor: Descriptor | None = _worker_descriptor(record=record)
         if descriptor is None:
-            pause_tree(pid=record.pid)
+            stopped: tuple[int, ...] = pause_tree(pid=record.pid)
+            record_paused_tree(run_id=record.run_id, pids=stopped)
             continue
         tool: ToolSpec | None = _GroupFinalConstants.exactus_catalog.tool(
             identifier=record.identifier,
@@ -2046,6 +2049,7 @@ def release_dependency_workers(
         analyzer=analyzer,
         run_id=run_id,
     ):
+        resume_paused_tree(run_id=record.run_id)
         descriptor: Descriptor | None = _worker_descriptor(record=record)
         if descriptor is None:
             resume_tree(pid=record.pid)

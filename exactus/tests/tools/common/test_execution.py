@@ -27,6 +27,7 @@ from exactus.tests.common.support import (
     require_type,
 )
 from exactus.tools.common import execution as ent
+from exactus.tools.common import process_control as pc
 from exactus.tools.common.activity import (
     ActivityDocument,
     ActivityFile,
@@ -200,6 +201,371 @@ def test_exited_dependent_is_reset_without_checkpoint_wait(
     )
     private_call(owner=ent, name="_pause_live_dependents", context=context)
     expect_equal(actual=commands, expected=["event", "info", "reset"])
+
+
+def test_tree_paused_dependents_resume_despite_late_descriptor(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """A worker found only at release must not strand stopped trees.
+
+    Args:
+        tmp_path: Isolated registry and output root.
+        monkeypatch: Replace process discovery and control calls.
+
+    """
+    record: RunRecord = RunRecord(
+        kind="tool",
+        identifier="demo_tool",
+        run_id="demo-run",
+        pipeline_run_id="pipeline",
+        pid=42,
+        output=str(object=tmp_path / "DEMO_TOOL"),
+        targets=(),
+        status="RUNNING",
+        progress=0.0,
+        step="starting",
+        detail="",
+        created_at="2026-10-12T00:00:00+00:00",
+        updated_at="2026-10-12T00:00:00+00:00",
+        elapsed_seconds=0.0,
+    )
+    descriptor: Descriptor = Descriptor(
+        pid=41,
+        port=9000,
+        name="demo_tool",
+        context="workspace/pipeline",
+        args=(),
+    )
+    calls: list[str] = []
+    lookups: list[str] = []
+
+    def dependents(
+        *,
+        registry: RunRegistry,
+        analyzer: str,
+        run_id: str,
+    ) -> tuple[RunRecord, ...]:
+        """Return the dependent row regardless of query fields.
+
+        Args:
+            registry: Query registry.
+            analyzer: Prerequisite analyzer.
+            run_id: Prerequisite run identifier.
+
+        Returns:
+            One dependent represented by a live row.
+
+        """
+        _ = (registry, analyzer, run_id)
+        return (record,)
+
+    def descriptor_for(*, record: RunRecord) -> Descriptor | None:
+        """Return no worker on the first lookup and one afterwards.
+
+        Args:
+            record: Dependent registry row.
+
+        Returns:
+            ``None`` while pausing, then a live worker descriptor.
+
+        """
+        _ = record
+        lookups.append("lookup")
+        return None if len(lookups) == 1 else descriptor
+
+    def paused(*, pid: int) -> tuple[int, ...]:
+        """Record the tree pause and report two stopped processes.
+
+        Args:
+            pid: Paused tree root.
+
+        Returns:
+            Processes reported as stopped.
+
+        """
+        calls.append(f"pause:{pid}")
+        return (43, 42)
+
+    def recorded(*, run_id: str, pids: tuple[int, ...]) -> None:
+        """Record marker persistence.
+
+        Args:
+            run_id: Suspended run identifier.
+            pids: Processes reported stopped.
+
+        """
+        calls.append(f"record:{run_id}:{len(pids)}")
+
+    def resumed_paused(*, run_id: str) -> None:
+        """Record marker release.
+
+        Args:
+            run_id: Suspended run identifier.
+
+        """
+        calls.append(f"resume:{run_id}")
+
+    def resumed(*, pid: int) -> None:
+        """Record the fallback tree resume.
+
+        Args:
+            pid: Resumed tree root.
+
+        """
+        calls.append(f"resume_tree:{pid}")
+
+    def request(
+        *,
+        descriptor: Descriptor,
+        command: str,
+        payload: JsonValue = None,
+    ) -> dict[str, JsonValue]:
+        """Record control calls.
+
+        Args:
+            descriptor: Target worker descriptor.
+            command: Control command.
+            payload: Optional command payload.
+
+        Returns:
+            Empty worker response.
+
+        """
+        _ = (descriptor, payload)
+        calls.append(f"ipc:{command}")
+        return {}
+
+    monkeypatch.setattr(target=ent, name="_dependent_runs", value=dependents)
+    monkeypatch.setattr(
+        target=ent,
+        name="_worker_descriptor",
+        value=descriptor_for,
+    )
+    monkeypatch.setattr(target=ent, name="pause_tree", value=paused)
+    monkeypatch.setattr(target=ent, name="record_paused_tree", value=recorded)
+    monkeypatch.setattr(
+        target=ent,
+        name="resume_paused_tree",
+        value=resumed_paused,
+    )
+    monkeypatch.setattr(target=ent, name="resume_tree", value=resumed)
+    monkeypatch.setattr(target=ent.Client, name="request", value=request)
+    context: object = private_call(
+        owner=ent,
+        name="_RunContext",
+        output=tmp_path / "LINTS",
+        analyzer="lints",
+        started_at="",
+        started=monotonic(),
+        interrupted=Event(),
+        stop=Event(),
+        write_lock=Lock(),
+        registry=RunRegistry(path=tmp_path / "runs.db"),
+        run_id="lints-run",
+        pipeline_run_id=None,
+        previous_duration_seconds=None,
+        log=ActivityLog(),
+        stderr=StderrRecorder(),
+    )
+    private_call(owner=ent, name="_pause_live_dependents", context=context)
+    ent.release_dependency_workers(
+        analyzer="lints",
+        run_id="lints-run",
+        output=tmp_path / "LINTS",
+    )
+    expect_equal(
+        actual=calls,
+        expected=[
+            "pause:42",
+            "record:demo-run:2",
+            "resume:demo-run",
+            "ipc:start",
+        ],
+    )
+
+
+def test_paused_tree_marker_round_trip(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Recorded tree pauses continue exactly the stopped processes once.
+
+    Args:
+        tmp_path: Isolated marker directory.
+        monkeypatch: Redirect the marker directory and signal delivery.
+
+    """
+    continued: list[int] = []
+
+    def kill_stub(pid: int, signum: int) -> None:
+        """Record each signal delivery.
+
+        Args:
+            pid: Signaled process.
+            signum: Delivered signal.
+
+        """
+        _ = signum
+        continued.append(pid)
+
+    monkeypatch.setattr(target=pc, name="kill", value=kill_stub)
+    monkeypatch.setattr(
+        target=pc,
+        name="gettempdir",
+        value=lambda: str(object=tmp_path),
+    )
+    pc.record_paused_tree(run_id="demo", pids=(41, 42))
+    pc.record_paused_tree(run_id="demo", pids=(42, 43))
+    pc.resume_paused_tree(run_id="demo")
+    expect_equal(actual=continued, expected=[43, 42, 41])
+    pc.resume_paused_tree(run_id="demo")
+    expect_equal(actual=continued, expected=[43, 42, 41])
+
+
+def test_pause_resume_tree_signal_order(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Trees stop descendants first and resume from the root.
+
+    Args:
+        monkeypatch: Replace descendant discovery and signal delivery.
+
+    """
+    signals: list[tuple[int, int]] = []
+
+    def kill_stub(pid: int, signum: int) -> None:
+        """Record each signal delivery.
+
+        Args:
+            pid: Signaled process.
+            signum: Delivered signal.
+
+        """
+        signals.append((pid, signum))
+
+    def descendants(*, pid: int) -> tuple[int, ...]:
+        """Return descendants.
+
+        Args:
+            pid: Pid.
+
+        Returns:
+            The resulting value.
+
+        """
+        _ = pid
+        return (12, 11)
+
+    monkeypatch.setattr(
+        target=pc,
+        name="descendants",
+        value=descendants,
+    )
+    monkeypatch.setattr(target=pc, name="kill", value=kill_stub)
+    stopped: tuple[int, ...] = pc.pause_tree(pid=10, exclude=(12,))
+    expect_equal(actual=stopped, expected=(11, 10))
+    pc.resume_tree(pid=10)
+    expect_equal(
+        actual=[pid for pid, _ in signals],
+        expected=[11, 10, 10, 12, 11],
+    )
+
+
+def test_pause_resume_tree_noop_paths(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Missing signals, self-pids, and empty markers do nothing.
+
+    Args:
+        monkeypatch: Replace signal availability and marker directory.
+
+    """
+    signals: list[int] = []
+
+    def kill_stub(pid: int, signum: int) -> None:
+        """Record each signal delivery.
+
+        Args:
+            pid: Signaled process.
+            signum: Delivered signal.
+
+        """
+        _ = signum
+        signals.append(pid)
+
+    class NoSignals:
+        """Signals stand-in exposing neither SIGSTOP nor SIGCONT."""
+
+    monkeypatch.setattr(target=pc, name="Signals", value=NoSignals)
+    expect_equal(actual=pc.pause_tree(pid=10), expected=())
+    pc.resume_tree(pid=10)
+    expect_equal(actual=signals, expected=[])
+
+    class OnlyStop:
+        """Signals stand-in exposing SIGSTOP only."""
+
+        SIGSTOP: int = 19
+
+    monkeypatch.setattr(target=pc, name="Signals", value=OnlyStop)
+    monkeypatch.setattr(target=pc, name="kill", value=kill_stub)
+    expect_equal(actual=pc.pause_tree(pid=0), expected=())
+    expect_equal(actual=pc.pause_tree(pid=pc.getpid()), expected=())
+    expect_equal(actual=signals, expected=[])
+
+
+def test_resume_paused_tree_noop_paths(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Absent, malformed, and stale markers release nothing.
+
+    Args:
+        tmp_path: Isolated marker directory.
+        monkeypatch: Redirect the marker directory and signal delivery.
+
+    """
+    signals: list[int] = []
+
+    def kill_stub(pid: int, signum: int) -> None:
+        """Record each signal delivery.
+
+        Args:
+            pid: Signaled process.
+            signum: Delivered signal.
+
+        """
+        _ = signum
+        signals.append(pid)
+
+    monkeypatch.setattr(target=pc, name="kill", value=kill_stub)
+    monkeypatch.setattr(
+        target=pc,
+        name="gettempdir",
+        value=lambda: str(object=tmp_path),
+    )
+    pc.resume_paused_tree(run_id="missing")
+    expect_equal(actual=signals, expected=[])
+    pc.write_json(
+        path=tmp_path / "exactus-paused-bad.json",
+        payload={"created_at": 0, "pids": "nope"},
+    )
+    pc.resume_paused_tree(run_id="bad")
+    expect_equal(actual=signals, expected=[])
+
+    class NoCont:
+        """Signals stand-in exposing no SIGCONT."""
+
+    monkeypatch.setattr(target=pc, name="Signals", value=NoCont)
+    pc.write_json(
+        path=tmp_path / "exactus-paused-nocont.json",
+        payload={"pids": [8]},
+    )
+    pc.resume_paused_tree(run_id="nocont")
+    expect_equal(actual=signals, expected=[])
+    expect_false(
+        condition=(tmp_path / "exactus-paused-nocont.json").exists(),
+    )
 
 
 def _write_activity(

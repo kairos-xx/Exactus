@@ -1,23 +1,23 @@
 {
   "completed": 6,
   "detail": "",
-  "elapsed_seconds": 55.19488675000321,
+  "elapsed_seconds": 48.13673320801172,
   "extra": {
     "accepting": false,
     "tty": null
   },
-  "finished_at": "2026-11-06T04:09:02.989015+00:00",
+  "finished_at": "2026-11-06T08:51:09.173840+00:00",
   "items": [],
   "kind": "pipeline",
   "name": "unified",
-  "pid": 56953,
+  "pid": 70846,
   "pipeline_run_id": null,
   "progress": 1.0,
-  "run_id": "b06ce16423b2422b821ba7adb10976f3",
+  "run_id": "134e4b12af3142bdafa2d7c4ea980074",
   "schema": "exactus-run/v1",
-  "started_at": "2026-11-06T04:08:07.783950+00:00",
+  "started_at": "2026-11-06T08:50:21.022518+00:00",
   "status": "DONE",
   "step": "group 4/4",
   "total": 6,
-  "updated_at": "2026-11-06T04:09:02.989015+00:00"
+  "updated_at": "2026-11-06T08:51:09.173840+00:00"
 }

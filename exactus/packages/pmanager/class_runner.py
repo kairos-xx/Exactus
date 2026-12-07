@@ -132,10 +132,19 @@ def _status_server(instance: ProcessClass, port: int, token: str) -> None:
     server.setsockopt(SOL_SOCKET, SO_REUSEADDR, 1)
     server.bind(("127.0.0.1", port))
     server.listen(4)
-    while True:
-        connection, _ = server.accept()
+
+    def handle(connection: socket) -> None:
+        """Serve one accepted connection on a daemon thread.
+
+        Args:
+            connection: Accepted connection.
+
+        """
         with connection:
-            raw: bytes = connection.recv(1048576)
+            try:
+                raw: bytes = connection.recv(1048576)
+            except OSError:
+                return
             try:
                 request: ModelValue = loads(s=raw.decode())
             except ValueError:
@@ -167,7 +176,15 @@ def _status_server(instance: ProcessClass, port: int, token: str) -> None:
                     ).encode()
                     + b"\n"
                 )
-            connection.sendall(payload)
+            try:
+                connection.sendall(payload)
+            except OSError:
+                return
+
+    while True:
+        connection, _ = server.accept()
+        connection.settimeout(5.0)
+        Thread(target=handle, args=(connection,), daemon=True).start()
 
 
 def _broadcast_sender(

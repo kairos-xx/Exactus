@@ -1,20 +1,20 @@
 # Python Call, Import, and Typing Exactus
 
-**Run time:** 06 November 2026, 04:08:32 UTC
+**Run time:** 06 November 2026, 08:50:47 UTC
 
 ## Identity
 
 | Field | Value |
 |---|---|
-| Tool | kwargs_typehints |
-| Run ID | b06ce16423b2422b821ba7adb10976f3:kwargs_typehints |
-| Pipeline run | b06ce16423b2422b821ba7adb10976f3 |
+| Tool | kwargs_typehints 0.7.1 |
+| Run ID | 134e4b12af3142bdafa2d7c4ea980074:kwargs_typehints |
+| Pipeline run | 134e4b12af3142bdafa2d7c4ea980074 |
 | Status | PASS |
 | Exit code | 0 |
-| Started | 06 November 2026, 04:08:32 UTC |
-| Finished | 06 November 2026, 04:08:35 UTC |
-| Duration | 2.3 s |
-| Previous duration | 5.104s |
+| Started | 06 November 2026, 08:50:47 UTC |
+| Finished | 06 November 2026, 08:50:50 UTC |
+| Duration | 2.4 s |
+| Previous duration | 1.555s |
 
 ## What was checked
 
@@ -60,7 +60,7 @@
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
 | Findings | 0 | 0 | 0 |
-| Previous duration | 5.104s | | |
+| Previous duration | 1.555s | | |
 
 | Finding change | Count |
 |---|---:|
@@ -113,13 +113,13 @@ No skipped targets.
 ### Invocation
 
 ~~~~shell
-/usr/local/bin/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=59822 --orchestrator-control-token=[redacted] --orchestrator-worker-port=59803 --orchestrator-worker-token=[redacted] '--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"kwargs_typehints","module":"exactus.tools.kwargs_typehints.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/KWARGS_TYPEHINTS","arguments":[],"explicit_arguments":[],"run_id":"b06ce16423b2422b821ba7adb10976f3:kwargs_typehints","pipeline_run_id":"b06ce16423b2422b821ba7adb10976f3","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}'
+/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=60285 --orchestrator-control-token=[redacted] --orchestrator-worker-port=60269 --orchestrator-worker-token=[redacted] '--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"kwargs_typehints","module":"exactus.tools.kwargs_typehints.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/KWARGS_TYPEHINTS","arguments":[],"explicit_arguments":[],"run_id":"134e4b12af3142bdafa2d7c4ea980074:kwargs_typehints","pipeline_run_id":"134e4b12af3142bdafa2d7c4ea980074","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}'
 ~~~~
 
 | Property | Value |
 |---|---|
 | Working directory | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |
-| Arguments | `exactus.tools.common.tool_worker` `ExactusTool` `--orchestrator-control-port=59822` `--orchestrator-control-token=[redacted]` `--orchestrator-worker-port=59803` `--orchestrator-worker-token=[redacted]` `--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"kwargs_typehints","module":"exactus.tools.kwargs_typehints.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/KWARGS_TYPEHINTS","arguments":[],"explicit_arguments":[],"run_id":"b06ce16423b2422b821ba7adb10976f3:kwargs_typehints","pipeline_run_id":"b06ce16423b2422b821ba7adb10976f3","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}` |
+| Arguments | `exactus.tools.common.tool_worker` `ExactusTool` `--orchestrator-control-port=60285` `--orchestrator-control-token=[redacted]` `--orchestrator-worker-port=60269` `--orchestrator-worker-token=[redacted]` `--orchestrator-call={"args":[],"kwargs":{"request":{"identifier":"kwargs_typehints","module":"exactus.tools.kwargs_typehints.main","output":"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/KWARGS_TYPEHINTS","arguments":[],"explicit_arguments":[],"run_id":"134e4b12af3142bdafa2d7c4ea980074:kwargs_typehints","pipeline_run_id":"134e4b12af3142bdafa2d7c4ea980074","project_root":"/Users/joaolopes/Exactus/exactus/tests/standalone/project"}}}` |
 
 ### Environment
 
@@ -133,13 +133,12 @@ No skipped targets.
 | Variable | Value |
 | --- | --- |
 | EXACTUS_ORCHESTRATED | 1 |
-| EXACTUS_PIPELINE_RUN_ID | b06ce16423b2422b821ba7adb10976f3 |
+| EXACTUS_PIPELINE_RUN_ID | 134e4b12af3142bdafa2d7c4ea980074 |
 | EXACTUS_REGISTRY | [/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/.runtime/runs.db](../.runtime/runs.db) |
 | EXACTUS_ROOT | [/Users/joaolopes/Exactus/exactus/tests/standalone/project](../..) |
-| EXACTUS_RUN_ID | b06ce16423b2422b821ba7adb10976f3:kwargs_typehints |
+| EXACTUS_RUN_ID | 134e4b12af3142bdafa2d7c4ea980074:kwargs_typehints |
 | EXACTUS_TOOL | kwargs_typehints |
-| LANG | en_US.UTF-8 |
-| TERM | xterm-256color |
+| LANG | C.UTF-8 |
 
 ## Gate
 
@@ -155,12 +154,12 @@ No findings.
 
 | Artifact | Path | Bytes |
 | --- | --- | --- |
-| @activity.json | [ARTIFACTS/@activity.json](ARTIFACTS/%40activity.json) | 1867 |
+| @activity.json | [ARTIFACTS/@activity.json](ARTIFACTS/%40activity.json) | 2080 |
 | README.md | [ARTIFACTS/README.md](ARTIFACTS/README.md) | 461 |
-| heuristics.json | [ARTIFACTS/heuristics.json](ARTIFACTS/heuristics.json) | 3915706 |
+| heuristics.json | [ARTIFACTS/heuristics.json](ARTIFACTS/heuristics.json) | 3915721 |
 | stderr.log | [ARTIFACTS/stderr.log](ARTIFACTS/stderr.log) | 0 |
 | stdout.log | [ARTIFACTS/stdout.log](ARTIFACTS/stdout.log) | 0 |
-| steps.txt | [ARTIFACTS/steps.txt](ARTIFACTS/steps.txt) | 4257 |
+| steps.txt | [ARTIFACTS/steps.txt](ARTIFACTS/steps.txt) | 4263 |
 
 ## Unresolved callees
 
@@ -193,4 +192,4 @@ No automatic source edits were applicable.
 
 ---
 
-Exactus · kwargs_typehints · Run b06ce16423b2422b821ba7adb10976f3:kwargs_typehints · Result PASS · Duration 2.3 s
+Exactus · kwargs_typehints 0.7.1 · Run 134e4b12af3142bdafa2d7c4ea980074:kwargs_typehints · Result PASS · Duration 2.4 s

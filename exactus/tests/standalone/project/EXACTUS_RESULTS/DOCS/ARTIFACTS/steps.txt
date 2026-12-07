@@ -1,18 +1,18 @@
-2026-11-06T04:08:31.163+00:00 +    0.001s docs: arguments — root /Users/joaolopes/Exactus/exactus/tests/standalone/project, output /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/DOCS, language both, fail_on warning
-2026-11-06T04:08:31.163+00:00 +    0.001s docs: run start
-2026-11-06T04:08:31.163+00:00 +    0.001s   stage: analyze docstrings
-2026-11-06T04:08:31.164+00:00 +    0.002s     docs: 8 files discovered
-2026-11-06T04:08:31.177+00:00 +    0.016s       progress: analyzing docstrings — __init__.py (1/8)
-2026-11-06T04:08:31.178+00:00 +    0.016s       progress: analyzing docstrings — conftest.py (2/8)
-2026-11-06T04:08:31.190+00:00 +    0.028s       progress: analyzing docstrings — __init__.py (3/8)
-2026-11-06T04:08:31.191+00:00 +    0.030s       progress: analyzing docstrings — calc.py (4/8)
-2026-11-06T04:08:31.204+00:00 +    0.042s       progress: analyzing docstrings — __init__.py (5/8)
-2026-11-06T04:08:31.205+00:00 +    0.043s       progress: analyzing docstrings — test_calc.py (6/8)
-2026-11-06T04:08:31.248+00:00 +    0.086s       progress: analyzing docstrings — code.test.mjs (7/8)
-2026-11-06T04:08:31.249+00:00 +    0.087s       progress: analyzing docstrings — code.js (8/8)
-2026-11-06T04:08:31.249+00:00 +    0.087s     docs: 0 findings, 0 excluded
-2026-11-06T04:08:31.249+00:00 +    0.087s   stage: report
-2026-11-06T04:08:32.156+00:00 +    0.994s     report: bundle written — /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/DOCS/DOCS.md
-2026-11-06T04:08:32.156+00:00 +    0.994s   stage: fail-on gate
-2026-11-06T04:08:32.156+00:00 +    0.994s     docs: gate passed — status 0
-2026-11-06T04:08:32.156+00:00 +    0.994s docs: run finished — status 0
+2026-11-06T08:50:46.066+00:00 +    0.002s docs: arguments — root /Users/joaolopes/Exactus/exactus/tests/standalone/project, output /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/DOCS, language both, fail_on warning
+2026-11-06T08:50:46.066+00:00 +    0.002s docs: run start
+2026-11-06T08:50:46.066+00:00 +    0.002s   stage: analyze docstrings
+2026-11-06T08:50:46.067+00:00 +    0.003s     docs: 8 files discovered
+2026-11-06T08:50:46.072+00:00 +    0.008s       progress: analyzing docstrings — __init__.py (1/8)
+2026-11-06T08:50:46.085+00:00 +    0.021s       progress: analyzing docstrings — conftest.py (2/8)
+2026-11-06T08:50:46.086+00:00 +    0.021s       progress: analyzing docstrings — __init__.py (3/8)
+2026-11-06T08:50:46.086+00:00 +    0.022s       progress: analyzing docstrings — calc.py (4/8)
+2026-11-06T08:50:46.101+00:00 +    0.037s       progress: analyzing docstrings — __init__.py (5/8)
+2026-11-06T08:50:46.108+00:00 +    0.044s       progress: analyzing docstrings — test_calc.py (6/8)
+2026-11-06T08:50:46.137+00:00 +    0.073s       progress: analyzing docstrings — code.test.mjs (7/8)
+2026-11-06T08:50:46.138+00:00 +    0.074s       progress: analyzing docstrings — code.js (8/8)
+2026-11-06T08:50:46.138+00:00 +    0.074s     docs: 0 findings, 0 excluded
+2026-11-06T08:50:46.138+00:00 +    0.074s   stage: report
+2026-11-06T08:50:47.025+00:00 +    0.961s     report: bundle written — /Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/DOCS/DOCS.md
+2026-11-06T08:50:47.025+00:00 +    0.961s   stage: fail-on gate
+2026-11-06T08:50:47.025+00:00 +    0.961s     docs: gate passed — status 0
+2026-11-06T08:50:47.025+00:00 +    0.961s docs: run finished — status 0

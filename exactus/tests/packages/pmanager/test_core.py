@@ -934,6 +934,52 @@ def test_worker_serve_protocol(monkeypatch: pytest.MonkeyPatch) -> None:
         fail(message="Worker server did not stop.")
 
 
+def test_worker_serve_survives_stalled_connection(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """A client that never sends must not wedge the accept loop.
+
+    Args:
+        monkeypatch: Monkeypatch.
+
+    """
+    probe: socket = socket(family=AF_INET, type=SOCK_STREAM)
+    probe.bind((Constants.host, 0))
+    port: int = int(probe.getsockname()[1])
+    probe.close()
+    worker: Worker = Worker(
+        runtime=Runtime(name="A", context="stall", args=()),
+        spec=Spec(path=SPEC),
+        port=port,
+    )
+    monkeypatch.setattr(target=worker, name="execute", value=lambda: None)
+    thread: Thread = Thread(target=worker.serve)
+    thread.start()
+    sleep(0.05)
+    stalled: socket = socket(family=AF_INET, type=SOCK_STREAM)
+    stalled.connect((Constants.host, port))
+    descriptor: Descriptor = Descriptor(
+        pid=1,
+        port=port,
+        name="A",
+        context="stall",
+        args=(),
+    )
+    try:
+        sleep(0.05)
+        info: dict[str, JsonValue] = Client.request(
+            descriptor=descriptor,
+            command="info",
+        )
+        expect_true(condition="state" in info)
+    finally:
+        stalled.close()
+        Client.request(descriptor=descriptor, command="kill")
+        thread.join(timeout=2.0)
+    if thread.is_alive():
+        fail(message="Worker server did not stop.")
+
+
 def test_cli_worker_tree_status_and_live(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:

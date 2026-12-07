@@ -1,6 +1,6 @@
 # `COVERAGE/`
 
-Provide coverage raw py json content.
+Provide import graph json content.
 
 <!-- exactus:inventory:start -->
 ## Directory contents

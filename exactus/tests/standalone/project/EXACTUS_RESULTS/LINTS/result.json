@@ -4,15 +4,15 @@
   "tool": {
     "name": "lints",
     "display_name": "Lint Exactus",
-    "version": null
+    "version": "0.7.1"
   },
   "summary": {
     "timing": {
-      "date_time": "06/11/2026 04:08:20",
-      "finished_date_time": "06/11/2026 04:08:25",
+      "date_time": "06/11/2026 08:50:32",
+      "finished_date_time": "06/11/2026 08:50:36",
       "timezone": "WET",
-      "duration_seconds": 4.701722,
-      "duration_human": "00:00:04.701722"
+      "duration_seconds": 4.256148,
+      "duration_human": "00:00:04.256148"
     },
     "host": {
       "hostname": "Mac",
@@ -97,9 +97,9 @@
   },
   "all_lints": {
     "schema_version": 2,
-    "generated_at": "2026-11-06T04:08:24.005466+00:00",
-    "started_at": "2026-11-06T04:08:21.512926+00:00",
-    "duration_seconds": 2.492509,
+    "generated_at": "2026-11-06T08:50:35.542772+00:00",
+    "started_at": "2026-11-06T08:50:33.563932+00:00",
+    "duration_seconds": 1.978779,
     "root": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
     "ok": true,
     "summary": {
@@ -118,7 +118,7 @@
       "ruff": {
         "name": "ruff",
         "status": "passed",
-        "duration_seconds": 0.12645,
+        "duration_seconds": 0.176798,
         "total_files": 6,
         "completed_files": 6,
         "files_with_issues": 0,
@@ -138,7 +138,7 @@
       "ruff_docs": {
         "name": "ruff_docs",
         "status": "passed",
-        "duration_seconds": 0.12645,
+        "duration_seconds": 0.176798,
         "total_files": 6,
         "completed_files": 6,
         "files_with_issues": 0,
@@ -148,7 +148,7 @@
       "basedpyright": {
         "name": "basedpyright",
         "status": "passed",
-        "duration_seconds": 1.972202,
+        "duration_seconds": 1.443399,
         "total_files": 6,
         "completed_files": 6,
         "files_with_issues": 0,
@@ -158,7 +158,7 @@
       "pyrefly": {
         "name": "pyrefly",
         "status": "passed",
-        "duration_seconds": 0.408369,
+        "duration_seconds": 0.548137,
         "total_files": 6,
         "completed_files": 6,
         "files_with_issues": 0,
@@ -168,7 +168,7 @@
       "eslint": {
         "name": "eslint",
         "status": "passed",
-        "duration_seconds": 1.114603,
+        "duration_seconds": 1.030445,
         "total_files": 4,
         "completed_files": 4,
         "files_with_issues": 0,
@@ -178,7 +178,7 @@
       "stylelint": {
         "name": "stylelint",
         "status": "passed",
-        "duration_seconds": 1.172123,
+        "duration_seconds": 1.046639,
         "total_files": 1,
         "completed_files": 1,
         "files_with_issues": 0,
@@ -188,7 +188,7 @@
       "htmlint": {
         "name": "htmlint",
         "status": "passed",
-        "duration_seconds": 0.177148,
+        "duration_seconds": 0.172869,
         "total_files": 1,
         "completed_files": 1,
         "files_with_issues": 0,
@@ -198,7 +198,7 @@
       "typescript": {
         "name": "typescript",
         "status": "passed",
-        "duration_seconds": 2.408282,
+        "duration_seconds": 1.873401,
         "total_files": 4,
         "completed_files": 4,
         "files_with_issues": 0,
@@ -213,7 +213,7 @@
     {
       "name": "@activity.json",
       "path": "ARTIFACTS/@activity.json",
-      "bytes": 2822
+      "bytes": 2542
     },
     {
       "name": "README.md",
@@ -233,15 +233,15 @@
     {
       "name": "steps.txt",
       "path": "ARTIFACTS/steps.txt",
-      "bytes": 69170
+      "bytes": 68987
     }
   ],
   "comparison": {
     "available": true,
-    "previous_generated_at": "2026-11-06T02:41:13.146208+00:00",
-    "previous_run_id": "0aff3ce389f246459ce96ab2e4d75298:lints",
+    "previous_generated_at": "2026-11-06T08:34:11.903269+00:00",
+    "previous_run_id": "72a51833d28f490ebca8d4fbd15ef665:lints",
     "previous_status": "PASS",
-    "previous_duration_seconds": 16.731,
+    "previous_duration_seconds": 9.309,
     "current_total": 0,
     "previous_total": 0,
     "delta": 0,
@@ -304,7 +304,7 @@
       }
     ]
   },
-  "duration_seconds": 12.114,
+  "duration_seconds": 12.075,
   "environment": {
     "os": "Darwin 25.3.0",
     "python": "3.13.9",
@@ -317,7 +317,7 @@
       },
       {
         "name": "EXACTUS_PIPELINE_RUN_ID",
-        "value": "b06ce16423b2422b821ba7adb10976f3"
+        "value": "134e4b12af3142bdafa2d7c4ea980074"
       },
       {
         "name": "EXACTUS_REGISTRY",
@@ -329,7 +329,7 @@
       },
       {
         "name": "EXACTUS_RUN_ID",
-        "value": "b06ce16423b2422b821ba7adb10976f3:lints"
+        "value": "134e4b12af3142bdafa2d7c4ea980074:lints"
       },
       {
         "name": "EXACTUS_TOOL",
@@ -337,11 +337,7 @@
       },
       {
         "name": "LANG",
-        "value": "en_US.UTF-8"
-      },
-      {
-        "name": "TERM",
-        "value": "xterm-256color"
+        "value": "C.UTF-8"
       }
     ]
   },
@@ -366,7 +362,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 1.139
+          "duration_seconds": 1.41
         },
         {
           "linter": "custom_compliance",
@@ -378,7 +374,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 0.002505415992345661
+          "duration_seconds": 0.001097207990824245
         },
         {
           "linter": "custom_shebang",
@@ -390,7 +386,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 0.0030170410027494654
+          "duration_seconds": 0.003948041005060077
         },
         {
           "linter": "custom_python",
@@ -402,7 +398,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 0.003
+          "duration_seconds": 0.004
         },
         {
           "linter": "custom_python_long_lines",
@@ -414,7 +410,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 7.216700760181993e-05
+          "duration_seconds": 0.0001560829987283796
         },
         {
           "linter": "custom_javascript",
@@ -438,7 +434,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 3.3625008654780686e-05
+          "duration_seconds": 4.279200220480561e-05
         },
         {
           "linter": "custom_javascript_notation",
@@ -450,7 +446,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 2.0459003280848265e-05
+          "duration_seconds": 2.0874998881481588e-05
         },
         {
           "linter": "custom_css",
@@ -462,7 +458,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 0.002
+          "duration_seconds": 0.005
         },
         {
           "linter": "custom_html",
@@ -479,26 +475,26 @@
         {
           "linter": "ruff",
           "status": "ran",
-          "version": "0.12.0",
+          "version": "0.15.22",
           "files": 6,
           "findings": 0,
           "errors": 0,
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 0.12645
+          "duration_seconds": 0.176798
         },
         {
           "linter": "ruff_docs",
           "status": "ran",
-          "version": "0.12.0",
+          "version": "0.15.22",
           "files": 6,
           "findings": 0,
           "errors": 0,
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 0.12645
+          "duration_seconds": 0.176798
         },
         {
           "linter": "basedpyright",
@@ -510,7 +506,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 1.972202
+          "duration_seconds": 1.443399
         },
         {
           "linter": "pyrefly",
@@ -522,7 +518,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 0.195
+          "duration_seconds": 0.315
         },
         {
           "linter": "eslint",
@@ -534,7 +530,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 1.114603
+          "duration_seconds": 1.030445
         },
         {
           "linter": "typescript",
@@ -546,7 +542,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 2.408282
+          "duration_seconds": 1.873401
         },
         {
           "linter": "stylelint",
@@ -558,7 +554,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 1.172123
+          "duration_seconds": 1.046639
         },
         {
           "linter": "htmlhint",
@@ -570,7 +566,7 @@
           "warnings": 0,
           "information": 0,
           "exit_code": 0,
-          "duration_seconds": 0.177148
+          "duration_seconds": 0.172869
         }
       ],
       "top_rules": [],
@@ -624,8 +620,8 @@
   },
   "findings": [],
   "fingerprint": {
-    "commit": "82aa4af14783847df8265c9db323faeeed706c23",
-    "tree": "1f2c5c1744667c3058a380081f7265d38c25721b",
+    "commit": "0b13f897cdb89da78ad46e38c0a467b72e64d841",
+    "tree": "8e287dc8aacca6315d4e676c8edc4b7246a7233c",
     "dirty": true,
     "python": "3.13.9",
     "ruff": "ruff 0.12.0",
@@ -635,8 +631,8 @@
     "status": "PASS",
     "reason": "No blocking findings"
   },
-  "generated_at": "2026-11-06T04:08:25.256690+00:00",
-  "generated_at_human": "06 November 2026, 04:08:25 UTC",
+  "generated_at": "2026-11-06T08:50:36.874659+00:00",
+  "generated_at_human": "06 November 2026, 08:50:36 UTC",
   "group_final": {
     "files": 6,
     "planned": 0,
@@ -645,16 +641,16 @@
     "dry_run": true
   },
   "invocation": {
-    "command": "/usr/local/bin/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=57341 --orchestrator-control-token=[redacted] --orchestrator-worker-port=57318 --orchestrator-worker-token=[redacted] '--orchestrator-call={\"args\":[],\"kwargs\":{\"request\":{\"identifier\":\"lints\",\"module\":\"exactus.tools.lints.main\",\"output\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/LINTS\",\"arguments\":[],\"explicit_arguments\":[],\"run_id\":\"b06ce16423b2422b821ba7adb10976f3:lints\",\"pipeline_run_id\":\"b06ce16423b2422b821ba7adb10976f3\",\"project_root\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\"}}}'",
+    "command": "/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus/exactus/packages/pmanager/class_runner.py exactus.tools.common.tool_worker ExactusTool --orchestrator-control-port=59418 --orchestrator-control-token=[redacted] --orchestrator-worker-port=59414 --orchestrator-worker-token=[redacted] '--orchestrator-call={\"args\":[],\"kwargs\":{\"request\":{\"identifier\":\"lints\",\"module\":\"exactus.tools.lints.main\",\"output\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/LINTS\",\"arguments\":[],\"explicit_arguments\":[],\"run_id\":\"134e4b12af3142bdafa2d7c4ea980074:lints\",\"pipeline_run_id\":\"134e4b12af3142bdafa2d7c4ea980074\",\"project_root\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\"}}}'",
     "cwd": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
     "arguments": [
       "exactus.tools.common.tool_worker",
       "ExactusTool",
-      "--orchestrator-control-port=57341",
+      "--orchestrator-control-port=59418",
       "--orchestrator-control-token=[redacted]",
-      "--orchestrator-worker-port=57318",
+      "--orchestrator-worker-port=59414",
       "--orchestrator-worker-token=[redacted]",
-      "--orchestrator-call={\"args\":[],\"kwargs\":{\"request\":{\"identifier\":\"lints\",\"module\":\"exactus.tools.lints.main\",\"output\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/LINTS\",\"arguments\":[],\"explicit_arguments\":[],\"run_id\":\"b06ce16423b2422b821ba7adb10976f3:lints\",\"pipeline_run_id\":\"b06ce16423b2422b821ba7adb10976f3\",\"project_root\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\"}}}"
+      "--orchestrator-call={\"args\":[],\"kwargs\":{\"request\":{\"identifier\":\"lints\",\"module\":\"exactus.tools.lints.main\",\"output\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project/EXACTUS_RESULTS/LINTS\",\"arguments\":[],\"explicit_arguments\":[],\"run_id\":\"134e4b12af3142bdafa2d7c4ea980074:lints\",\"pipeline_run_id\":\"134e4b12af3142bdafa2d7c4ea980074\",\"project_root\":\"/Users/joaolopes/Exactus/exactus/tests/standalone/project\"}}}"
     ]
   },
   "organize": {
@@ -671,8 +667,8 @@
     "dry_run": true
   },
   "passed": true,
-  "pipeline_run_id": "b06ce16423b2422b821ba7adb10976f3",
-  "previous_duration_seconds": 16.731,
+  "pipeline_run_id": "134e4b12af3142bdafa2d7c4ea980074",
+  "previous_duration_seconds": 9.309,
   "project_href": "../../..",
   "project_root": "/Users/joaolopes/Exactus/exactus/tests/standalone/project",
   "report_bundle": {
@@ -682,22 +678,22 @@
   },
   "resume": "PASS: analyzer completed with exit status 0.",
   "run": {
-    "id": "b06ce16423b2422b821ba7adb10976f3:lints",
-    "pipeline_id": "b06ce16423b2422b821ba7adb10976f3",
+    "id": "134e4b12af3142bdafa2d7c4ea980074:lints",
+    "pipeline_id": "134e4b12af3142bdafa2d7c4ea980074",
     "status": "PASS",
     "exit_code": 0,
-    "started_at": "2026-11-06T04:08:14.034757+00:00",
-    "finished_at": "2026-11-06T04:08:26.150442+00:00",
-    "at_human": "06 November 2026, 04:08:14 UTC",
-    "started_at_human": "06 November 2026, 04:08:14 UTC",
-    "finished_at_human": "06 November 2026, 04:08:26 UTC",
-    "duration_seconds": 12.114,
+    "started_at": "2026-11-06T08:50:25.718726+00:00",
+    "finished_at": "2026-11-06T08:50:37.796821+00:00",
+    "at_human": "06 November 2026, 08:50:25 UTC",
+    "started_at_human": "06 November 2026, 08:50:25 UTC",
+    "finished_at_human": "06 November 2026, 08:50:37 UTC",
+    "duration_seconds": 12.075,
     "duration_human": "12.1 s",
     "error": null
   },
-  "run_at": "2026-11-06T04:08:14.034757+00:00",
-  "run_at_human": "06 November 2026, 04:08:14 UTC",
-  "run_id": "b06ce16423b2422b821ba7adb10976f3:lints",
+  "run_at": "2026-11-06T08:50:25.718726+00:00",
+  "run_at_human": "06 November 2026, 08:50:25 UTC",
+  "run_id": "134e4b12af3142bdafa2d7c4ea980074:lints",
   "schema": "project-exactus-report/v1",
   "scope": {
     "include": [
@@ -813,7 +809,7 @@
       "count": 0,
       "version": "built-in",
       "files": 6,
-      "duration_seconds": 0.0030170410027494654,
+      "duration_seconds": 0.003948041005060077,
       "findings": [],
       "healed": [],
       "skipped_files": []
@@ -825,14 +821,14 @@
       "stderr": "",
       "count": 0,
       "findings": [],
-      "duration_seconds": 0.003
+      "duration_seconds": 0.004
     },
     "custom_javascript_delimiters": {
       "returncode": 0,
       "count": 0,
       "version": "built-in",
       "files": 2,
-      "duration_seconds": 3.3625008654780686e-05,
+      "duration_seconds": 4.279200220480561e-05,
       "findings": [],
       "healed": []
     },
@@ -841,7 +837,7 @@
       "count": 0,
       "version": "built-in",
       "files": 2,
-      "duration_seconds": 2.0459003280848265e-05,
+      "duration_seconds": 2.0874998881481588e-05,
       "findings": [],
       "healed": []
     },
@@ -861,7 +857,7 @@
       "stderr": "",
       "count": 0,
       "findings": [],
-      "duration_seconds": 0.002
+      "duration_seconds": 0.005
     },
     "custom_html": {
       "tool": "custom_html",
@@ -889,12 +885,12 @@
       "stderr": "",
       "count": 0,
       "findings": [],
-      "duration_seconds": 1.139
+      "duration_seconds": 1.41
     },
     "ruff": {
       "tool": "ruff",
       "command": [
-        "/opt/anaconda3/bin/ruff",
+        "/Users/joaolopes/Exactus/.venv/bin/ruff",
         "check",
         "--select",
         "ALL",
@@ -906,7 +902,7 @@
       ],
       "commands": [
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -917,7 +913,7 @@
           "__init__.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -928,7 +924,7 @@
           "conftest.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -939,7 +935,7 @@
           "python/__init__.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -950,7 +946,7 @@
           "python/calc.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -961,7 +957,7 @@
           "tests/__init__.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -987,9 +983,9 @@
       "findings": [],
       "skipped": false,
       "skipped_files": [],
-      "duration_seconds": 0.12645,
+      "duration_seconds": 0.176798,
       "files_checked": 6,
-      "version": "0.12.0"
+      "version": "0.15.22"
     },
     "refurb": {
       "tool": "refurb",
@@ -1009,7 +1005,7 @@
     "ruff_docs": {
       "tool": "ruff_docs",
       "command": [
-        "/opt/anaconda3/bin/ruff",
+        "/Users/joaolopes/Exactus/.venv/bin/ruff",
         "check",
         "--select",
         "ALL",
@@ -1021,7 +1017,7 @@
       ],
       "commands": [
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -1032,7 +1028,7 @@
           "__init__.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -1043,7 +1039,7 @@
           "conftest.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -1054,7 +1050,7 @@
           "python/__init__.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -1065,7 +1061,7 @@
           "python/calc.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -1076,7 +1072,7 @@
           "tests/__init__.py"
         ],
         [
-          "/opt/anaconda3/bin/ruff",
+          "/Users/joaolopes/Exactus/.venv/bin/ruff",
           "check",
           "--select",
           "ALL",
@@ -1102,33 +1098,33 @@
       "findings": [],
       "skipped": false,
       "skipped_files": [],
-      "duration_seconds": 0.12645,
+      "duration_seconds": 0.176798,
       "files_checked": 6,
-      "version": "0.12.0"
+      "version": "0.15.22"
     },
     "basedpyright": {
       "tool": "basedpyright",
       "command": [
-        "/opt/anaconda3/bin/basedpyright",
+        "/Users/joaolopes/Exactus/.venv/bin/basedpyright",
         "__init__.py",
         "--outputjson",
         "conftest.py"
       ],
       "commands": [
         [
-          "/opt/anaconda3/bin/basedpyright",
+          "/Users/joaolopes/Exactus/.venv/bin/basedpyright",
           "__init__.py",
           "--outputjson",
           "conftest.py"
         ],
         [
-          "/opt/anaconda3/bin/basedpyright",
+          "/Users/joaolopes/Exactus/.venv/bin/basedpyright",
           "python/__init__.py",
           "--outputjson",
           "python/calc.py"
         ],
         [
-          "/opt/anaconda3/bin/basedpyright",
+          "/Users/joaolopes/Exactus/.venv/bin/basedpyright",
           "tests/__init__.py",
           "--outputjson",
           "tests/test_calc.py"
@@ -1149,7 +1145,7 @@
       "findings": [],
       "skipped": false,
       "skipped_files": [],
-      "duration_seconds": 1.972202,
+      "duration_seconds": 1.443399,
       "files_checked": 6,
       "version": "1.40.2"
     },
@@ -1159,7 +1155,7 @@
         "/opt/anaconda3/bin/pyrefly",
         "check",
         "--python-interpreter-path",
-        "/opt/anaconda3/bin/python3",
+        "/Users/joaolopes/Exactus/.venv/bin/python",
         "--min-severity",
         "warn",
         "--output-format=json",
@@ -1171,11 +1167,11 @@
         "tests/test_calc.py"
       ],
       "returncode": 0,
-      "stderr": " WARN PYTHONPATH environment variable is set to `/Users/joaolopes/Exactus/exactus/tests/standalone/project/src:/Users/joaolopes/Exactus/exactus/tests/standalone/project:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/basedpyright_coverage_pyrefly_pytest_ruff/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/build_twine/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/defusedxml/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/fastapi_httpx_httpx2_mcp_pydantic_uvicorn/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/hypothesis_mutmut/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/jinja2/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/pillow/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/playwright/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/psutil/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/tree-sitter_tree-sitter-language-pack/python:/usr/local/bin/exactus`. Checks in other environments may not include these paths.\n",
+      "stderr": " WARN PYTHONPATH environment variable is set to `/Users/joaolopes/Exactus/exactus/tests/standalone/project/src:/Users/joaolopes/Exactus/exactus/tests/standalone/project:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/basedpyright_coverage_pyrefly_pytest_ruff/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/build_twine/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/defusedxml/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/fastapi_httpx_httpx2_mcp_pydantic_uvicorn/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/hypothesis_mutmut/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/jinja2/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/pillow/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/playwright/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/psutil/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/tree-sitter_tree-sitter-language-pack/python:/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus`. Checks in other environments may not include these paths.\n WARN PYTHONPATH environment variable is set to `/Users/joaolopes/Exactus/exactus/tests/standalone/project/src:/Users/joaolopes/Exactus/exactus/tests/standalone/project:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/basedpyright_coverage_pyrefly_pytest_ruff/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/build_twine/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/defusedxml/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/fastapi_httpx_httpx2_mcp_pydantic_uvicorn/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/hypothesis_mutmut/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/jinja2/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/pillow/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/playwright/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/psutil/python:/Users/joaolopes/.cache/exactus-tools/8db51af0b4bacdc53a4f8e697d5a67963d26340f3ef7af398cbbfdbeea225e29/components/tree-sitter_tree-sitter-language-pack/python:/Users/joaolopes/Exactus/bin/release/exactus_macos_arm64/exactus`. Checks in other environments may not include these paths.\n",
       "count": 0,
       "findings": [],
       "skipped_files": [],
-      "duration_seconds": 0.195,
+      "duration_seconds": 0.315,
       "version": "0.63.0"
     },
     "eslint": {
@@ -1230,7 +1226,7 @@
       "findings": [],
       "skipped": false,
       "skipped_files": [],
-      "duration_seconds": 1.114603,
+      "duration_seconds": 1.030445,
       "files_checked": 4,
       "version": "10.14.0"
     },
@@ -1260,7 +1256,7 @@
       "findings": [],
       "skipped": false,
       "skipped_files": [],
-      "duration_seconds": 1.172123,
+      "duration_seconds": 1.046639,
       "files_checked": 1,
       "version": "17.16.0"
     },
@@ -1286,7 +1282,7 @@
       "findings": [],
       "skipped": false,
       "skipped_files": [],
-      "duration_seconds": 0.177148,
+      "duration_seconds": 0.172869,
       "files_checked": 1,
       "version": "1.9.2"
     },
@@ -1298,7 +1294,7 @@
         "--pretty",
         "false",
         "--project",
-        "/Users/joaolopes/Exactus/exactus/tests/standalone/project/.exactus-typescript-57272.json"
+        "/Users/joaolopes/Exactus/exactus/tests/standalone/project/.exactus-typescript-70959.json"
       ],
       "commands": [
         [
@@ -1307,7 +1303,7 @@
           "--pretty",
           "false",
           "--project",
-          "/Users/joaolopes/Exactus/exactus/tests/standalone/project/.exactus-typescript-57272.json"
+          "/Users/joaolopes/Exactus/exactus/tests/standalone/project/.exactus-typescript-70959.json"
         ]
       ],
       "files": [
@@ -1323,7 +1319,7 @@
       "findings": [],
       "skipped": false,
       "skipped_files": [],
-      "duration_seconds": 2.408282,
+      "duration_seconds": 1.873401,
       "files_checked": 4,
       "version": "6.0.3"
     },
@@ -1332,7 +1328,7 @@
       "count": 0,
       "version": "built-in",
       "files": 6,
-      "duration_seconds": 7.216700760181993e-05,
+      "duration_seconds": 0.0001560829987283796,
       "findings": [],
       "healed": [],
       "skipped_files": []
@@ -1342,7 +1338,7 @@
       "count": 0,
       "version": "built-in",
       "files": 6,
-      "duration_seconds": 0.002505415992345661,
+      "duration_seconds": 0.001097207990824245,
       "findings": [],
       "skipped_files": []
     }
