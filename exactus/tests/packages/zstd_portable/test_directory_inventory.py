@@ -3,8 +3,11 @@
 
 from __future__ import annotations
 
+from os import mkfifo as os_mkfifo
 from pathlib import Path
 from platform import machine, system
+from subprocess import CompletedProcess, TimeoutExpired, run
+from sys import executable
 from textwrap import dedent
 from typing import Final, final
 
@@ -14,6 +17,7 @@ from exactus.tests.common.support import (
     expect_false,
     expect_in,
     expect_not_in,
+    fail,
 )
 from exactus.tools.common.directory_inventory import (
     description,
@@ -86,6 +90,39 @@ a { color: red; }
     expect_equal(
         actual=description(path=style),
         expected="Provide theme css content.",
+    )
+
+
+def test_description_never_reads_non_regular_files(tmp_path: Path) -> None:
+    """Return a FIFO fallback without blocking on its missing writer.
+
+    Args:
+        tmp_path: Isolated per-test directory.
+
+    """
+    pipe: Path = tmp_path / "pipe"
+    os_mkfifo(path=pipe)
+    script: str = (
+        "import sys;"
+        "from pathlib import Path;"
+        "from exactus.tools.common.directory_inventory import description;"
+        "print(description(path=Path(sys.argv[1])), end='')"
+    )
+    try:
+        completed: CompletedProcess[str] = run(
+            args=(executable, "-c", script, str(object=pipe)),
+            cwd=Constants.canonical.parents[3],
+            capture_output=True,
+            text=True,
+            timeout=2.0,
+            check=False,
+        )
+    except TimeoutExpired:
+        fail(message="description blocked opening a FIFO")
+    expect_equal(actual=completed.returncode, expected=0)
+    expect_equal(
+        actual=completed.stdout,
+        expected="Provide pipe project content.",
     )
 
 

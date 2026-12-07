@@ -52,7 +52,10 @@ def description(*, path: Path) -> str:
     candidate: Path = path / "README.md" if path.is_dir() else path
     text: str = ""
     try:
-        if candidate.stat().st_size <= Constants.max_text_bytes:
+        if (
+            candidate.is_file()
+            and candidate.stat().st_size <= Constants.max_text_bytes
+        ):
             text = candidate.read_text(encoding="utf-8")
     except (OSError, UnicodeError):
         pass
